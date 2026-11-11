@@ -208,3 +208,7 @@ body.sidebar-collapsed .main { margin-left: 0; }
   .content-page { display: block !important; }
   .lesson-section { box-shadow: none; break-inside: avoid; }
 }
+
+/* Keep chapter references readable on narrow screens. */
+.content-page[data-chapter="4"] { overflow-wrap: anywhere; }
+
