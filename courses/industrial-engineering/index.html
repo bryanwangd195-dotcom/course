@@ -69,6 +69,20 @@
           </div>
         </div>
       </section>
+
+      <section class="tree-chapter">
+        <button class="tree-toggle chapter-toggle" type="button" data-chapter="5" aria-expanded="false" aria-controls="chapter-5-resources">第 5 章｜需求預測、生產計畫與排程</button>
+        <div class="tree-children" id="chapter-5-resources">
+          <div class="resource-group">
+            <button class="tree-toggle resource-toggle" type="button" data-chapter="5" data-view="guide" aria-expanded="false" aria-controls="ch5-guide-toc">課程導讀</button>
+            <div class="resource-panel" id="ch5-guide-toc"><nav class="toc" data-toc-chapter="5" data-toc-view="guide"></nav></div>
+          </div>
+          <div class="resource-group">
+            <button class="tree-toggle resource-toggle" type="button" data-chapter="5" data-view="full" aria-expanded="false" aria-controls="ch5-full-toc">完整教材</button>
+            <div class="resource-panel" id="ch5-full-toc"><nav class="toc" data-toc-chapter="5" data-toc-view="full"></nav></div>
+          </div>
+        </div>
+      </section>
     </nav>
   </aside>
   <div class="backdrop" id="backdrop"></div>
@@ -3445,6 +3459,129 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
 <p>[6] Gutowski, T. 2018年9月5日。2.810 Manufacturing Processes and Systems，Introduction課堂投影片。Massachusetts Institute of Technology。用於平均在製量、流率與時間的Little定律關係。https://web.mit.edu/2.810/www/files/lectures/lec1-intro-2018.pdf</p>
 <p>[7] Faramarzi, H., &amp; Drane, M. 無日期。Introduction to Operations Management，Chapter 6，Process Design。Seneca Polytechnic開放教材。用於流程型態與產量、種類的基本關係。https://pressbooks.senecapolytechnic.ca/operationsmanagement/chapter/process-design/</p>
 <p>編撰說明：本教材採用六節、二十四個知識小標題；核心公式六組。後續如製作導讀版，應保留相同節次與知識小標題，再縮寫內文，不另換章節架構。</p>
+
+</article>
+<article class="content-page" data-chapter="5" data-view="guide">
+<h1 class="hero">第五章　需求預測、生產計畫與排程</h1>
+<p class="part-label">第 5 章｜課程導讀</p>
+<p>本章承接第四章的產能與瓶頸。請準備一份試算表，用同一組資料練習預測、產量配置和工單排序。案例與數據均為自編教學設定。</p>
+
+<h2 id="ie-ch05-guide-1" data-nav-heading data-depth="1">5.1 從需求訊號到作業決策</h2>
+<h3 id="ie-ch05-guide-2" data-nav-heading data-depth="2">定義需求與期間</h3>
+<p>校園維修站一週收到 32 件報修、完成 25 件。預測新進工作量時，使用「收到件數」作為需求。若要計算下週工作負荷，還須加上待修件，並換算成工時。</p>
+<h3 id="ie-ch05-guide-3" data-nav-heading data-depth="2">分辨四張表</h3>
+<p>需求預測提供每週需求，總合生產計畫決定每週產量與加班，主生產排程把總量拆到成品品項，現場排程指定工單使用設備的先後。物料需求規劃則以成品開工時點倒推物料備妥日期。</p>
+<h2 id="ie-ch05-guide-4" data-nav-heading data-depth="1">5.2 用資料建立需求預測</h2>
+<h3 id="ie-ch05-guide-5" data-nav-heading data-depth="2">手算兩個預測</h3>
+<p>自行車護具的第 1 至 6 週需求是 80、100、90、110、120、100 組。預測第 7 週，樸素法取第 6 週的 100 組，三期移動平均為（110＋120＋100）÷ 3＝110 組。</p>
+<h3 id="ie-ch05-guide-6" data-nav-heading data-depth="2">比較相同週次的誤差</h3>
+<p>用各目標週以前的資料分別預測第 4、5、6 週，算出平均絕對誤差（MAE）。例如第 5 週實際需求為 120 組，兩法預測分別為 110 和 100 組，絕對誤差為 10 和 20 組。把三週絕對誤差各自取平均，再比較結果。預測課會把這個做法延伸到不同預測期距和預測區間。</p>
+<h2 id="ie-ch05-guide-7" data-nav-heading data-depth="1">5.3 把預測轉成生產計畫</h2>
+<h3 id="ie-ch05-guide-8" data-nav-heading data-depth="2">填三週存量表</h3>
+<p>用獨立的規劃情境，假設第 7 至 9 週需求為 90、130、110 組，期初有 10 組，每週正常最多生產 110 組。若每週做 110 組，第 7 週期末為 10＋110－90＝30 組。將 30 組帶到第 8 週，算出其餘週次的期末庫存。</p>
+<h3 id="ie-ch05-guide-9" data-nav-heading data-depth="2">比較成本與可行性</h3>
+<p>再試第 7 至 9 週各做 90、130、110 組，第 8 週其中 20 組需加班。每週期末每組持有成本 2 元，加班每組多 8 元，兩案均須滿足不得欠交與最後至少保有 10 組。算完成本後，把第 8 週需求改成 145 組，檢查原方案哪一週會失效。作業研究會把這些條件寫成目標式及限制式。</p>
+<h2 id="ie-ch05-guide-10" data-nav-heading data-depth="1">5.4 從總量拆到成品與物料</h2>
+<h3 id="ie-ch05-guide-11" data-nav-heading data-depth="2">從成品開工日倒推</h3>
+<p>第 8 週開工 60 組甲型護具，每組需 2 條束帶，合計 120 條。若開工前有 35 條和已排定到貨的 15 條，則淨需求 70 條。假設提前期 1 週，第 7 週應下單 70 條。想一想，若已排定的 15 條晚到，淨需求會變成多少。</p>
+<h3 id="ie-ch05-guide-12" data-nav-heading data-depth="2">同時檢查瓶頸負荷</h3>
+<p>若同週另做 50 組乙型，兩型分別耗用瓶頸 3、5 分鐘／組。計算總負荷，並和 420 分鐘的可用工時比較。生產管理課會用主生產排程及 MRP 整合成品、物料和日期，再檢查產能。</p>
+<h2 id="ie-ch05-guide-13" data-nav-heading data-depth="1">5.5 用工單比較現場排程</h2>
+<h3 id="ie-ch05-guide-14" data-nav-heading data-depth="2">從排序算到逾期</h3>
+<p>製造實驗室只有一台雷射切割機，四單同時到達，工時與交期依序為 A（5、6）、B（2、9）、C（3、4）、D（4、14），單位是小時。最短加工時間優先（SPT）先做 B，最早交期優先（EDD）先做 C。完成兩個時間軸，再用「完工時間－交期」的正值計算逾期，提前完成記 0。</p>
+<h3 id="ie-ch05-guide-15" data-nav-heading data-depth="2">先選指標再選規則</h3>
+<p>把平均流程時間、最大逾期與逾期單數並排。若管理者最在意避免單一工單嚴重逾期，哪個規則較合適？若 D 第 7 小時才備妥，重畫 SPT 時間軸。多機排程與系統模擬會進一步處理到達波動、換線和故障。</p>
+<h2 id="ie-ch05-guide-16" data-nav-heading data-depth="1">5.6 課堂實作與後續課程</h2>
+<h3 id="ie-ch05-guide-17" data-nav-heading data-depth="2">繳交三張表</h3>
+<p>在同一份試算表放入預測回測、產量與期末庫存、工單時間軸。每張表註明假設、時間單位和一筆手算。先自己算，再用 AI 核對公式或請它提出一個反例。完整教材含逐步算例和教師參考解答。</p>
+<h3 id="ie-ch05-guide-18" data-nav-heading data-depth="2">大二、大三課程會接著做什麼</h3>
+<p>工程統計用回測比較模型，生產與作業管理把成品總量展開到物料與開工日，作業研究求解受限制的成本問題，排程與模擬比較多資源以及不確定情境下的工單規則。</p>
+<h2 class="prompt-heading prompt-summary" id="ie-ch05-guide-19" data-nav-heading data-depth="1">本章整理</h2>
+<p>練習把每層的輸出交給下一層，並檢查資料口徑、物料到貨及瓶頸工時。總量表可行後，再確認每張工單能否如期完工。</p>
+
+</article>
+<article class="content-page" data-chapter="5" data-view="full">
+<h1 class="hero">第五章　需求預測、生產計畫與排程</h1>
+<p class="part-label">第 5 章｜完整教材</p>
+<p>第四章算的是「系統一週能做多少」。這一章加入時間：先估未來各週要多少，再決定何時生產，最後決定同一台設備先做哪張工單。案例與數據均為自編教學設定。</p>
+
+<h2 id="ie-ch05-full-1" data-nav-heading data-depth="1">章首情境與學習任務</h2>
+<p>一家自行車護具工廠每週正常可生產 110 組。下月有一週可能需要 130 組，主管可以提早做、安排加班，或調整交期。到了現場，即使整週產能足夠，雷射切割工單的順序仍可能造成逾期。</p>
+<p>學完本章，你應能用歷史資料回測預測、以存量平衡表比較生產方案、用同一組工單比較排程，並說明每項決策依賴哪些資料及假設。</p>
+<h2 id="ie-ch05-full-2" data-nav-heading data-depth="1">5.1 從需求訊號到作業決策</h2>
+<h3 id="ie-ch05-full-3" data-nav-heading data-depth="2">5.1.1 預測先定義對象和期間</h3>
+<p>護具廠為安排下週人力，預測的是「產品族每週需求組數」。若要備料，則須知道不同型號的件數與交付週。先寫下品項、期間、單位及資料截點，才知道哪些數字可以合併。</p>
+<h3 id="ie-ch05-full-4" data-nav-heading data-depth="2">5.1.2 訂單、出貨和需求</h3>
+<p>某週校園維修站收到 32 件報修，只修完 25 件。若用 25 當需求，模型可能把接修能力當成需求上限。整理資料時分開記錄新進件、完成件和期末待修件，並為缺料、停工或活動週加註事件。</p>
+<h3 id="ie-ch05-full-5" data-nav-heading data-depth="2">5.1.3 規劃層級及表單</h3>
+<div class="table-wrap"><table><tbody><tr><th>層級</th><th>典型期間</th><th>決定什麼</th><th>輸出</th></tr><tr><td>需求預測</td><td>週或月</td><td>可能有多少需求</td><td>需求估計與誤差</td></tr><tr><td>總合生產計畫</td><td>週或月</td><td>產品族產量、加班與庫存</td><td>各期總量</td></tr><tr><td>主生產排程與物料需求規劃</td><td>日或週</td><td>各成品何時完成、零件何時備齊</td><td>成品排程、物料下單時點</td></tr><tr><td>現場排程</td><td>小時或日</td><td>哪張工單何時用哪個資源</td><td>可執行的工單時程</td></tr></tbody></table></div>
+<h3 id="ie-ch05-full-6" data-nav-heading data-depth="2">5.1.4 讓第四章的產能進入計畫</h3>
+<p>在護具案例中，110 組是每週正常產能，正常產量可以低於上限。若改成混合型號，應先換算瓶頸負荷。例如 60 組甲型各用 3 分鐘、50 組乙型各用 5 分鐘，合計 430 分鐘。相同總組數在不同組合下會占用不同工時。</p>
+<h2 id="ie-ch05-full-7" data-nav-heading data-depth="1">5.2 用資料建立需求預測</h2>
+<h3 id="ie-ch05-full-8" data-nav-heading data-depth="2">5.2.1 先畫時間序列</h3>
+<p>護具廠第 1 至 6 週需求依序為 80、100、90、110、120、100 組。把週次放在橫軸、需求放在縱軸，標出已知活動與缺貨週。這六個觀測值可用來練習計算，若要辨識年度季節性，須蒐集跨年度資料。</p>
+<h3 id="ie-ch05-full-9" data-nav-heading data-depth="2">5.2.2 樸素法與三期移動平均</h3>
+<p>樸素法以最近一期實際值預測下一期。三期移動平均則把最近三期實際值相加除以 3。第 7 週的兩個預測分別為 100 組，以及（110＋120＋100）÷ 3＝110 組。移動平均可平滑短期波動，但遇到持續上升或下降時，會較慢反映變化。</p>
+<h3 id="ie-ch05-full-10" data-nav-heading data-depth="2">5.2.3 用同一段期間回測</h3>
+<p>站在第 3 週結束時預測第 4 週，等看到第 4 週實際值後才拿它預測第 5 週。兩種方法用相同三週評分。誤差定義為實際值減預測值，平均絕對誤差（MAE）是各期誤差絕對值的平均。</p>
+<div class="table-wrap"><table><tbody><tr><th>目標週</th><th>實際需求</th><th>樸素法</th><th>三期平均</th><th>樸素法絕對誤差</th><th>三期平均絕對誤差</th></tr><tr><td>4</td><td>110</td><td>90</td><td>90</td><td>20</td><td>20</td></tr><tr><td>5</td><td>120</td><td>110</td><td>100</td><td>10</td><td>20</td></tr><tr><td>6</td><td>100</td><td>120</td><td>106.67</td><td>20</td><td>6.67</td></tr></tbody></table></div>
+<p>樸素法 MAE 約為 16.67 組，三期平均約為 15.56 組。差距約 1.11 組，且只比較了三期。如果要為提前四週下單挑模型，應再比較四週期距的回測結果。</p>
+<h3 id="ie-ch05-full-11" data-nav-heading data-depth="2">5.2.4 分開看誤差大小與方向</h3>
+<p>第 4 至 6 週，樸素法平均有號誤差為（20＋10－20）÷ 3＝3.33 組。正值代表這段回測平均低估需求。低估與高估可能有不同後果，例如低估使工廠臨時加班，高估增加庫存。後續的統計與預測課會討論較長期回測、指數平滑、季節性及預測區間。</p>
+<h2 id="ie-ch05-full-12" data-nav-heading data-depth="1">5.3 把預測轉成生產計畫</h2>
+<h3 id="ie-ch05-full-13" data-nav-heading data-depth="2">5.3.1 逐週填存量平衡表</h3>
+<p>期末庫存＝期初庫存＋本期產量－本期需求。前一期期末接到下一期期初。若禁止欠交，每週期末須大於等於 0。若允許欠交，應另外記錄欠交量和補交週，並將交期代價納入比較。</p>
+<h3 id="ie-ch05-full-14" data-nav-heading data-depth="2">5.3.2 比較平準與追逐需求</h3>
+<p>另設一個獨立的計畫情境，第 7 至 9 週需求為 90、130、110 組，起始庫存 10 組。每週正常上限 110 組，加班上限 20 組，禁止欠交，期末至少保留 10 組。加班每組加計 8 元，持有成本按每週期末庫存每組 2 元計。兩方案總產量都是 330 組，正常生產的基本單位成本相同，加班費是額外成本。</p>
+<div class="table-wrap"><table><tbody><tr><th>週次</th><th>需求</th><th>平準正常產量</th><th>平準期末庫存</th><th>追逐正常產量</th><th>追逐加班量</th><th>追逐期末庫存</th></tr><tr><td>7</td><td>90</td><td>110</td><td>30</td><td>90</td><td>0</td><td>10</td></tr><tr><td>8</td><td>130</td><td>110</td><td>10</td><td>110</td><td>20</td><td>10</td></tr><tr><td>9</td><td>110</td><td>110</td><td>10</td><td>110</td><td>0</td><td>10</td></tr></tbody></table></div>
+<p>平準方案持有成本為（30＋10＋10）× 2＝100 元。追逐方案每週按需求生產，庫存維持 10 組，額外成本為 20 × 8＋（10＋10＋10）× 2＝220 元。在這組設定下，平準方案少 120 元。</p>
+<h3 id="ie-ch05-full-15" data-nav-heading data-depth="2">5.3.3 用門檻和情境檢驗方案</h3>
+<p>若每週每組持有成本為 h，平準成本為 50h，追逐成本為 160＋30h，兩者在 h＝8 元時相同。若第 8 週需求改成 145 組，平準方案該週可供 30＋110＝140 組，須再增加至少 5 組供應才不會欠交。每週滾動更新時，應用實際庫存及最新需求重算剩餘各週。</p>
+<h3 id="ie-ch05-full-16" data-nav-heading data-depth="2">5.3.4 寫成作業研究模型</h3>
+<p>每週選擇正常產量、加班量及期末庫存；目標是最小化額外的加班與持有成本；限制包括逐週庫存平衡、正常與加班上限、不得欠交，以及最後一週的庫存目標。作業研究課會將這些敘述寫成線性規劃。若產品必須整組生產或整班加班，再依決策粒度設定整數限制。</p>
+<h2 id="ie-ch05-full-17" data-nav-heading data-depth="1">5.4 從總量拆到成品與物料</h2>
+<h3 id="ie-ch05-full-18" data-nav-heading data-depth="2">5.4.1 主生產排程的品項明細</h3>
+<p>第 8 週平準計畫要生產 110 組護具，可拆成甲型 60 組與乙型 50 組。生管除了加總確認 110 組，還要用型號別工時回算瓶頸負荷。假設可用 420 分鐘，第 5.1 節的組合需要 430 分鐘，須協調產品組合、提早生產或增加能力。</p>
+<h3 id="ie-ch05-full-19" data-nav-heading data-depth="2">5.4.2 用物料表展開需求</h3>
+<p>甲型 60 組預計於第 8 週開始組裝，每組需要 2 條專用束帶，物料總需求為 120 條。束帶的需求由上層成品的開工數量推得，物料須在組裝開始前可用。</p>
+<h3 id="ie-ch05-full-20" data-nav-heading data-depth="2">5.4.3 淨需求與提前期倒推</h3>
+<p>第 8 週組裝前預計有 35 條可用，另有 15 條已訂並會在開工前到貨。假設逐批訂購、無安全庫存，淨需求為 120－35－15＝70 條。提前期 1 週，所以應安排第 7 週下單、第 8 週到貨。若 15 條確定趕不上開工，當期淨需求改為 85 條。</p>
+<h3 id="ie-ch05-full-21" data-nav-heading data-depth="2">5.4.4 物料就緒後仍須核對資源</h3>
+<p>一張物料需求規劃表（MRP）會列出各期總需求、預計到貨、預計可用量及計畫下單。束帶如期到貨仍須核對設備與人員是否足夠。生產管理課會把這份表擴展到多階物料表、批量限制與產能檢核。第六章則接續庫存與補充量決策。</p>
+<h2 id="ie-ch05-full-22" data-nav-heading data-depth="1">5.5 用工單比較現場排程</h2>
+<h3 id="ie-ch05-full-23" data-nav-heading data-depth="2">5.5.1 建立單機問題</h3>
+<p>校內製造實驗室有四張雷射切割工單，全部在時間 0 到齊，只有一台機器，一次做一單，途中不可中斷，切換時間忽略。交期以時間 0 起算，單位為小時。</p>
+<div class="table-wrap"><table><tbody><tr><th>工單</th><th>加工時間</th><th>交期</th></tr><tr><td>A</td><td>5</td><td>6</td></tr><tr><td>B</td><td>2</td><td>9</td></tr><tr><td>C</td><td>3</td><td>4</td></tr><tr><td>D</td><td>4</td><td>14</td></tr></tbody></table></div>
+<h3 id="ie-ch05-full-24" data-nav-heading data-depth="2">5.5.2 從排序畫出時間軸</h3>
+<p>最短加工時間優先（SPT）依工時由短到長排：B（0–2）、C（2–5）、D（5–9）、A（9–14）。最早交期優先（EDD）依交期由早到晚排：C（0–3）、A（3–8）、B（8–10）、D（10–14）。每張工單的完工時間為開工時間加加工時間。</p>
+<h3 id="ie-ch05-full-25" data-nav-heading data-depth="2">5.5.3 用指標判斷哪個順序合適</h3>
+<p>流程時間＝完工時間－到達時間。逾期時間＝完工時間減交期後取正值，提前則計 0。以 EDD 的 A 為例，流程時間是 8 小時，逾期時間是 2 小時。</p>
+<div class="table-wrap"><table><tbody><tr><th>規則</th><th>平均流程時間（小時）</th><th>總逾期（小時）</th><th>最大逾期（小時）</th><th>逾期單數</th></tr><tr><td>SPT</td><td>7.50</td><td>9</td><td>8</td><td>2</td></tr><tr><td>EDD</td><td>8.75</td><td>3</td><td>2</td><td>2</td></tr></tbody></table></div>
+<p>如果目標是縮短平均停留時間，本例選 SPT；如果要控制最晚的一張單拖多久，本例選 EDD。兩個方案逾期單數相同，用該指標無法區分兩者。在本節的單機假設下，SPT 可最小化平均流程時間，EDD 可最小化最大延遲（完工減交期，允許負值），因此也可最小化最大逾期。總逾期是另一個目標，須另外比較。</p>
+<h3 id="ie-ch05-full-26" data-nav-heading data-depth="2">5.5.4 當工單或設備條件改變</h3>
+<p>若 D 要到第 7 小時才備妥，SPT 仍可於第 5 小時排 A，之後再加工 D；此時流程時間須扣除各單自己的到達時點。多機、不同到達時點或換線時間取決於前一張工單時，須先重建限制，再用新排程比較。在作業研究與排程課會學到整數規劃及啟發式方法，離散事件模擬則可用故障或到件波動測試規則。</p>
+<h2 id="ie-ch05-full-27" data-nav-heading data-depth="1">5.6 課堂實作與後續課程</h2>
+<h3 id="ie-ch05-full-28" data-nav-heading data-depth="2">5.6.1 試算表從回測開始</h3>
+<p>用第 1 至 6 週需求建立試算表，預測欄只引用目標週以前的資料，並計算第 4 至 6 週 MAE。再加入第 7 週實際值 115 組，比較兩種方法在這一週的絕對誤差。</p>
+<h3 id="ie-ch05-full-29" data-nav-heading data-depth="2">5.6.2 試著重新規劃一個尖峰</h3>
+<p>將第 8 週需求改成 145 組。沿用平準方案的正常生產量，求三週合計最少加班量，並列出一組可行的加班配置，使每週不欠交且第 9 週期末至少保有 10 組。解釋「第 8 週剛好交完」與「整個計畫可行」兩種條件的差異。</p>
+<h3 id="ie-ch05-full-30" data-nav-heading data-depth="2">5.6.3 用第三個規則重排並核對</h3>
+<p>假設同時到達的四張工單依 A、B、C、D 登記，用先到先做（FCFS）重算第 5.5 節的四個指標。先自行計算，再請 AI 依你給定的假設檢查，或找出能改變規則優劣的一個條件。繳交時間軸、指標表和至少一項手算核對。</p>
+<h3 id="ie-ch05-full-31" data-nav-heading data-depth="2">5.6.4 大二、大三課程預習</h3>
+<div class="table-wrap"><table><tbody><tr><th>後續課程</th><th>從本章帶走的問題</th><th>會繼續學到的方法</th></tr><tr><td>工程統計／需求預測</td><td>預測誤差有多大、方向是否持續一致？</td><td>時間序列回測、指數平滑、預測區間</td></tr><tr><td>生產與作業管理</td><td>總量如何拆成品項、物料和日期？</td><td>總合計畫、主生產排程、MRP</td></tr><tr><td>作業研究</td><td>有限制時，怎麼找成本最低的可行決策？</td><td>線性規劃、整數規劃</td></tr><tr><td>排程／系統模擬</td><td>到件和故障會怎麼改變各規則的效果？</td><td>多機排程、離散事件模擬</td></tr></tbody></table></div>
+<h2 class="prompt-heading prompt-summary" id="ie-ch05-full-32" data-nav-heading data-depth="1">本章整理</h2>
+<p>預測提供需求估計與誤差，生產計畫把需求、庫存和產能寫進同一張表，物料規劃倒推出零件到貨與下單日期，現場排程將工單落到設備時間軸。從上一層接收資料後，每一層都要重新檢查自己的限制。</p>
+<details class="teacher-notes"><summary>教師用：參考解答與授課安排（點選展開）</summary><h2 id="ie-ch05-full-33" data-nav-heading data-depth="1">教學附錄｜參考解答與授課安排</h2>
+<h3 id="ie-ch05-full-34" data-nav-heading data-depth="2">三個練習的核對值</h3>
+<p>5.6.1 第 7 週樸素法絕對誤差 15 組，三期平均 5 組；這是單週結果。5.6.2 三週需求共 345 組，加上期末目標 10 組，扣起始庫存 10 組和正常產量 330 組，最少加班 15 組，其中截至第 8 週至少要完成 5 組加班量。例如第 8 週加班 15 組，三週期末庫存為 30、10、10 組。也可第 8 週加班 5 組、第 9 週加班 10 組，期末為 30、0、10 組。5.6.3 FCFS 完工時間依序為 5、7、10、14；平均流程時間 9 小時，總逾期與最大逾期均為 6 小時，逾期 1 單。</p>
+<h3 id="ie-ch05-full-35" data-nav-heading data-depth="2">課堂安排</h3>
+<p>先讓學生用 10 分鐘算兩個預測，再分組完成庫存表和工單時間軸。各組選一項績效指標說明推薦方案，並說出一個會讓原方案失去可行性或改變選擇的條件。</p>
+</details><h2 id="ie-ch05-full-36" data-nav-heading data-depth="1">參考資料與來源說明</h2>
+<ul>
+<li>Hyndman 與 Athanasopoulos，《Forecasting: Principles and Practice》第 3 版，第 5 章，供延伸閱讀時間序列預測、誤差及滾動回測。 https://otexts.com/fpp3/toolbox.html</li>
+<li>MIT OpenCourseWare，Introduction to Manufacturing Systems，Material Requirements Planning，供延伸閱讀物料表展開與提前期倒推。 https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/4eec617bb52d64f4ea1bed6d9905bc00_MIT2_854F16_MatrialRequire.pdf</li>
+<li>MIT OpenCourseWare，Manufacturing Systems Analysis，Scheduling: Real-time Control of Manufacturing Systems，供延伸閱讀現場派工規則。 https://ocw.mit.edu/courses/2-852-manufacturing-systems-analysis-spring-2010/d2c30252f2f2b4293e039a3d2530b2de_MIT2_852S10_control.pdf</li>
+</ul>
 
 </article>
     <nav class="bottom-nav" aria-label="章節移動"><button class="nav-button" id="prev-section" type="button">← 上一節</button><span class="shortcut">鍵盤 ← → 換節｜＋ − 調字｜F 全螢幕</span><button class="nav-button" id="next-section" type="button">下一節 →</button></nav>

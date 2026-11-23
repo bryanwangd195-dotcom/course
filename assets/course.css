@@ -210,5 +210,6 @@ body.sidebar-collapsed .main { margin-left: 0; }
 }
 
 /* Keep chapter references readable on narrow screens. */
-.content-page[data-chapter="4"] { overflow-wrap: anywhere; }
+.content-page[data-chapter="4"],
+.content-page[data-chapter="5"] { overflow-wrap: anywhere; }
 
