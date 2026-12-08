@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="碩士在職專班研究方法第一至三章課堂講義">
-  <title>研究方法｜第1–3章課堂講義</title>
+  <meta name="description" content="碩士在職專班研究方法第一至四章課堂講義">
+  <title>研究方法｜第1–4章課堂講義</title>
   <style>
     :root {
       --navy-950: #071426;
@@ -621,6 +621,32 @@
 .ch03-figure {margin:24px 0;padding:12px;border:1px solid var(--line);border-radius:14px;background:white;}
 .ch03-figure img {display:block;width:100%;max-width:100%;height:auto;cursor:zoom-in;}
 .ch03-figure figcaption {margin-top:10px;text-align:center;color:var(--muted);font-size:.85em;}
+
+    .ch04-tools {display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+    .ch04-tools button {font:inherit;padding:.4em .75em;cursor:pointer;}
+    .ch04-papers {display:grid;gap:12px;}
+    .ch04-papers fieldset {min-width:0;border:1px solid var(--line);border-radius:12px;padding:12px;}
+    .ch04-papers legend {font-weight:700;}
+    .ch04-papers input {max-width:100%;font:inherit;}
+    .ch04-papers [hidden] {display:none;}
+    #full-material-4 {min-width:0;overflow-wrap:anywhere;}
+    #full-material-4 .table-wrap {max-width:100%;overflow-x:auto;}
+    #full-material-4 table {min-width:0;}
+    #full-material-4 .table-wrap:focus-visible, #full-material-4 a:focus-visible, #full-material-4 button:focus-visible, #full-material-4 input:focus-visible {outline:2px solid #1768ac;outline-offset:3px;}
+    #full-material-4 [id^="ch04-"] {scroll-margin-top:105px;}
+    @media (max-width:680px) {
+      #full-material-4 table {min-width:34rem;}
+    }
+    @media print {
+      body:has(#full-material-4.is-active) .chapter {display:none!important;}
+      #full-material-4.is-active {display:block!important;}
+      #full-material-4 .ch04-tools, #full-material-4 .ch04-papers input,
+      #full-material-4 .ch04-papers label, #full-material-4 .ch04-papers a {display:none!important;}
+      #full-material-4 .table-wrap {overflow:visible;}
+      #full-material-4 table {width:100%;min-width:0;font-size:9pt;table-layout:fixed;}
+      #full-material-4 tr {break-inside:avoid;}
+      #full-material-4 thead {display:table-header-group;}
+    }
 </style>
   <link rel="stylesheet" href="../../assets/theme.css">
 </head>
@@ -630,7 +656,7 @@
       <div class="brand">
         <p class="brand-kicker">碩士在職專班</p>
         <h1>研究方法</h1>
-        <p>教師課堂講義｜第 1–3 章</p>
+        <p>教師課堂講義｜第 1–4 章</p>
       </div>
       <nav class="course-tree" aria-label="課程目錄">
         <section class="tree-chapter" data-tree-chapter="1">
@@ -660,6 +686,12 @@
           </div>
         </section>
 <section class="tree-chapter" data-tree-chapter="3"><button class="tree-toggle chapter-tree-toggle" type="button" data-target-chapter="3" aria-expanded="false" aria-controls="chapter-tree-3">第 3 章　從營區實務尋找研究方向與搜尋論文</button><div class="tree-children" id="chapter-tree-3"><div class="tree-resource"><button class="tree-toggle resource-toggle" type="button" data-target-chapter="3" data-view="guide" aria-expanded="false" aria-controls="toc-3-guide">課程導讀</button><div class="resource-panel" id="toc-3-guide"><div class="toc" data-toc-chapter="3" data-toc-view="guide"></div></div></div><div class="tree-resource"><button class="tree-toggle resource-toggle" type="button" data-target-chapter="3" data-view="full" aria-expanded="false" aria-controls="toc-3-full">完整教材</button><div class="resource-panel" id="toc-3-full"><div class="toc" data-toc-chapter="3" data-toc-view="full"></div></div></div></div></section>
+<section class="tree-chapter" data-tree-chapter="4">
+<button class="tree-toggle chapter-tree-toggle" type="button" data-target-chapter="4" aria-expanded="false" aria-controls="chapter-tree-4">第 4 章　閱讀學位論文與撰寫摘要報告</button>
+<div class="tree-children" id="chapter-tree-4">
+<div class="tree-resource"><button class="tree-toggle resource-toggle" type="button" data-target-chapter="4" data-view="guide" aria-expanded="false" aria-controls="toc-4-guide">課程導讀</button><div class="resource-panel" id="toc-4-guide"><div class="toc" data-toc-chapter="4" data-toc-view="guide"></div></div></div>
+<div class="tree-resource"><button class="tree-toggle resource-toggle" type="button" data-target-chapter="4" data-view="full" aria-expanded="false" aria-controls="toc-4-full">完整教材</button><div class="resource-panel" id="toc-4-full"><div class="toc" data-toc-chapter="4" data-toc-view="full"></div></div></div>
+</div></section>
 </nav>
     </aside>
 
@@ -2804,6 +2836,712 @@
 </ul>
 <p>配套閱讀清單：〈軍方研究六大領域：90篇研究清單與工管、資訊、管理選題導引〉（2026-10-03）。本章示例依据公開題名與摘要整理，不表示已完成全部全文閱讀。正式摘要報告應核對原文與頁碼。</p>
 </section></div>
+<div id="chapter-4" class="chapter" data-chapter="4"><h1 id="ch04-guide">第4章　閱讀學位論文與撰寫摘要報告</h1>
+<h1>先用五章定位證據</h1><h2>課堂任務</h2><p>先讀摘要與目次。替每篇各寫一句研究目的，再到方法章找資料來源，到結果章記下能支持主張的表號。</p><p><a class="paired-link" href="#ch04-4-1">五章架構 →</a></p>
+<h1>比較三篇的方法與發現</h1><h2>課堂任務</h2><p>碳盤查看排放占比的分母，電力監控核對矩陣與正文，資安分類只比較同一模型、同一維度下的評估結果。每組交出三句有頁碼的結果句。</p><p><a class="paired-link" href="#ch04-4-4">方法比較 →</a></p>
+<h1>寫成可回查的摘要</h1><h2>課堂任務</h2><p>選一篇，用目的、文獻切入、資料與方法、發現、限制五格整理成 250–350 字。另寫一項可借用的做法和修訂後的暫定題目。</p><p><a class="paired-link" href="#ch04-4-7">摘要示範 →</a></p><h1>查讀、練習與評量</h1><h2>課堂產出</h2><p>先個人寫摘要，再交換一項主張回原文核對。用五項各 0–2 分檢查目的與文獻、資料與方法、發現與證據、限制與措辭，以及對自己題目的轉用。</p><p><a class="paired-link" href="#ch04-papers">本章論文</a> <a class="paired-link" href="#ch04-4-5">結果核對</a> <a class="paired-link" href="#ch04-4-8">練習與評量</a></p></div>
+<div id="full-material-4" class="full-material" data-full-chapter="4"><h1>第4章　閱讀學位論文與撰寫摘要報告</h1>
+<p class="ch04-tools"><a class="paired-link" href="#ch04-papers">本章論文</a> <a class="paired-link" href="#ch04-4-4">研究方法</a> <a class="paired-link" href="#ch04-4-5">結果比較</a> <a class="paired-link" href="#ch04-4-7">摘要示範</a> <button type="button" id="ch04-print">列印本章</button></p>
+<section class="full-section"><h1 id="ch04-papers">本章論文與原文位置</h1><p>請先向課堂取得三份論文。選取手上的 PDF 後即可開啟指定頁，檔案留在你的裝置。若閱讀器沒有跳頁，請按下列頁碼翻查。</p><div class="ch04-papers"><fieldset><legend>碳盤查</legend><p><strong>陳岳廷（2026）</strong>《國軍營區溫室氣體排放及減量之探討－以南部某營區為例》</p><p>印刷頁 46，表 4-1（PDF 第 46 頁）</p><label for="ch04-pdf-carbon">選擇手上的 PDF</label> <input id="ch04-pdf-carbon" type="file" accept=".pdf,application/pdf" data-ch04-pdf-page="46"> <a class="paired-link" data-ch04-open hidden>開啟原文 ↗</a></fieldset>
+<fieldset><legend>電力監控</legend><p><strong>陳佩玲（2026）</strong>《營區電力監控系統之研究》</p><p>印刷頁 38，表 4-5（PDF 第 47 頁）</p><label for="ch04-pdf-power">選擇手上的 PDF</label> <input id="ch04-pdf-power" type="file" accept=".pdf,application/pdf" data-ch04-pdf-page="47"> <a class="paired-link" data-ch04-open hidden>開啟原文 ↗</a></fieldset>
+<fieldset><legend>資安分類</legend><p><strong>洪馨惠（2024）</strong>《機器學習於營區通信器材資安違規事件分類之研究》</p><p>印刷頁 29，表 13（PDF 第 40 頁）</p><label for="ch04-pdf-classification">選擇手上的 PDF</label> <input id="ch04-pdf-classification" type="file" accept=".pdf,application/pdf" data-ch04-pdf-page="40"> <a class="paired-link" data-ch04-open hidden>開啟原文 ↗</a></fieldset></div></section>
+<section class="full-section"><h1 id="ch04-intro">章首導讀</h1>
+<p>請把三篇論文的中文摘要放在桌上，先找出每篇聲稱完成的事。營區碳盤查算出外購電力的排放占比，電力監控研究分析專家判斷中的關鍵因素，資安分類研究比較模型的分類表現。三篇都從營區實務出發，讀到第四章時，卻分別看到排放清冊、專家評估矩陣和模型評估表。</p>
+<p>想一想，若有人拿這三篇報告說「措施證明有效」，你會請他翻哪一頁？本章從這個問題開始。每讀完一個章節，先把三篇放在一起比較，再留下可以放進摘要的一句話。讀完後，每人選一篇完成摘要報告，並從中借用一個研究做法，修訂第三章的暫定題目。</p>
+</section>
+<section class="full-section"><h1 id="ch04-goals">本章學習目標</h1>
+<ul>
+<li>說明學位論文常見五章的功能，辨識量化、質性與應用研究各自適合的寫法。</li>
+<li>依緒論、文獻探討、研究方法、結果、結論的順序，定位三篇論文的重點。</li>
+<li>說明三篇研究為何採用不同的資料與方法，以及各自能回答什麼問題。</li>
+<li>回到原文核對一項結果的表號、單位、條件與適用範圍。</li>
+<li>寫出一份約 250–350 字的摘要，另列可借用的做法與修訂後的暫定題目。</li>
+</ul>
+</section>
+<section class="full-section"><h1 id="ch04-4-1">4.1　學位論文的五章架構與閱讀路線</h1>
+<section class="full-subsection"><h2 id="ch04-4-1-1">4.1.1　五大章各自要交代什麼？</h2>
+<p>許多應用型學位論文採用「緒論、文獻探討、研究方法、研究結果、結論與建議」的五章架構。本章三篇案例也循這條路徑。學校格式與研究傳統不同，作者可能把結果與討論分開，也可能在質性研究中依主題安排分析章。閱讀時先辨認每一章承擔的工作，再看章名和章數。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>常見章節</th>
+<th>讀者想知道什麼？</th>
+<th>讀這一章應找到的內容</th>
+<th>要與哪一章核對？</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>第一章　緒論</td>
+<td>為什麼做？具體要回答什麼？</td>
+<td>背景、動機、目的或問題，以及場域、對象或期間</td>
+<td>到第三章找回答方式，到第五章核對有無回答</td>
+</tr>
+<tr>
+<td>第二章　文獻探討</td>
+<td>前人知道什麼？本文如何接下去？</td>
+<td>概念定義、理論或分析架構、前人研究的共同點與差異</td>
+<td>到第三章找哪些定義或分類真正用進設計</td>
+</tr>
+<tr>
+<td>第三章　研究方法</td>
+<td>作者如何取得、處理與分析證據？</td>
+<td>研究設計、對象與資料、工具或程序、分析策略與品質檢查</td>
+<td>到第四章核對樣本、資料、步驟及指標</td>
+</tr>
+<tr>
+<td>第四章　研究結果與討論</td>
+<td>發現了什麼？如何解讀？</td>
+<td>結果、表圖或其他分析材料，以及與研究問題和文獻的對話</td>
+<td>回看第二章及第三章，核對概念用法、輸出和分析條件</td>
+</tr>
+<tr>
+<td>第五章　結論與建議</td>
+<td>研究問題最後怎麼回答？可以用到哪裡？</td>
+<td>主要結論、限制、建議及後續研究</td>
+<td>回第四章找支持各項結論的證據</td>
+</tr>
+</tbody></table></div>
+<p>五章之間有一條可追查的線索。以碳盤查論文為例，緒論要找排放熱點，文獻界定排放範疇，方法說明怎麼建立清冊，結果呈現各排放來源的占比，結論再把這些發現轉成管理建議。若改問「更換空調後省了多少電」，就需要取得實施後的用電資料，並建立合適的比較基準。問題改變時，後面幾章也會跟著調整。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-1-2">4.1.2　先分清楚研究取徑、研究設計與分析方法</h2>
+<p><strong>研究取徑</strong>說明研究以什麼形式的證據回答問題。量化研究以數值測量、比較或估計為主。質性研究側重分析經驗、意義、過程與脈絡。混合方法研究結合量化與質性資料，還需要交代兩種證據在哪一步互相補充或檢驗，讀者才能判斷整合的程度。「非量化」是很廣的說法，撰寫方法時宜進一步說明自己採用的是訪談研究、質性文件分析，或其他具體方法。</p>
+<p><strong>研究設計</strong>交代整個研究如何展開，例如橫斷式調查、單一個案或準實驗。<strong>資料蒐集方式</strong>說明使用問卷、訪談、觀察或既有紀錄。<strong>分析方法</strong>才是把資料轉成答案的做法，例如迴歸分析、主題分析、排放係數換算或模型效能比較。一篇論文可能同時是「單一個案」、使用「活動紀錄及訪談」、採「排放係數換算並整理訪談內容」。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>閱讀時看到的名稱</th>
+<th>要再追問什麼？</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>個案研究</td>
+<td>個案邊界在哪裡？使用哪些資料？每種資料各能回答什麼？</td>
+</tr>
+<tr>
+<td>問卷研究</td>
+<td>問卷如何測量研究概念？對象如何抽取？問卷拿來做群體比較、關聯分析，還是其他用途？</td>
+</tr>
+<tr>
+<td>專家評估</td>
+<td>專家評的是重要性、相互影響，還是方案偏好？意見如何彙整？</td>
+</tr>
+<tr>
+<td>機器學習</td>
+<td>要評估分類或預測哪個結果？如何區分建模資料與評估資料？指標反映哪種錯誤或表現？</td>
+</tr>
+</tbody></table></div>
+<p>因此，有數字的論文也可能做盤查、專家決策分析或模型評估。有訪談的論文，也可能把訪談用來補充量化發現。三篇案例提供不同方法的實際讀法。下文另以假設情境說明問卷、準實驗與質性研究的寫法。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-1-3">4.1.3　先看摘要與目次，畫出閱讀路線</h2>
+<p>以下簡稱「碳盤查」「電力監控」與「資安分類」。把摘要中的「作者要做什麼」「使用什麼資料」「聲稱得到什麼結果」各畫一條線，再用目次找到核對位置。讀教材時使用論文印刷頁碼。PDF 頁序從封面算第 1 頁，電力正文頁碼加 9、資安正文頁碼加 11、碳盤查頁碼與 PDF 頁序相同。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>要找的內容</th>
+<th>碳盤查｜陳岳廷</th>
+<th>電力監控｜陳佩玲</th>
+<th>資安分類｜洪馨惠</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>中文摘要、目次</td>
+<td>摘要頁 2、目次頁 6–7</td>
+<td>摘要頁 II、目次頁 V–VI</td>
+<td>摘要頁 iii、目次頁 vii–viii</td>
+</tr>
+<tr>
+<td>第一章｜問題與目的</td>
+<td>頁 10–14，先讀 12–13</td>
+<td>頁 1–5，先讀 2–3</td>
+<td>頁 1–2，讀 1.2</td>
+</tr>
+<tr>
+<td>第二章｜概念如何被使用</td>
+<td>頁 15–29，先讀 27–29</td>
+<td>頁 6–26，先讀頁 6 的章首</td>
+<td>頁 3–8，先找 2.4、2.5</td>
+</tr>
+<tr>
+<td>第三章｜資料與方法</td>
+<td>頁 30–39，先讀 32、37–39</td>
+<td>頁 27–33，先讀 31–33</td>
+<td>頁 9–22，先讀 9–13、19–22</td>
+</tr>
+<tr>
+<td>第四章｜回查結果</td>
+<td>表 4-1，頁 46–47；訪談，頁 48–49</td>
+<td>表 4-5 與正文，頁 38；討論，頁 44</td>
+<td>表 9、13，頁 25、29；討論，頁 32–33</td>
+</tr>
+<tr>
+<td>第五章｜結論與限制</td>
+<td>結論頁 65–66、限制頁 68</td>
+<td>結論頁 46、限制頁 49</td>
+<td>結論及未來展望頁 35</td>
+</tr>
+</tbody></table></div>
+<p><strong>讀前練習</strong>　看完三篇摘要後，各寫一句「我想核對……」。例如，電力監控的摘要對維護成本有一項判斷，先在紙上寫下來，保留到 4.5 再翻結果表和正文。</p>
+</section>
+</section>
+<section class="full-section"><h1 id="ch04-4-2">4.2　比較第一章緒論｜作者究竟要回答什麼？</h1>
+<section class="full-subsection"><h2 id="ch04-4-2-1">4.2.1　緒論的寫法從研究問題開始</h2>
+<p>一個可用的緒論通常先交代讀者需要的情境，再說明具體疑問及其重要性，最後清楚交代研究目的、問題與範圍。背景可以從一個實務現象寫起，研究動機則指出這個現象讓我們有什麼問題想查。例如，「設備老化」可作為背景。「要先改善監測、維修或設備管理？目前還缺少排序依據」，才讓讀者理解為什麼需要這項研究。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>研究方向</th>
+<th>緒論可以怎麼提出問題？</th>
+<th>需要交代的範圍</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>量化描述研究</td>
+<td>某期間內，各類事件的分布有何差異？</td>
+<td>比較單位、期間、分類標準與分母</td>
+</tr>
+<tr>
+<td>量化關聯或效果研究</td>
+<td>兩項測量是否相關？新措施實施前後，結果有何變化？</td>
+<td>對象、變項、比較基準，以及研究能否處理替代解釋</td>
+</tr>
+<tr>
+<td>質性研究</td>
+<td>不同角色如何理解一項改變？遇到哪些困難？</td>
+<td>經驗所處的情境、對象與欲理解的過程</td>
+</tr>
+<tr>
+<td>個案或應用研究</td>
+<td>此場域的排放來源、重點因素或模型表現是什麼？</td>
+<td>個案邊界、可取得的資料、預期產出的清冊、架構或模型評估</td>
+</tr>
+</tbody></table></div>
+<p>研究目的與研究問題也可以互相檢查。目的寫「辨識某營區排放熱點」，問題就可寫「納入清冊的各排放來源如何分布？」若目的另外寫「檢驗減量成效」，方法章就得交代實施措施與比較方式。質性研究可用開放問句開始，再說明進入場域後如何調整焦點。量化研究若有足夠理論依據，可以提出可檢驗的假設。單純描述現況或探索問題時，可用清楚的研究問題帶出分析。</p>
+<p><strong>寫法示例</strong>　「本研究為了改善營區用電」還看不出要處理什麼。試寫成「本研究以某行政場域為例，描述一個年度的月份用電變動，並了解管理人員在高用電期間的因應方式」。前半句需要月用電紀錄，後半句需要能談實務經驗的人。讀者看到這句，已能預想到第三章應交代哪些資料。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-2-2">4.2.2　三篇論文的緒論怎麼收斂？</h2>
+<p>讀三篇的研究目的，把背景中的大問題和作者實際查證的問題分開。下表的問句是課堂改寫，原文以各篇的研究目的段落為準。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>論文</th>
+<th>從什麼現象開始？</th>
+<th>收斂後真正要讀的問題</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>碳盤查，頁 12–13</td>
+<td>營區用能來源多，且減量措施須配合運作需求。</td>
+<td>在南部某營區建立年度清冊後，哪些來源占比最高？推動減量有哪些管理條件？</td>
+</tr>
+<tr>
+<td>電力監控，頁 2–3</td>
+<td>裝備老化與故障後維修帶來供電及管理問題。</td>
+<td>專家如何判斷影響監控的因素？這些因素之間呈現什麼影響方向？</td>
+</tr>
+<tr>
+<td>資安分類，頁 1–2、23</td>
+<td>新接任者需要判讀既有事件紀錄，作者希望研究自動分類的可行性。</td>
+<td>按本研究的分類任務和資料設定，所比較的模型哪一個表現較佳？</td>
+</tr>
+</tbody></table></div>
+<p>三篇題目的差異從動詞就能看出來。碳盤查做的是<strong>盤點與辨識</strong>，電力監控做的是<strong>評估與分析關係</strong>，資安分類做的是<strong>比較模型表現</strong>。如果把三篇都摘要成「為提升營區管理效率」，讀者便不知道各篇最後要交出一份清冊、一個構面關係圖，還是一張模型評估表。</p>
+<p><strong>邊讀邊寫</strong>　用「作者以＿＿為對象，旨在＿＿」替三篇各寫一句。以資安分類為例，可寫「作者以既有資安事件紀錄為研究材料，比較不同模型在事件分類上的表現」。接著圈出「比較」，回第三章找作者用什麼方式比較。</p>
+</section>
+</section>
+<section class="full-section"><h1 id="ch04-4-3">4.3　比較第二章文獻探討｜概念後來用在哪裡？</h1>
+<section class="full-subsection"><h2 id="ch04-4-3-1">4.3.1　依概念、爭點或方法整理文獻</h2>
+<p>文獻探討的第一項工作是界定研究用語。假設兩篇文章都談「用電效率」，一篇用每月總用電量，另一篇以每單位面積的用電量衡量，讀者就要追問兩個數字各能回答什麼。文獻章接著要整理已知和未明之處，並說明這些知識要怎麼用於自己的研究。</p>
+<ul>
+<li><strong>依概念或變項組織</strong>。量化論文可以分別整理主要變項的定義、衡量方式與既有研究結果，再討論這些變項的關係。收尾時交代採用哪一種定義，及它能否用現有資料測量。</li>
+<li><strong>依主題、經驗或爭點組織</strong>。質性論文可整理不同角色對制度或事件的解釋，指出值得進一步了解的過程。前人概念可協助設計訪談與初步閱讀，方法章仍要交代分析如何容納新出現的觀點。</li>
+<li><strong>依問題、標準與可用方法組織</strong>。應用論文可先界定任務，再說明既有分類、技術或評估方法，最後解釋何者適用於研究場域。碳盤查的排放範疇、電力監控的評估構面、資安分類的任務與分析工具，都可用這條路線理解。</li>
+</ul>
+<p>一段文獻探討可從「這些研究共同指出什麼」開始，再寫「哪些差異來自資料、場域或定義」，最後交代「本文因此採用哪個概念或比較方式」。第三章再把概念寫成可執行的資料蒐集與分析程序。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-3-2">4.3.2　從第二章追到第三章的研究設計</h2>
+<p>先讀第二章的段落標題，再翻第三章的圖表。找出一個概念或分類在兩章都出現，並說明它實際用來完成什麼。本節練的是從文獻一路追到研究設計。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>論文</th>
+<th>第二章從哪裡切入？</th>
+<th>怎麼接到第三章？</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>碳盤查</td>
+<td>頁 27–29 說明直接排放、能源間接排放、其他間接排放及清冊流程。</td>
+<td>頁 32 表 3-1 把排放分類放進盤查程序，用來界定哪些資料要蒐集、結果如何入冊。</td>
+</tr>
+<tr>
+<td>電力監控</td>
+<td>頁 6 的章首先整理電力設備與故障、維護成本、智慧監測三個方向。</td>
+<td>頁 33 表 3-1 把三個方向寫成三構面、十二項準則，提供專家評估的共同框架。</td>
+</tr>
+<tr>
+<td>資安分類</td>
+<td>頁 6–8 整理既有事件類別及資料探勘，用以界定分類任務和可採用的分析方向。</td>
+<td>頁 9–13 把既有類別變成案例標記，並將文字資料轉為模型可使用的形式。</td>
+</tr>
+</tbody></table></div>
+<p>同樣叫「分類」，用途並不相同。碳盤查依排放來源建立清冊欄位，資安分類由既有分類規則建立事件標記。電力監控則把文獻主題整理成構面和準則，供專家判斷因素間的關係。摘要只需保留能解釋研究設計的概念。例如「研究以三類排放範疇界定盤查資料」，就說清楚了文獻如何進入方法。</p>
+<p><strong>邊讀邊寫</strong>　任選一欄，完成「第二章的＿＿，到第三章變成＿＿，用來＿＿」，並記下兩處頁碼。</p>
+</section>
+</section>
+<section class="full-section"><h1 id="ch04-4-4">4.4　比較第三章研究方法｜證據是怎麼來的？</h1>
+<section class="full-subsection"><h2 id="ch04-4-4-1">4.4.1　第三章的共同骨架</h2>
+<p>寫方法章時，先寫一小段交代研究問題、設計與證據的關係，再依讀者理解順序安排內容。閱讀方法章，也可用下列六個位置檢查作者是否把做法交代清楚。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>應交代的內容</th>
+<th>寫法與閱讀重點</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>研究設計與理由</td>
+<td>要描述、比較、估計、理解或評估什麼？為何用這種設計？</td>
+</tr>
+<tr>
+<td>研究範圍、對象或資料單位</td>
+<td>說清楚觀察單位是人、事件、文件或場域，並交代期間、選取方式與納入條件。</td>
+</tr>
+<tr>
+<td>工具、材料與定義</td>
+<td>問卷如何計分、訪談如何引導、分類如何定義、紀錄用哪種單位。</td>
+</tr>
+<tr>
+<td>蒐集或實施流程</td>
+<td>交代資料從哪裡來、按什麼步驟取得、如何整理以及怎麼處理缺漏。</td>
+</tr>
+<tr>
+<td>分析如何對應研究問題</td>
+<td>每個問題用哪項比較、估計、編碼、換算或模型評估回答？會產生什麼表、圖或分析結果？</td>
+</tr>
+<tr>
+<td>品質與適用範圍</td>
+<td>依研究設計說明測量品質、資料查核、研究者角色或評估條件，並交代資料使用與去識別化方式。</td>
+</tr>
+</tbody></table></div>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-4-2">4.4.2　量化研究的寫法｜從測量與設計讀到分析</h2>
+<p>量化研究先說明每個概念如何變成可觀察的數值。例如「工作效率」可以是完成一件業務所需分鐘數，也可以是某段時間完成的件數。方法章要寫清楚操作定義、記錄起訖點、單位與比較條件。接著交代如何取得資料、估計什麼量，以及比較時需要留意哪些條件。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>常見設計或目的</th>
+<th>方法章要寫哪些內容？</th>
+<th>常見分析及可解讀的結果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>描述現況</td>
+<td>指標、分母、資料期間、缺漏與排除規則</td>
+<td>次數、比例、集中趨勢與分布。若各組規模不同，可用適當分母比較。</td>
+</tr>
+<tr>
+<td>問卷調查與關聯研究</td>
+<td>母群、抽樣與納入條件、量表定義和計分、有效樣本、缺失處理</td>
+<td>相關可描述兩個測量的關係。迴歸可估計納入其他變項後的關係，寫作時交代變項、方向和估計的不確定性。</td>
+</tr>
+<tr>
+<td>群體比較</td>
+<td>先說各組是不同人，還是同一批人重複測量，再寫比較指標與檢定條件。</td>
+<td>獨立組與配對資料要用相應的分析。結果可報差異大小及不確定性，並說明各組情境。</td>
+</tr>
+<tr>
+<td>實驗或準實驗</td>
+<td>寫清楚介入、分組方式、比較組、前後測時點，以及可能影響結果的情境。</td>
+<td>有比較組時，可檢視兩組的變化差異。單組前後測可描述受測者的前後變化，解讀時須考慮同期事件、熟練或其他變化。</td>
+</tr>
+<tr>
+<td>次級資料或定量盤查</td>
+<td>說明原始紀錄用途、涵蓋範圍、資料清理、換算規則、係數及單位。</td>
+<td>描述分布、換算總量與占比。清冊占比受納入範圍影響，跨場域比較前要先核對邊界與單位。</td>
+</tr>
+</tbody></table></div>
+<p><strong>怎麼寫一段量化方法</strong>　假設想了解某行政流程改版後的處理時間，可先寫「以每筆案件為分析單位，以收件至完成的分鐘數為指標，採相同的起訖定義整理改版前後各四週的紀錄，並記錄案件類別與缺件情形」。分析時可先比較件數及時間分布，再看案件組成是否改變。若同一人提供多次量測，也要交代如何處理紀錄間的關聯。是否能進一步估計改版效果，取決於比較設計能否排除其他原因。</p>
+<p><strong>讀法提醒</strong>　看見問卷題數、信度數字或軟體名稱後，仍應找到「量表怎麼定義」「樣本怎麼來」「哪個分析對應哪個問題」。若文中稱兩個變項有顯著關係，再看估計值、方向和樣本情境。統計顯著性與實務重要性是兩種判斷。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-4-3">4.4.3　質性研究的寫法｜從情境與取材讀到詮釋</h2>
+<p>質性研究常用來了解參與者如何理解變化、實際怎麼做、遇到哪些困難及這些困難如何形成。方法章要交代選擇場域與參與者的理由、研究者如何進入情境，以及如何從訪談、觀察或文件整理出有根據的理解。讀者應能從結果回查到材料，也應看見資料中意見不同的地方。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>可用方法</th>
+<th>第三章怎麼交代</th>
+<th>第四章可呈現的成果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>半結構式訪談</td>
+<td>說明為何選這些角色、訪談提綱如何連到研究問題、如何記錄、轉寫及整理。</td>
+<td>依主題比較經驗，搭配去識別化引文和相異觀點。</td>
+</tr>
+<tr>
+<td>焦點團體</td>
+<td>說明分組方式、引導題、主持與記錄流程，並交代如何處理發言差異。</td>
+<td>共同看法、爭議及互動如何形塑討論。涉及職位差異時，可交代哪些意見較難在團體中表達。</td>
+</tr>
+<tr>
+<td>觀察</td>
+<td>說明觀察對象、時間、研究者角色、記錄方式及如何區分現場描述與解釋。</td>
+<td>行動、互動與作業過程，附可回查的觀察紀錄。</td>
+</tr>
+<tr>
+<td>質性文件分析</td>
+<td>說明文件如何選取、何時與為何形成、使用哪些分析單位，以及如何對照不同文件與脈絡。</td>
+<td>概念如何使用、規範與執行有何落差，並標示文件或段落位置。</td>
+</tr>
+</tbody></table></div>
+<p>訪談、觀察和文件是取材方式。<strong>主題分析</strong>可用來找出反覆出現的意義與不同觀點。寫作時可交代如何閱讀資料、標記片段、形成與修訂主題，再用相符及相異材料檢查解讀。若問題著重「一項作業如何發生」，也可按事件順序重建過程，比較不同角色在各階段的敘述。方法章應說明作者實際採了哪些做法，例如果有比對不同材料、保留分析備忘錄或與同儕討論解讀，寫清楚是如何做的。</p>
+<p><strong>怎麼寫一段質性方法</strong>　假設想理解新進人員如何學會一項行政業務，可寫「依實際參與交接的角色選取新進人員與帶教者，分別訪談其遇到的困難、求助過程及對既有文件的使用方式。將資料依作業階段整理，比對兩類角色的敘述，再回查出現不同看法的案例」。結果章可呈現共通難題及角色間落差，並保留訪談情境，讓讀者判斷可否參考到自己的場域。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-4-4">4.4.4　個案研究、混合方法、專家評估及模型驗證</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>方法或設計</th>
+<th>第三章應增加哪些小節？</th>
+<th>最容易看懂的結果形式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>個案研究</td>
+<td>個案選擇理由、邊界、期間、各項資料來源、如何比對材料。</td>
+<td>一個場域內的多面向解釋，例如年度清冊加上管理條件。</td>
+</tr>
+<tr>
+<td>量化及質性資料整合</td>
+<td>交代兩類資料各回答哪個問題、蒐集先後順序、何時放在一起解讀。若兩者有出入，說明如何處理。</td>
+<td>把數值發現與訪談主題並排，說明哪些相符、哪些提供不同資訊。</td>
+</tr>
+<tr>
+<td>專家決策分析</td>
+<td>專家條件、評估構面與尺度、資料彙整規則、分析程序及指標意義。</td>
+<td>構面影響方向、優先順序或方案評估結果。可否用於其他情境，須考慮專家組成與問題範圍。</td>
+</tr>
+<tr>
+<td>分類與預測模型</td>
+<td>定義樣本、目標標記和輸入資料，交代前處理、比較基準、訓練與評估安排、指標與適用範圍。</td>
+<td>同一比較條件下的表現、錯誤樣態及模型在哪些資料上做過驗證。</td>
+</tr>
+</tbody></table></div>
+<p>碳盤查以年度活動數據估算排放，訪談補充管理條件。讀者可問，作者在哪裡把兩類資料放在一起解釋？例如，清冊找出了外購電力熱點，訪談則提供設備更新與預算程序的脈絡。這兩種證據各自有來源和範圍。若論文主張某項措施已產生減量，另需回查該措施、比較基準與減量資料。</p>
+<p>電力監控採 DEMATEL，讀者應追查專家評的是構面間的影響程度，及這些評估怎麼轉成矩陣和方向。方法章看清楚指標定義，結果章才看得懂正負號代表什麼。資安分類則要追查各模型是否使用相同的比較基準；若作者用了重新取樣，讀者也可問這個步驟是在哪些資料上做、評估資料如何安排。原文交代到哪裡，摘要就保留到哪裡。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-4-5">4.4.5　把方法章改寫成可使用的小節順序</h2>
+<p>同一套共同骨架可以調整順序。比較下列小節會發現，量化問卷需要較多篇幅交代測量，質性訪談需要讓讀者理解取材與詮釋過程，模型研究則要清楚說明評估條件。安排小節時，先讓讀者看到本研究如何回答研究問題，再補上執行細節。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>論文類型</th>
+<th>第三章小節安排示例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>量化問卷</td>
+<td>研究架構與問題 → 母群及抽樣 → 變項與量表 → 施測及資料整理 → 統計分析</td>
+</tr>
+<tr>
+<td>量化介入評估</td>
+<td>研究設計 → 對象、分組及介入 → 前後測工具 → 實施流程 → 比較方式與干擾因素</td>
+</tr>
+<tr>
+<td>質性訪談</td>
+<td>場域與問題 → 角色選擇及研究者角色 → 訪談與紀錄 → 編碼及詮釋 → 品質檢查與資料保護</td>
+</tr>
+<tr>
+<td>結合盤查與訪談的個案</td>
+<td>個案邊界 → 活動紀錄與換算 → 訪談對象與提綱 → 兩類資料各自分析及整合</td>
+</tr>
+<tr>
+<td>專家評估</td>
+<td>構面與準則 → 專家選擇 → 評估程序與尺度 → 彙整及指標判讀</td>
+</tr>
+<tr>
+<td>分類模型</td>
+<td>資料範圍與標記 → 前處理 → 模型與比較基準 → 評估流程與指標</td>
+</tr>
+</tbody></table></div>
+<p>若採混合方法，可由數值發現帶出訪談問題。例如先從每月紀錄找出用電高峰，再向相關人員追查高峰期間的運作情形。也可先以訪談了解現象，再依訪談整理可量測的項目。撰寫時交代順序為何、第二階段怎麼接第一階段，以及哪些結果最後一起解讀。閱讀碳盤查一文時，可以用這些問題檢查作者呈現了哪些連結。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-4-6">4.4.6　把三篇的資料、方法與研究問題放在一起</h2>
+<p>三篇都用了數字。讀方法時先辨認數字的來源，接著問每個數字代表什麼。相同的寫作順序適用於三篇：<strong>對象或範圍 → 原始資料 → 處理方式 → 預期輸出</strong>。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>論文</th>
+<th>對象和資料</th>
+<th>怎麼分析？</th>
+<th>方法可回答什麼？</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>碳盤查，頁 30–39、46、48</td>
+<td>一個營區、2025 年。用電、燃料等活動紀錄，另有三位管理與維護相關人員的訪談。</td>
+<td>依排放範疇整理活動資料，以排放係數換算二氧化碳當量，再用訪談理解管理條件。</td>
+<td>各排放來源在既定邊界內的占比，以及受訪者所述的執行困難。</td>
+</tr>
+<tr>
+<td>電力監控，頁 27、30–33</td>
+<td>七位具電力或維運相關經驗的專家，提供構面及準則間的評估。</td>
+<td>用決策實驗室分析法（DEMATEL）彙整判斷，以矩陣呈現影響方向與程度。</td>
+<td>此組專家判斷下，哪些構面較偏向影響其他構面，哪些較偏向受影響。</td>
+</tr>
+<tr>
+<td>資安分類，頁 9–13、19–23</td>
+<td>某指揮部 2018–2023 年的 1,036 筆既有事件紀錄。</td>
+<td>將案例標記並轉為數值特徵，對照決策樹、邏輯迴歸、隨機森林的評估指標。</td>
+<td>這批資料與設定下，哪些分類模型表現較佳。</td>
+</tr>
+</tbody></table></div>
+<p>三位訪談人員、七位專家、1,036 筆紀錄，分別提供質性說明、評估意見與實驗材料。比較時應問「這類資料與研究問題是否相配」。例如，有了訪談可以理解減量推動的障礙，仍要靠活動紀錄與換算得到排放量。要檢驗電力監控方案實際導入後的改善，還需要運轉或維修紀錄，專家評估本身提供的是規劃方向。</p>
+<p><strong>邊讀邊寫</strong>　挑一篇寫成兩句方法摘要。第一句交代資料從哪裡來，第二句交代作者如何分析。交換給同學，請他指出你的對象、資料和方法各是哪幾個字。</p>
+</section>
+</section>
+<section class="full-section"><h1 id="ch04-4-5">4.5　比較第四章結果｜三種數字各說明什麼？</h1>
+<p><a class="paired-link" href="#ch04-papers">開啟本章論文的原文位置</a></p><section class="full-subsection"><h2 id="ch04-4-5-1">4.5.1　第四章的寫法隨證據改變</h2>
+<p>結果章常按研究問題、假設或主題排列。每一小節先告訴讀者要回答哪一題，再呈現證據，最後用一兩句解讀。討論可以接在各小節後，也可以集中處理。討論要回答「這個發現怎麼理解、與前人有何異同、還有哪些解釋」，以及這項發現在何種條件下成立。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>資料與分析</th>
+<th>結果段落怎麼組織？</th>
+<th>討論時應追問</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>量化調查或介入評估</td>
+<td>先交代分析樣本，再依問題報方向、差異大小與適當的變異或不確定性資訊。</td>
+<td>有多少差異？對象、測量或其他同期事件能否解釋結果？</td>
+</tr>
+<tr>
+<td>質性研究</td>
+<td>依主題、過程或角色對照組織。先陳述分析發現，再用引文、觀察或文件支持。</td>
+<td>有哪些相異觀點？研究者如何從材料推到判斷？哪些脈絡會影響轉用？</td>
+</tr>
+<tr>
+<td>盤查及訪談</td>
+<td>分別呈現盤查範圍、各來源數值及訪談主題，再說兩者如何對應。</td>
+<td>排放占比的分母包含哪些來源？訪談是補充管理經驗，還是有其他資料可證實機制？</td>
+</tr>
+<tr>
+<td>專家評估</td>
+<td>依構面或方案呈現判斷結果，註明指標、方向及依據。</td>
+<td>結果呈現的是誰的判斷？排序、方向及正文陳述是否一致？</td>
+</tr>
+<tr>
+<td>分類與預測模型</td>
+<td>依同一比較條件報模型、資料組別與指標，再說明特定錯誤或表現限制。</td>
+<td>特定指標回答什麼？資料、設定或比較基準改變後，結果是否仍成立？</td>
+</tr>
+</tbody></table></div>
+<p><strong>對照寫法</strong>　量化結果可以寫「按同一紀錄口徑，改版後四週的處理時間中位數較短」，再交代差值與可能影響比較的條件。質性結果可寫「帶教者和新進人員對同一份操作文件的看法不同，新進人員指出例外情形缺少說明」，並附支持與相異的資料。前一段回答變化多少，後一段解釋為何同一份文件帶來不同經驗。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-5-2">4.5.2　碳盤查：先找分母，再說占比</h2>
+<p><a class="paired-link" href="#ch04-papers">查讀原文與對應頁碼 ↑</a></p>
+<p>翻頁 46 的表 4-1。外購電力排放約為 609.1 公噸二氧化碳當量，占清冊所列總排放量的 70.7%。分母是<strong>本案 2025 年已納入清冊的排放量</strong>。第 47 頁指出，其他間接排放主要納入廢棄物清運。因此可寫「外購電力為本案盤查中占比最高的來源」。接著翻第 48–49 頁，看看訪談如何補充管理脈絡。受訪者反映的困難適合寫成訪談發現，與清冊的排放數值各有不同的依據。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-5-3">4.5.3　電力監控：用表頭、算式和正文核對方向</h2>
+<p><a class="paired-link" href="#ch04-papers">查讀原文與對應頁碼 ↑</a></p>
+<p>翻頁 38 表 4-5。表中以「r−s」表示淨影響方向，正文把智慧監測技術列為正向淨影響構面。維護成本分析則出現差異：中文摘要（頁 II）稱它為驅動構面，表 4-5 印成正的 1.22，同頁正文寫成 −1.22，且頁 44 討論也將其列為受影響構面。依表內已四捨五入的 r 和 s，2.27 減 3.48 約為 −1.21，方向支持正文解讀，精確值仍須核對原始運算。</p>
+<p>報告可寫「依第 38 頁正文與第 44 頁討論，維護成本屬受影響構面。表列值與正文符號有出入，精確值待核。」如果想讓摘要更集中，也可選擇智慧監測技術這項表文一致的發現，另外在閱讀札記記錄差異。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-5-4">4.5.4　資安分類：比的是同一模型、同一設定下的指標</h2>
+<p><a class="paired-link" href="#ch04-papers">查讀原文與對應頁碼 ↑</a></p>
+<p>對照頁 25 的表 9 與頁 29 的表 13，先固定「隨機森林、100 維向量」，再看原始取樣與重新取樣設定的 F-measure。文中分別報告 0.627 和 0.717（頁 33 亦有整理）。表 13 同列的準確率為 0.723。F-measure 與準確率各有不同含義，撰寫結果時應保留指標原名與評估條件。現有表格可說明本研究的實驗表現。若要判斷其他單位的適用性，需要以不同來源的案例另做測試。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>要核對什麼？</th>
+<th>碳盤查</th>
+<th>電力監控</th>
+<th>資安分類</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>一個數字的意義</td>
+<td>70.7% 是納入清冊的排放占比</td>
+<td>r−s 的符號表示專家評估的淨影響方向</td>
+<td>0.717 是特定條件下的 F-measure</td>
+</tr>
+<tr>
+<td>結果句必須帶的條件</td>
+<td>營區、年度、清冊邊界</td>
+<td>專家評估、構面、表文位置</td>
+<td>資料來源、模型、向量及取樣設定</td>
+</tr>
+<tr>
+<td>回到哪裡核對</td>
+<td>頁 46–47 表 4-1 及本文</td>
+<td>頁 II、38 表 4-5 及本文、44</td>
+<td>頁 25 表 9、29 表 13、33</td>
+</tr>
+</tbody></table></div>
+<p><strong>邊讀邊寫</strong>　三人一組，每人負責一篇。在紙上寫「依＿＿表，在＿＿條件下，作者發現＿＿」。交換後，讀者用筆圈出條件與指標。若只拿到選頁，缺少的依據標記「待查」並記下預計回翻的頁碼。</p>
+</section>
+</section>
+<section class="full-section"><h1 id="ch04-4-6">4.6　比較第五章結論｜結論、建議與限制怎麼寫進摘要？</h1>
+<section class="full-subsection"><h2 id="ch04-4-6-1">4.6.1　結論要回到緒論一題一題回答</h2>
+<p>把第一章的研究問題抄在第五章草稿旁邊。每題寫一句結論，後面標記第四章支持它的表圖或材料。單一個案盤查的結論得保留場域、年度和盤查邊界。量化比較的結論應交代方向和比較條件。質性論文可總結對過程或經驗的理解，並說明哪些情境支撐這項解讀。模型研究則應保留資料、指標及驗證範圍。</p>
+<p>研究限制要說明具體後果。只說「樣本少」，讀者仍不知道哪項結論會受影響。碳盤查案例可指出其他間接排放資料有缺漏，因此總量是依目前納入的範圍估算。電力監控案例可指出長期運轉資料有限，因此研究主要提供專家判斷下的改善方向。建議也應接回證據。例如「先評估外購電力相關改善」可追溯到清冊中的排放占比，而要寫「這項措施將減少多少排放」，就需要補充成效資料。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-6-2">4.6.2　三篇結論怎麼保留證據的界線？</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>論文</th>
+<th>可以寫進摘要的發現</th>
+<th>作者建議或後續工作</th>
+<th>限制怎麼寫？</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>碳盤查，頁 65–69</td>
+<td>外購電力是個案主要排放來源，訪談補充減量的管理條件。</td>
+<td>優先檢視高耗能項目及能源管理。</td>
+<td>個案與年度有限，其他間接排放尚未完整納入。</td>
+</tr>
+<tr>
+<td>電力監控，頁 46–49</td>
+<td>專家評估辨識了智慧監測等關鍵構面，可供規劃參考。</td>
+<td>後續可用試辦與實際監測資料驗證。</td>
+<td>樣本為特定場域的專家，部分故障及長期運轉資料有限。</td>
+</tr>
+<tr>
+<td>資安分類，頁 35</td>
+<td>隨機森林在所比較的模型與實驗設定下取得較高的 F-measure。</td>
+<td>作者期待用分類方法支援後續業務處理。</td>
+<td>既有資料來自單一指揮部。跨單位或實際作業效益屬後續驗證問題。</td>
+</tr>
+</tbody></table></div>
+<p>請將摘要中的動詞與資料配對。排放清冊可以「顯示占比」，專家評估可以「辨識優先考量的構面」，離線實驗可以「比較模型表現」。學生若想研究「導入後實際省了多少電、少了多少故障或縮短多少時間」，可在報告末段寫明需要哪些另外取得的資料。</p>
+</section>
+</section>
+<section class="full-section"><h1 id="ch04-4-7">4.7　把五章讀成一份摘要報告</h1>
+<section class="full-subsection"><h2 id="ch04-4-7-1">4.7.1　從五格筆記到連貫段落</h2>
+<p>在紙上按順序填入五格：<strong>目的、文獻切入、資料與方法、發現、限制</strong>。目的用緒論查，切入用第二章與方法圖表核對，主要結果用結果表，限制用結論或方法章。先寫出核心意思，再放入作者、年份及證據頁碼。正式課堂摘要正文約 250–350 字，來源頁碼另計，另寫「可借用的做法、待確認的資料及暫定題目」。以下三段均為依原文改寫的課堂摘要示範。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-7-2">4.7.2　摘要示範一｜營區碳盤查</h2>
+<blockquote>
+<p>陳岳廷（2026）以南部某營區為個案，建立 2025 年溫室氣體排放清冊，辨識主要排放來源並探討減量的實務條件（頁 12–13）。研究依直接排放、能源間接排放及其他間接排放界定盤查範圍，將用電、燃料等活動數據換算為二氧化碳當量，另訪談三位與營區管理或維護相關的人員，以了解減量執行條件（頁 27–29、37–39、46、48）。結果顯示，外購電力排放約為 609.1 公噸二氧化碳當量，占納入清冊排放量的 70.7%，為本個案最高的排放來源。訪談補充指出，設備更新涉及預算及核定程序，且用能需求受營區運作條件約束。作者據此提出優先檢視空調效率與能源管理等方向（頁 46–47、65–68）。這項結果適用於本個案的年度和盤查邊界，其他間接排放僅依可取得的資料初步納入（頁 68）。</p>
+</blockquote>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-7-3">4.7.3　摘要示範二｜營區電力監控</h2>
+<blockquote>
+<p>陳佩玲（2026）探討海軍營區電力監控的影響因素，目的在建立評估架構並提出可供維運規劃參考的方向（頁 2–3）。研究從電力設備與故障、維護成本及智慧監測三方面整理文獻，形成三構面與十二項準則，邀請七位具相關專業背景的人員進行評估，再以決策實驗室分析法（DEMATEL）分析構面間的影響方向（頁 6、27、31–33）。研究結果指出，智慧監測技術在本案專家評估中呈正向淨影響，作者將其列為優先考量項目（頁 38、44）。其用途在於協助排序規劃重點，例如在討論監測建置與維護資源配置時，先釐清各構面間的影響方向。分析反映此一場域與專家的判斷，部分故障紀錄及長期運轉資料有限，因此將結果用於其他場域或評估實際導入效益時，仍須補充現場資料（頁 49）。</p>
+</blockquote>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-7-4">4.7.4　摘要示範三｜資安事件分類</h2>
+<blockquote>
+<p>洪馨惠（2024）探討機器學習在營區通信器材資安事件分類上的應用，藉由既有紀錄比較不同模型的分類表現（頁 1–2、23）。研究依文獻所整理的事件類別建立案例標記，使用某指揮部 2018 至 2023 年的 1,036 筆事件紀錄，將文字轉為可供模型分析的特徵，並比較決策樹、邏輯迴歸與隨機森林（頁 6–13、23–24）。在 100 維向量及重新取樣的條件下，隨機森林的 F-measure 為 0.717，在該組模型比較中最高。相同模型和維度在原始取樣時的 F-measure 為 0.627（頁 25、29、33）。由於資料來自單一指揮部，研究結果宜依本案資料來源和實驗設定解讀。若要確認跨單位適用性，仍需用其他來源的資料驗證。若想評估模型是否能縮短承辦人處理時間，也須在實際作業情境中另外蒐集處理時間及錯誤紀錄（頁 35 為應用展望）。</p>
+</blockquote>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-7-5">4.7.5　比較摘要示範｜同一段如何同時談三篇？</h2>
+<blockquote>
+<p>三篇研究都將營區管理問題轉成可分析的資料，但交付的證據不同。碳盤查以年度活動紀錄估算排放結構，並以訪談補充管理條件。電力監控把文獻構面交由專家評估，分析哪些因素值得優先考量。資安分類使用既有紀錄比較模型表現。要借用研究做法，應先判斷自己的問題要描述現況、掌握專家判斷，或測試分類表現，再確認手邊有哪一類資料。</p>
+</blockquote>
+<p>個人作業選一篇完成摘要即可。上面這段比較練習用來檢查自己能否逐章讀出三篇差異，也為第五章比較同一研究主題的論文做準備。</p>
+</section>
+</section>
+<section class="full-section"><h1 id="ch04-4-8">4.8　課堂實作與第五章銜接</h1>
+<section class="full-subsection"><h2 id="ch04-4-8-1">4.8.1　同一個實務現象，試寫兩套五章架構</h2>
+<p>假設行政流程改版後，有人覺得處理更快，也有人仍容易卡在補件。下表示範，同一個現象可以成為不同論文。內容是課堂假設，所有結果都必須等研究完成才可填寫。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>論文章節</th>
+<th>想知道「處理時間是否改變」</th>
+<th>想知道「為什麼仍會卡在補件」</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>緒論</td>
+<td>界定改版及比較時段，提出前後處理時間的比較問題。</td>
+<td>界定補件與交接情境，問承辦人及申請者如何經歷這段過程。</td>
+</tr>
+<tr>
+<td>文獻探討</td>
+<td>釐清處理時間、案件類型和流程績效的衡量方式。</td>
+<td>釐清資訊清楚度、角色分工及交接的相關概念。</td>
+</tr>
+<tr>
+<td>研究方法</td>
+<td>以案件紀錄為觀察單位，比較改版前後。若能取得適當對照流程，可納入比較。</td>
+<td>選擇接觸過補件流程的不同角色，透過訪談或文件比較各階段經驗。</td>
+</tr>
+<tr>
+<td>研究結果</td>
+<td>報告各組案件量與時間分布、估計差異及不確定性。</td>
+<td>依補件階段呈現卡關情境，引用材料說明共同及相異經驗。</td>
+</tr>
+<tr>
+<td>結論</td>
+<td>回答觀察到的變化與適用條件，交代是否能歸因於改版。</td>
+<td>說明卡關過程與可能的改進點，保留場域及參與者觀點的限制。</td>
+</tr>
+</tbody></table></div>
+<p><strong>課堂練習</strong>　每組從第三章的題目草案中選一項工作現象，先分別寫出一個適合用數值回答、以及一個適合從經驗或過程理解的問題。選一題，依表格補出五章各自要處理的一句話。最後標出兩項能取得的資料與一項尚待確認的條件。評閱時先檢查「第三章能否回答第一章」和「第五章的結論要靠第四章的哪項證據」。</p>
+</section>
+<section class="full-subsection"><h2 id="ch04-4-8-2">4.8.2　紙本上課與閱讀報告</h2>
+<p><strong>紙本備課</strong>　每組準備三篇的摘要及目次，再依本章各節的定位表備選頁。時間有限時，優先比讀碳盤查表 4-1、電力監控表 4-5 及表下文字、資安分類表 9 與表 13。搭配閱讀單即可完成紙本作答。可將 4.1 至 4.4 前半作為紙本預讀。課堂先比較五大章與研究類型，再選一題做五章架構練習。下表將 180 分鐘重點放在實際閱讀與摘要。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可橫向捲動的教材表格"><table>
+<thead>
+<tr>
+<th>分鐘</th>
+<th>課堂操作</th>
+<th>當堂產出</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–20</td>
+<td>快速建立五章架構，讀目次並對照三篇緒論。</td>
+<td>每篇一句研究目的。</td>
+</tr>
+<tr>
+<td>20–55</td>
+<td>比較三篇的文獻和方法，並依同一實務現象試寫兩種問法。</td>
+<td>每組一則「概念如何進入方法」的比較。</td>
+</tr>
+<tr>
+<td>55–90</td>
+<td>依第四章表圖比對數字的來源、指標及條件。</td>
+<td>三篇各一句有頁碼的結果句。</td>
+</tr>
+<tr>
+<td>90–100</td>
+<td>休息。</td>
+<td></td>
+</tr>
+<tr>
+<td>100–125</td>
+<td>閱讀第五章，核對結論和作者提出的建議。</td>
+<td>各指出一項可以下的結論及一項仍待驗證之處。</td>
+</tr>
+<tr>
+<td>125–165</td>
+<td>每人選一篇寫摘要，另寫可借用的做法與暫定題目。</td>
+<td>約 250–350 字的摘要與題目草案。</td>
+</tr>
+<tr>
+<td>165–180</td>
+<td>同儕互讀，回原文核對一項主張並修訂。</td>
+<td>修訂後的摘要與證據位置。</td>
+</tr>
+</tbody></table></div>
+<p>每份摘要可按五項各 0–2 分評閱，共 10 分。評閱項目為目的與文獻切入、資料與方法、發現與證據位置、限制與措辭、對自己題目的轉用。具體且可核對得 2 分，已指出但需澄清得 1 分，缺漏或誤讀得 0 分。</p>
+<p><strong>轉用示範</strong>　若第三章暫定題目是「提升營區節能成效」，讀完碳盤查後可暫改為「某行政場域年度用電變動及管理條件之探討」。借用的做法是先界定盤查場域與期間，再追查資料。下一步要確認能否取得月份用電量，以及這些數字涵蓋哪些空間。到了第五章，再選和自己題目相近的兩篇研究，逐篇比較對象、資料和發現，修訂研究目的與研究問題。</p>
+</section>
+</section>
+<section class="full-section"><h1 id="ch04-sources">本章閱讀材料</h1>
+<ol>
+<li>陳岳廷（2026）。《國軍營區溫室氣體排放及減量之探討－以南部某營區為例》。正修科技大學碩士論文。請使用課堂取得的全文核對。</li>
+<li>陳佩玲（2026）。《營區電力監控系統之研究》。正修科技大學碩士論文。請使用課堂取得的全文核對。</li>
+<li>洪馨惠（2024）。《機器學習於營區通信器材資安違規事件分類之研究》。元智大學碩士論文。請使用課堂取得的全文核對。</li>
+</ol>
+</section>
+<p class="ch04-tools"><a class="paired-link" href="#ch04-papers">回到本章論文 ↑</a></p></div>
 </article>
       <div class="bottom-nav">
         <button class="nav-action" id="prev-section" type="button">← 上一節</button>
@@ -2830,11 +3568,11 @@
       const savedFontScale = Number(storage.get('rm-font-scale'));
       const savedView = storage.get('rm-view');
       const state = {
-        chapter: [1, 2, 3].includes(savedChapter) ? savedChapter : 1,
+        chapter: [1, 2, 3, 4].includes(savedChapter) ? savedChapter : 1,
         fontScale: Number.isFinite(savedFontScale) && savedFontScale >= .85 && savedFontScale <= 2.4 ? savedFontScale : 1,
         view: ['guide', 'full'].includes(savedView) ? savedView : 'guide',
-        sections: { 1: [], 2: [], 3: [] },
-        fullSections: { 1: [], 2: [], 3: [] },
+        sections: { 1: [], 2: [], 3: [], 4: [] },
+        fullSections: { 1: [], 2: [], 3: [], 4: [] },
         activeIndex: 0
       };
 
@@ -2953,6 +3691,7 @@
             link.classList.toggle('is-subsection', heading.tagName === 'H3' || heading.closest('.full-subsection'));
             link.addEventListener('click', event => {
               event.preventDefault();
+              if (number === 4) history.replaceState(null, '', '#' + heading.id);
               state.activeIndex = index;
               setView(view, false);
               navigateToCurrent();
@@ -2995,6 +3734,7 @@
 
       function switchChapter(number, scrollTop = true) {
         state.chapter = Number(number);
+        if (state.chapter !== 4 && location.hash.startsWith('#ch04-')) history.replaceState(null, '', location.pathname + location.search);
         if (state.view === 'full' && !state.fullSections[state.chapter].length) state.view = 'guide';
         state.activeIndex = 0;
         storage.set('rm-chapter', state.chapter);
@@ -3061,7 +3801,7 @@
       function updateStatus() {
         const sections = getSections();
         const current = sections[state.activeIndex];
-        const chapterTitle = ({1: '研究是什麼', 2: '發現研究問題', 3: '從營區實務尋找研究方向與搜尋論文'})[state.chapter];
+        const chapterTitle = ({1: '研究是什麼', 2: '發現研究問題', 3: '從營區實務尋找研究方向與搜尋論文', 4: '閱讀學位論文與撰寫摘要報告'})[state.chapter];
         const modeLabel = state.view === 'full' ? '完整教材' : '課程導讀';
         indicator.textContent = current ? '第' + state.chapter + '章｜' + modeLabel + '｜' + current.textContent : '第' + state.chapter + '章｜' + chapterTitle;
         let activeLink = null;
@@ -3201,6 +3941,46 @@
         if (event.key === '+' || event.key === '=') setFont(Math.min(2.4, state.fontScale + .15));
         if (event.key === '-') setFont(Math.max(.85, state.fontScale - .15));
         if (event.key === 'Escape') closeSidebar();
+      });
+
+
+      function openChapterFourHash() {
+        if (!location.hash.startsWith('#ch04-')) return;
+        const target = document.getElementById(location.hash.slice(1));
+        if (!target) return;
+        const view = target.closest('.full-material') ? 'full' : 'guide';
+        switchChapter(4, false);
+        setView(view, false);
+        state.activeIndex = Math.max(0, getSections().indexOf(target));
+        updateStatus();
+        target.scrollIntoView({block: 'start'});
+      }
+
+      window.addEventListener('hashchange', openChapterFourHash);
+      document.querySelectorAll('a[href^="#ch04-"]').forEach(link => {
+        link.addEventListener('click', () => {
+          if (link.hash === location.hash) openChapterFourHash();
+        });
+      });
+      window.addEventListener('load', openChapterFourHash);
+      document.getElementById('ch04-print').addEventListener('click', () => window.print());
+
+      document.querySelectorAll('[data-ch04-pdf-page]').forEach(input => {
+        const link = input.parentElement.querySelector('[data-ch04-open]');
+        let objectUrl;
+        input.addEventListener('change', () => {
+          if (objectUrl) URL.revokeObjectURL(objectUrl);
+          const file = input.files[0];
+          objectUrl = file ? URL.createObjectURL(file) : undefined;
+          link.hidden = !objectUrl;
+          if (objectUrl) {
+            link.href = objectUrl + '#page=' + input.dataset.ch04PdfPage;
+            link.target = '_blank';
+            link.rel = 'noopener';
+          } else {
+            link.removeAttribute('href');
+          }
+        });
       });
 
       switchChapter(state.chapter, false);
