@@ -3983,8 +3983,12 @@
         });
       });
 
-      switchChapter(state.chapter, false);
-      setView(state.view, false);
+      if (location.hash.startsWith('#ch04-') && document.getElementById(location.hash.slice(1))) {
+        openChapterFourHash();
+      } else {
+        switchChapter(state.chapter, false);
+        setView(state.view, false);
+      }
       setFont(state.fontScale);
     })();
   </script>
