@@ -3639,12 +3639,16 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
 <p class="part-label">第二篇 營運控制與資源配置｜課程導讀</p>
 <h2 id="ie-ch06-guide-1" data-nav-heading data-depth="1">章首情境與學習任務</h2>
 <p>連鎖醫療通路的中央倉庫壓了 4,800 萬元存貨，熱賣血壓計與血糖試紙卻仍在多家門市斷貨。先找出缺貨的是哪些品項、較慢動銷的存貨又擠在哪裡。這一章要回答三個問題：一次訂多少、何時下單、哪些品項需要優先管理。</p>
+<p><strong>章首個案｜Nike</strong>　需求規劃系統上線後，部分鞋款訂單過量，熱門款卻供應不足。討論哪些品項應優先核對，以及哪些異常訂單需要人工覆核。<a href="https://www.henricodolfing.ch/en/case-study-16-nikes-100-million-dollar-supply-chain-speed-bump/" target="_blank" rel="noopener noreferrer">閱讀 Nike 個案</a>。</p>
 <h2 id="ie-ch06-guide-2" data-nav-heading data-depth="1">6.1　辨識庫存功能與成本</h2>
 <p>用四類庫存解釋現場現象：週期庫存來自批量，安全庫存吸收波動，在途庫存尚未到貨，預期庫存為旺季或中斷預先準備。用銷貨成本除以平均存貨計算週轉率，再用 365 除以週轉率估計週轉天數。比較品項時也要看缺貨紀錄。</p>
+<p><strong>個案對照｜Dell 和 Target 加拿大</strong>　Dell 的接單組裝可用來討論週轉及現金流。Target 加拿大的例子則帶出商品主檔、箱入數與實際庫存的核對。<a href="https://resolvepay.com/blog/dells-negative-cash-conversion-cycle" target="_blank" rel="noopener noreferrer">閱讀 Dell 個案</a>、<a href="https://www.panorama-consulting.com/target-canada-supply-chain-failure/" target="_blank" rel="noopener noreferrer">閱讀 Target 加拿大個案</a>。</p>
 <h2 id="ie-ch06-guide-3" data-nav-heading data-depth="1">6.2　用 EOQ、EPQ 與數量折扣決定批量</h2>
 <p>咖啡烘焙廠每年需要 12,500 公斤生豆，每次下單固定花 1,000 元，每公斤年持有成本 40 元。套用 <math><mrow><msup><mi>Q</mi><mo>*</mo></msup><mo>=</mo><msqrt><mrow><mfrac><mrow><mn>2</mn><mi>D</mi><mi>S</mi></mrow><mrow><mi>H</mi></mrow></mfrac></mrow></msqrt></mrow></math>，得到約 791 公斤。若自行生產，EPQ 會計入生產期間同步耗用的數量；若供應商提供折扣，改比全年採購、訂購與持有成本，並檢查倉容和保存期限。</p>
+<p><strong>實務延伸｜中小企業呆料</strong>　接受大量折扣前，先檢查低週轉品項、剩餘保存期與清倉成本。<a href="https://oron.com.tw/blog/dead-stock-management-system-guide-for-smb" target="_blank" rel="noopener noreferrer">閱讀呆滯庫存管理實務</a>。</p>
 <h2 id="ie-ch06-guide-4" data-nav-heading data-depth="1">6.3　用 ROP 與安全庫存決定下單時機</h2>
 <p>生豆平均每週用 250 公斤，固定交期兩週，交期需求的標準差是 80 公斤。95% 週期服務水準下，以 <math><mrow><mi>Z</mi><mo>=</mo><mn>1.65</mn></mrow></math> 計得安全庫存 132 公斤，再訂購點 632 公斤。延長交期或增加交期波動後，重新估計交期需求的平均與標準差。</p>
+<p><strong>個案對照｜Zara 和統一超商</strong>　比較快速補貨與鮮食到期管理各自改善的問題，再用「完整教材」查看 i 珍食官方報告。<a href="https://www.markhub24.com/post/zara-s-inventory-turnover-model-in-fast-fashion-how-supply-chain-became-the-brand" target="_blank" rel="noopener noreferrer">閱讀 Zara 個案</a>、<a href="https://www.seinsights.asia/article/7123" target="_blank" rel="noopener noreferrer">閱讀 i 珍食報導</a>。</p>
 <h2 id="ie-ch06-guide-5" data-nav-heading data-depth="1">6.4　比較連續盤點制（Q 制）與定期盤點制（P 制）</h2>
 <p>Q 制持續監控庫存部位，降到再訂購點時下固定批量。P 制固定日期檢查一次，再補到目標水位。比較兩者時，先算庫存部位＝現有量＋在途量－欠交量，再畫出下單和到貨的時間點。</p>
 <h2 id="ie-ch06-guide-6" data-nav-heading data-depth="1">6.5　用 ABC 分類分配管理時間</h2>
@@ -3655,33 +3659,44 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
 <p>EOQ／EPQ 回答批量問題，ROP 回答時機問題，Q／P 制度決定監控方式，ABC 分類協助分配盤點與管理資源。</p>
 <h2 id="ie-ch06-guide-9" data-nav-heading data-depth="1">章末習題與實作</h2>
 <p>從完整教材的工業感測器習題開始，比較每次訂 500 顆與 1,000 顆的全年攸關成本，再檢查供應商提出的 3,000 顆折扣門檻。</p>
+<p>另以 Nike 和 Target 加拿大為對照，指出兩者各是哪種資料或決策出錯，以及哪一項上線前的檢查最可能及早發現問題。</p>
 </article>
 <article class="content-page" data-chapter="6" data-view="full">
 <h1 class="hero">第 6 章　庫存管理、不確定性與補貨決策</h1>
 <p class="part-label">第二篇 營運控制與資源配置｜完整教材</p>
 <h2 id="ie-ch06-full-1" data-nav-heading data-depth="1">章首情境與學習任務</h2>
 <p>第 5 章解決的是「已知需求與主生產排程下，何時該生產、何時該向供應商下單（MRP 的相依需求）」。然而，真實的市場與供應鏈充滿不確定性：顧客的採購節奏不會照著教科書走，海運貨櫃可能因為颱風或塞港延誤，原物料報價也會隨國際局勢劇烈波動。如果企業為了追求「零庫存」而把所有安全緩衝都砍光，只要上游延遲一天，整條產線或門市貨架就會被迫停擺；反過來，如果為了怕缺貨而把倉庫塞滿，龐大的資金積壓、倉儲租金與過期報廢又會吞噬公司利潤。</p>
-<p><strong>章首情境｜倉庫爆滿卻還是天天缺料的弔詭現象</strong></p>
-<p>週三下午，一家全台擁有 60 家門市的連鎖醫療器材與保健通路，正在召開月度營運檢討會。財務長攤開資產負債表指出：「我們中央倉庫裡躺著價值 4,800 萬元的存貨，存貨週轉天數已經拉長到 82 天，倉儲租金、冷鏈電費與銀行利息快把營業毛利吃光了！」採購經理立刻喊冤：「如果不趁原廠季末促銷時大批進貨，進貨單價會貴 12%，而且每次叫專車配送的物流費非常驚人！」這時，門市營運主管卻無奈地插話：「倉庫明明堆滿了貨，但最熱銷的居家血壓計和血糖試紙，上週竟然在北區 15 家門市同時斷貨，白白流失了兩百多萬業績與老客戶信任！」</p>
-<p>這正是庫存管理最經典的兩難：<strong>「存太多會死在資金流，存太少會死在斷貨潮」</strong>。本章不把庫存單純視為「萬惡的浪費」，而是帶你用工業工程的系統視角，拆解庫存存在的真實功能，透過成本權衡曲線與多週期模擬圖表，掌握「一次該訂多少（EOQ / EPQ）」、「什麼時候該訂（ROP 與安全庫存）」以及「多品項該如何差異化控管（ABC 與 Q/P 制度）」的量化決策邏輯，為你大二、大三的《生產與作業管理》、《作業研究》與《供應鏈管理》建立堅實的系統底座。</p>
+<p><strong>真實世界經典案例｜Nike 1 億美元的供應鏈系統災難（2000 年導入，2001 年對外說明）</strong></p>
+<p>許多學生以為「庫存管理不善」只會發生在沒有電腦系統的傳統小工廠，但全球運動品牌龍頭 Nike 卻在 2000 年付出了慘痛代價。當時 Nike 斥資數億美元導入知名的 i2 Technologies 需求規劃與庫存軟體，試圖自動化預測與補貨。然而，由於系統規則與現實供應鏈缺乏緩衝協調，演算法錯判了市場需求：一方面對銷售平淡的鞋款瘋狂下達超額生產訂單，造成倉庫堆滿滯銷品；另一方面卻嚴重低估熱銷經典鞋款（如 Air Jordan 系列）的需求，導致熱門款式大面積斷貨。</p>
+<p>依個案回顧，錯誤訂單影響了下一季銷售，估計銷售損失約 <strong>1 億美元</strong>，庫存呆滯成本暴增，股價在單日內重挫 <strong>20%</strong>，執行長 Phil Knight 甚至在財報會議上公開自嘲：「這就是我們花 4 億美元買來的教訓。」這起載入商管教科書的真實事件揭示了一個鐵律：<strong>再先進的演算法，如果缺乏合理的庫存緩衝機制與人機查證邏輯，只會把錯誤決策放大一百倍。</strong></p>
+<ul>
+<li>延伸閱讀與個案來源：Henrico Dolfing Case Study — <em>Nike&#39;s $100 Million Supply Chain &quot;Speed bump&quot;</em> (<a href="https://www.henricodolfing.ch/en/case-study-16-nikes-100-million-dollar-supply-chain-speed-bump/" target="_blank" rel="noopener noreferrer">https://www.henricodolfing.ch/en/case-study-16-nikes-100-million-dollar-supply-chain-speed-bump/</a>)</li>
+</ul>
+<p>這正是庫存管理最經典的兩難：<strong>「存太多會死在資金流，存太少會死在斷貨潮」</strong>。本章不把庫存單純視為「萬惡的浪費」，而是帶你用工業工程的系統視角，拆解庫存存在的真實功能，透過成本權衡曲線、真實國內外企業標竿案例與多週期模擬圖表，掌握「一次該訂多少（EOQ / EPQ）」、「什麼時候該訂（ROP 與安全庫存）」以及「多品項該如何差異化控管（ABC 與 Q/P 制度）」的量化決策邏輯，為大二、大三的《生產與作業管理》、《作業研究》與《供應鏈管理》建立堅實的系統底座。</p>
 <h3 id="ie-ch06-full-2" data-nav-heading data-depth="2">本章學習目標</h3>
 <p>完成本章後，你應能：</p>
 <ol>
-<li><strong>辨識庫存功能與成本結構</strong>：區分週期庫存、安全庫存、在途庫存與預期庫存，並拆解持有成本、訂購／整備成本與缺貨成本的消長關係，評估庫存週轉績效。</li>
-<li><strong>區分獨立需求與相依需求庫存邏輯</strong>：理解為何零售商品與最終成品適用統計補貨模型，而製造零組件適用第 5 章的 MRP 展開邏輯。</li>
-<li><strong>計算與解讀經濟訂購量（EOQ）與生產批量（EPQ）</strong>：透過總成本曲線圖理解訂購批量與持有成本的權衡，並能精算數量折扣（Quantity Discount）的真實淨效益。</li>
-<li><strong>設定再訂購點（ROP）與安全庫存（Safety Stock）</strong>：在需求波動與交期不確定下，運用服務水準（Service Level）量化安全緩衝，看清「95% 到 99.9% 服務水準」背後的安全庫存代價。</li>
-<li><strong>比較連續盤點制（Q 制）與定期盤點制（P 制）</strong>：能根據商品特性、資訊系統能力與物流併車效益，選擇合適的補貨監控機制並判讀 12 週水位軌跡圖。</li>
-<li><strong>執行 ABC 存貨分類與運用 AI 進行壓力測試</strong>：運用柏拉圖法則（80/20 法則）配置管理資源，並能利用 AI 模擬交期延誤與倉儲上限下的補貨風險。</li>
+<li><p><strong>辨識庫存功能與成本結構</strong>：區分週期庫存、安全庫存、在途庫存與預期庫存，並拆解持有成本、訂購／整備成本與缺貨成本的消長關係，評估企業庫存週轉績效。</p>
+</li>
+<li><p><strong>區分獨立需求與相依需求庫存邏輯</strong>：理解為何零售商品與最終成品適用統計補貨模型，而製造零組件適用第 5 章的 MRP 展開邏輯。</p>
+</li>
+<li><p><strong>計算與解讀經濟訂購量（EOQ）與生產批量（EPQ）</strong>：透過總成本曲線圖理解訂購批量與持有成本的權衡，並能精算數量折扣（Quantity Discount）的真實淨效益。</p>
+</li>
+<li><p><strong>設定再訂購點（ROP）與安全庫存（Safety Stock）</strong>：在需求波動與交期不確定下，運用服務水準（Service Level）量化安全緩衝，看清「95% 到 99.9% 服務水準」背後的安全庫存代價。</p>
+</li>
+<li><p><strong>比較連續盤點制（Q 制）與定期盤點制（P 制）</strong>：能根據商品特性、資訊系統能力與物流併車效益，選擇合適的補貨監控機制並判讀 12 週水位軌跡圖。</p>
+</li>
+<li><p><strong>執行 ABC 存貨分類與運用 AI 進行壓力測試</strong>：運用柏拉圖法則（80/20 法則）配置管理資源，並能結合真實企業案例與 AI 模擬交期延誤下的補貨風險。</p>
+</li>
 </ol>
 <h3 id="ie-ch06-full-3" data-nav-heading data-depth="2">本章知識地圖</h3>
-<pre class="chapter-source-diagram" style="overflow-x:auto"><code>[6.1 庫存的雙面刃與成本結構] ──▶ 釐清庫存四大功能，拆解「持有 vs. 訂購 vs. 缺貨」三方成本拉鋸
+<pre class="chapter-source-diagram" style="overflow-x:auto"><code>[6.1 庫存的雙面刃與真實標竿] ──▶ 釐清庫存四大功能，對照 Dell 負現金循環與 Target 加拿大斷鏈教訓
         │
         ▼
 [6.2 經濟批量：EOQ 與 EPQ] ────▶ 找出總成本最低的最佳批量 Q*，破解「大單折扣」與「邊生產邊用」模型
         │
         ▼
-[6.3 不確定性與安全庫存 (SS)] ─▶ 建立再訂購點 (ROP)，從常態分布曲線看懂服務水準的邊際代價
+[6.3 不確定性與安全庫存 (SS)] ─▶ 建立再訂購點 (ROP)，結合 Zara 快速反應與 7-ELEVEN 鮮食控管案例
         │
         ▼
 [6.4 庫存監控系統：Q vs. P] ──▶ 比較「定量訂購制」與「定期盤點制」的適用場景與 12 週水位軌跡
@@ -3692,134 +3707,162 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
         ▼
 [6.6 跨部門整合與課程地圖] ───▶ 串聯《生管》、《作業研究》與《供應鏈管理》進階方法
 </code></pre>
-<hr>
-<h2 id="ie-ch06-full-4" data-nav-heading data-depth="1">6.1　庫存的雙面刃：為什麼不能真的「零庫存」？</h2>
+<h2 id="ie-ch06-full-4" data-nav-heading data-depth="1">6.1 庫存的雙面刃：為什麼不能真的「零庫存」？</h2>
 <p>在第 3 章探討精實生產（Lean Production）時，我們曾提到「庫存是萬惡之源，它會掩蓋現場的所有問題」。這句話在製造現場的製程改善中完全正確——因為在製品（WIP）堆積會遮蔽機台故障、品質不良與換線過慢。然而，如果把「零庫存」當成教條，直接套用到所有零售、醫療、跨國採購與生鮮供應鏈環境，就會釀成斷鏈災難。工業工程師在分析庫存時，第一個基本功是：<strong>先問這批庫存正在幫系統解決什麼問題？</strong></p>
 <h3 id="ie-ch06-full-5" data-nav-heading data-depth="2">6.1.1 庫存的四大真實功能</h3>
 <p>在現實營運系統中，庫存之所以存在，是因為它扮演了四種難以完全消除的緩衝（Buffer）角色：</p>
 <ol>
-<li><strong>週期庫存（Cycle Stock）</strong>：為了分攤每次下單的行政費用、卡車專車運費或工廠機台換線整備（Setup）時間，我們不可能「賣掉一瓶飲料就叫貨車送一瓶」，因此必須一次採購或生產一個合理批量。這批在兩次補貨之間慢慢消耗的存貨，就是週期庫存。</li>
-<li><strong>安全庫存（Safety Stock）</strong>：用來對抗「未來需求比預期高（例如寒流來襲暖暖包暴賣）」或「供應商比預期晚到（例如海關查驗延誤）」的保險墊。沒有安全庫存，任何微小的隨機波動都會直接轉化為顧客眼前的「缺貨告示牌」。</li>
-<li><strong>在途庫存（Pipeline / Transit Inventory）</strong>：正在遠洋貨輪上、高速公路貨車上或工廠站點之間移動的貨物。只要空間移動需要時間（Lead Time <math><mrow><mo>&gt;</mo><mn>0</mn></mrow></math>），在途庫存就必然存在，且同樣佔用企業的營運資金。</li>
-<li><strong>預期庫存（Anticipation Stock）</strong>：為了因應已知的季節性高峰（如第 5 章變頻除濕機在梅雨季前預先囤貨）、大型促銷檔期（雙 11 購物節）或供應商歲修停工而提前建立的存貨。</li>
+<li><p><strong>週期庫存（Cycle Stock）</strong>：為了分攤每次下單的行政費用、卡車專車運費或工廠機台換線整備（Setup）時間，我們不可能「賣掉一瓶飲料就叫貨車送一瓶」，因此必須一次採購或生產一個合理批量。這批在兩次補貨之間慢慢消耗的存貨，就是週期庫存。</p>
+</li>
+<li><p><strong>安全庫存（Safety Stock）</strong>：用來對抗「未來需求比預期高（例如寒流來襲暖暖包暴賣）」或「供應商比預期晚到（例如海關查驗延誤）」的保險墊。沒有安全庫存，任何微小的隨機波動都會直接轉化為顧客眼前的「缺貨告示牌」。</p>
+</li>
+<li><p><strong>在途庫存（Pipeline / Transit Inventory）</strong>：正在遠洋貨輪上、高速公路貨車上或工廠站點之間移動的貨物。只要空間移動需要時間（Lead Time <math><mrow><mo>&gt;</mo><mn>0</mn></mrow></math>），在途庫存就必然存在，且同樣佔用企業的營運資金。</p>
+</li>
+<li><p><strong>預期庫存（Anticipation Stock）</strong>：為了因應已知的季節性高峰（如第 5 章變頻除濕機在梅雨季前預先囤貨）、大型促銷檔期（雙 11 購物節）或供應商歲修停工而提前建立的存貨。</p>
+</li>
 </ol>
 <h3 id="ie-ch06-full-6" data-nav-heading data-depth="2">6.1.2 庫存決策的三方成本拉鋸與週轉率指標</h3>
 <p>庫存管理的所有數學模型，本質上都是在平衡三股互相拉扯的成本力量。如果只盯著其中一項成本極小化，另外兩項成本就會失控反撲：</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th align="left">成本類別</th>
-<th align="left">英文名稱</th>
-<th align="left">包含的真實商業項目</th>
-<th align="left">與訂購批量的關係</th>
+<th>成本類別</th>
+<th>英文名稱</th>
+<th>包含的真實商業項目</th>
+<th>與訂購批量的關係</th>
 </tr>
 </thead>
 <tbody><tr>
-<td align="left"><strong>持有成本</strong></td>
-<td align="left">Holding / Carrying Cost (<math><mrow><mi>H</mi></mrow></math>)</td>
-<td align="left">倉庫租金、冷鏈電費、資金機會成本（銀行利息）、存貨保險費、過期損耗、失竊與科技產品跌價風險（通常佔產品單價的 <math><mrow><mn>15</mn><mo>%</mo><mo>∼</mo><mn>30</mn><mo>%</mo></mrow></math>/年）</td>
-<td align="left">訂越多、存越久，<strong>持有成本越高</strong>（隨批量呈線性上升）</td>
+<td><strong>持有成本</strong></td>
+<td>Holding / Carrying Cost (<math><mrow><mi>H</mi></mrow></math>)</td>
+<td>倉庫租金、冷鏈電費、資金機會成本（銀行利息）、存貨保險費、過期損耗、失竊與科技產品跌價風險（通常佔產品單價的 <math><mrow><mn>15</mn><mo>%</mo><mo>∼</mo><mn>30</mn><mo>%</mo></mrow></math>/年）</td>
+<td>訂越多、存越久，<strong>持有成本越高</strong>（隨批量呈線性上升）</td>
 </tr>
 <tr>
-<td align="left"><strong>訂購／整備成本</strong></td>
-<td align="left">Ordering / Setup Cost (<math><mrow><mi>S</mi></mrow></math>)</td>
-<td align="left">採購人員下單驗收工時、單趟物流專車運費、或工廠機台切換模具與試模廢料的停機工時成本（與訂購數量無關，按次計費）</td>
-<td align="left">每次訂越多，全年下單次數越少，<strong>訂購成本越低</strong>（隨批量呈雙曲線下降）</td>
+<td><strong>訂購／整備成本</strong></td>
+<td>Ordering / Setup Cost (<math><mrow><mi>S</mi></mrow></math>)</td>
+<td>採購人員下單驗收工時、單趟物流專車運費、或工廠機台切換模具與試模廢料的停機工時成本（與訂購數量無關，按次計費）</td>
+<td>每次訂越多，全年下單次數越少，<strong>訂購成本越低</strong>（隨批量呈雙曲線下降）</td>
 </tr>
 <tr>
-<td align="left"><strong>缺貨成本</strong></td>
-<td align="left">Shortage / Stockout Cost</td>
-<td align="left">喪失當筆訂單的邊際毛利、緊急空運調貨的額外運費、顧客流失與品牌商譽受損（永久流失終身價值）、或產線斷料停工的閒置工資</td>
-<td align="left">庫存越低、緩衝越少，<strong>缺貨風險與成本越高</strong></td>
+<td><strong>缺貨成本</strong></td>
+<td>Shortage / Stockout Cost</td>
+<td>喪失當筆訂單的邊際毛利、緊急空運調貨的額外運費、顧客流失與品牌商譽受損（永久流失終身價值）、或產線斷料停工的閒置工資</td>
+<td>庫存越低、緩衝越少，<strong>缺貨風險與成本越高</strong></td>
 </tr>
 </tbody></table></div>
-<p>除了絕對金額外，營運主管常用**存貨週轉率（Inventory Turnover）<strong>與</strong>存貨週轉天數（Days of Supply, DOS）**來衡量庫存資金的流動健康度：</p>
+<p>除了絕對金額外，營運主管常用存貨週轉率（Inventory Turnover）<strong>與</strong>存貨週轉天數（Days of Supply, DOS）來衡量庫存資金的流動健康度：</p>
 <div class="chapter-equation" style="overflow-x:auto"><math display="block"><mrow><mtext>存貨週轉率</mtext><mo>=</mo><mfrac><mrow><mtext>全年銷貨成本（COGS）</mtext></mrow><mrow><mtext>平均存貨金額</mtext></mrow></mfrac></mrow></math></div>
 <div class="chapter-equation" style="overflow-x:auto"><math display="block"><mrow><mtext>存貨週轉天數（DOS）</mtext><mo>=</mo><mfrac><mrow><mn>365</mn></mrow><mrow><mtext>存貨週轉率</mtext></mrow></mfrac></mrow></math></div>
-<p>例如章首情境中的連鎖醫材通路，若全年銷貨成本為 <math><mrow><mn>2.13</mn></mrow></math> 億元，倉庫平均躺著 <math><mrow><mn>4,800</mn></mrow></math> 萬元存貨，其週轉率僅為 <math><mrow><mn>21,300</mn><mo>÷</mo><mn>4,800</mn><mo>≈</mo><mn>4.44</mn></mrow></math> 次／年，換算週轉天數高達 <math><mrow><mn>365</mn><mo>÷</mo><mn>4.44</mn><mo>≈</mo><mn>82.2</mn></mrow></math> 天——這代表每一塊錢進貨資金平均要壓在倉庫裡將近三個月才能變現，一旦遇到產品改款或效期屆滿，財務風險極高。</p>
+<h3 id="ie-ch06-full-7" data-nav-heading data-depth="2">6.1.3 真實世界對照：極致週轉的 Dell vs. 貨架空蕩的 Target 加拿大</h3>
+<p>為了讓大家體會「週轉率」與「帳實精準度」對企業生死的決定性影響，我們對比兩家北美零售與科技巨頭的真實歷史案例：</p>
+<ol>
+<li><p><strong>正面標竿｜戴爾電腦（Dell）的「負現金轉換週期」奇蹟</strong></p>
+<ul>
+<li><p><strong>案例背景</strong>：個人電腦產業的零組件（CPU、記憶體、硬碟）價格幾乎每週都在下跌，誰倉庫裡囤積越多成品電腦，誰就得承受嚴重的跌價損失。戴爾（Dell）開創了「接單後組裝（Build-to-Order, BTO）」的直銷模式，顧客在網站下單付款後，戴爾才從工廠旁的供應商樞紐（Supplier Logistics Centers）拉取零件組裝，並要求上游供應商將零件庫存維持在距離組裝廠 15 分鐘車程內。</p>
+</li>
+<li><p><strong>量化成果</strong>：較短的存貨天數有助於縮短現金轉換週期。若顧客付款到帳早於企業向供應商付款，週期可為負值。比較不同年度或企業時，請同時檢查存貨、應收和應付天數。</p>
+</li>
+<li><p>參考來源：Resolve Pay Case Study — <em>Dell&#39;s Negative Cash Conversion Cycle: How Dell Gets Paid Before</em> (<a href="https://resolvepay.com/blog/dells-negative-cash-conversion-cycle" target="_blank" rel="noopener noreferrer">https://resolvepay.com/blog/dells-negative-cash-conversion-cycle</a>)</p>
+</li>
+</ul>
+</li>
+<li><p><strong>反面教訓｜美國零售巨頭 Target 進軍加拿大的供應鏈大潰敗（2013–2015）</strong></p>
+<ul>
+<li><p><strong>案例背景</strong>：美國第二大零售百貨 Target 於 2013 年大舉進軍加拿大，一口氣開出超過 100 家大型門市。然而，Target 倉促上線全新的 SAP 供應鏈系統，卻沒有做好商品主檔資料清洗（尺寸、重量、箱入數錯誤百出）。這導致了一個荒謬的兩極化災難：系統顯示門市「有庫存」，實際上貨架空空如也（顧客走進店裡買不到衛生紙與日用品，憤而離去）；而另一邊，中央物流中心卻因為系統誤判持續瘋狂進貨，導致倉庫爆滿、甚至必須額外租用數百個貨櫃車廂當作臨時倉庫停放在停車場！</p>
+</li>
+<li><p><strong>慘痛代價</strong>：短短兩年內，Target 加拿大業務累計虧損超過 <strong>20 億美元</strong>，最終於 2015 年宣布全面撤出加拿大市場、關閉全部 133 家門市。這證明了**「帳面庫存數據失真」比「沒有系統」更可怕**。</p>
+</li>
+<li><p>參考來源：Panorama Consulting — <em>6 Lessons Learned From The Target Canada Supply Chain Failure</em> (<a href="https://www.panorama-consulting.com/target-canada-supply-chain-failure/" target="_blank" rel="noopener noreferrer">https://www.panorama-consulting.com/target-canada-supply-chain-failure/</a>)</p>
+</li>
+</ul>
+</li>
+</ol>
 <blockquote>
 <p><strong>▌ IE 思維重點</strong>
 庫存控制的核心不是把某一項成本降到零，而是<strong>讓「持有成本」與「訂購／缺貨成本」在總成本曲線上達成最低平衡點</strong>。只盯著倉儲費用砍庫存，代價往往是頻繁叫貨的暴增運費與斷貨客訴；只盯著採購單價大量囤貨，代價則是資金凍結與呆滯報廢。</p>
 </blockquote>
-<hr>
-<h2 id="ie-ch06-full-7" data-nav-heading data-depth="1">6.2　經濟訂購量（EOQ）與生產批量（EPQ）：一次到底該訂多少？</h2>
+<h2 id="ie-ch06-full-8" data-nav-heading data-depth="1">6.2 經濟訂購量（EOQ）與生產批量（EPQ）：一次到底該訂多少？</h2>
 <p>當一項產品的市場需求相對穩定時，採購或生管主管最常面臨的問題是：「全年需要 12,500 公斤原料，我應該每週訂 250 公斤（訂 50 次），還是每月訂 1,250 公斤（訂 10 次），甚至每季訂 3,125 公斤（訂 4 次）？」</p>
-<h3 id="ie-ch06-full-8" data-nav-heading data-depth="2">6.2.1 場景設定：連鎖精品咖啡烘焙廠的生豆採購</h3>
+<h3 id="ie-ch06-full-9" data-nav-heading data-depth="2">6.2.1 場景設定：連鎖精品咖啡烘焙廠的生豆採購</h3>
 <p>假設一家中型連鎖精品咖啡烘焙廠，其主力義式配方咖啡豆的市場需求相當穩定，每週穩定消耗 <math><mrow><mn>250</mn></mrow></math> 公斤，全年（以 <math><mrow><mn>50</mn></mrow></math> 個營運週計算）總需求量 <math><mrow><mi>D</mi><mo>=</mo><mn>12,500</mn></mrow></math> 公斤。</p>
 <ul>
-<li><strong>生豆採購單價（<math><mrow><mi>C</mi></mrow></math>）</strong>：每公斤 <math><mrow><mn>200</mn></mrow></math> 元。</li>
-<li><strong>每次訂購與冷鏈物流費（<math><mrow><mi>S</mi></mrow></math>）</strong>：無論該次訂購多少公斤，供應商每次出動恆溫防潮貨車配送、報關檢驗與行政驗收的固定成本為 <math><mrow><mn>1,000</mn></mrow></math> 元／次。</li>
-<li><strong>年持有成本率（<math><mrow><mi>i</mi></mrow></math>）</strong>：恆溫防潮倉儲租金、資金利息與生豆香氣折損，每年約佔商品價值的 <math><mrow><mn>20</mn><mo>%</mo></mrow></math>，因此每公斤生豆存放一年的持有成本 <math><mrow><mi>H</mi><mo>=</mo><mi>C</mi><mo>×</mo><mi>i</mi><mo>=</mo><mn>200</mn><mo>×</mo><mn>20</mn><mo>%</mo><mo>=</mo><mn>40</mn></mrow></math> 元／公斤・年。</li>
+<li><p><strong>生豆採購單價（<strong><math><mrow><mi>C</mi></mrow></math></strong>）</strong>：每公斤 <math><mrow><mn>200</mn></mrow></math> 元。</p>
+</li>
+<li><p><strong>每次訂購與冷鏈物流費（<strong><math><mrow><mi>S</mi></mrow></math></strong>）</strong>：無論該次訂購多少公斤，供應商每次出動恆溫防潮貨車配送、報關檢驗與行政驗收的固定成本為 <math><mrow><mn>1,000</mn></mrow></math> 元／次。</p>
+</li>
+<li><p><strong>年持有成本率（<strong><math><mrow><mi>i</mi></mrow></math></strong>）</strong>：恆溫防潮倉儲租金、資金利息與生豆香氣折損，每年約佔商品價值的 <math><mrow><mn>20</mn><mo>%</mo></mrow></math>，因此每公斤生豆存放一年的持有成本 <math><mrow><mi>H</mi><mo>=</mo><mi>C</mi><mo>×</mo><mi>i</mi><mo>=</mo><mn>200</mn><mo>×</mo><mn>20</mn><mo>%</mo><mo>=</mo><mn>40</mn></mrow></math> 元／公斤・年。</p>
+</li>
 </ul>
-<h3 id="ie-ch06-full-9" data-nav-heading data-depth="2">6.2.2 比較不同訂購批量的總成本消長</h3>
-<p>如果每次訂購量為 <math><mrow><mi>Q</mi></mrow></math> 公斤，由於消耗速度穩定，倉庫裡的庫存會從最高點 <math><mrow><mi>Q</mi></mrow></math> 均勻下降到 <math><mrow><mn>0</mn></mrow></math>，因此<strong>全年平均庫存水位為 <math><mrow><mfrac><mrow><mi>Q</mi></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></math></strong>。全年總攸關成本（Total Relevant Cost, <math><mrow><mi>T</mi><mi>C</mi></mrow></math>）為「全年訂購成本」加上「全年持有成本」：</p>
+<h3 id="ie-ch06-full-10" data-nav-heading data-depth="2">6.2.2 比較不同訂購批量的總成本消長</h3>
+<p>如果每次訂購量為 <math><mrow><mi>Q</mi></mrow></math> 公斤，由於消耗速度穩定，倉庫裡的庫存會從最高點 <math><mrow><mi>Q</mi></mrow></math> 均勻下降到 <math><mrow><mn>0</mn></mrow></math>，因此<strong>全年平均庫存水位為</strong> <math><mrow><mfrac><mrow><mi>Q</mi></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></math>。全年總攸關成本（Total Relevant Cost, <math><mrow><mi>T</mi><mi>C</mi></mrow></math>）為「全年訂購成本」加上「全年持有成本」：</p>
 <div class="chapter-equation" style="overflow-x:auto"><math display="block"><mrow><mi>T</mi><mi>C</mi><mo>(</mo><mi>Q</mi><mo>)</mo><mo>=</mo><mo>(</mo><mfrac><mrow><mi>D</mi></mrow><mrow><mi>Q</mi></mrow></mfrac><mo>×</mo><mi>S</mi><mo>)</mo><mo>+</mo><mo>(</mo><mfrac><mrow><mi>Q</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>×</mo><mi>H</mi><mo>)</mo></mrow></math></div>
 <p>讓我們在表格中攤開 6 種不同的訂購批量方案，觀察兩股成本力量如何此消彼長：</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th align="left">訂購方案</th>
-<th align="center">每次訂購量 <math><mrow><mi>Q</mi></mrow></math>（公斤）</th>
-<th align="center">全年訂購次數（<math><mrow><mi>D</mi><mo>/</mo><mi>Q</mi></mrow></math>）</th>
-<th align="center">平均庫存水位（<math><mrow><mi>Q</mi><mo>/</mo><mn>2</mn></mrow></math>）</th>
-<th align="center">全年訂購成本（元）</th>
-<th align="center">全年持有成本（元）</th>
-<th align="center"><strong>全年總攸關成本 <math><mrow><mi>T</mi><mi>C</mi></mrow></math>（元）</strong></th>
+<th>訂購方案</th>
+<th>每次訂購量 <math><mrow><mi>Q</mi></mrow></math>（公斤）</th>
+<th>全年訂購次數（<math><mrow><mi>D</mi><mo>/</mo><mi>Q</mi></mrow></math>）</th>
+<th>平均庫存水位（<math><mrow><mi>Q</mi><mo>/</mo><mn>2</mn></mrow></math>）</th>
+<th>全年訂購成本（元）</th>
+<th>全年持有成本（元）</th>
+<th><strong>全年總攸關成本</strong> <math><mrow><mi>T</mi><mi>C</mi></mrow></math>**（元）**</th>
 </tr>
 </thead>
 <tbody><tr>
-<td align="left">方案 A（每週叫貨）</td>
-<td align="center">250</td>
-<td align="center">50.0 次</td>
-<td align="center">125.0 公斤</td>
-<td align="center">50,000</td>
-<td align="center">5,000</td>
-<td align="center"><strong>55,000</strong></td>
+<td>方案 A（每週叫貨）</td>
+<td>250</td>
+<td>50.0 次</td>
+<td>125.0 公斤</td>
+<td>50,000</td>
+<td>5,000</td>
+<td><strong>55,000</strong></td>
 </tr>
 <tr>
-<td align="left">方案 B（雙週叫貨）</td>
-<td align="center">500</td>
-<td align="center">25.0 次</td>
-<td align="center">250.0 公斤</td>
-<td align="center">25,000</td>
-<td align="center">10,000</td>
-<td align="center"><strong>35,000</strong></td>
+<td>方案 B（雙週叫貨）</td>
+<td>500</td>
+<td>25.0 次</td>
+<td>250.0 公斤</td>
+<td>25,000</td>
+<td>10,000</td>
+<td><strong>35,000</strong></td>
 </tr>
 <tr>
-<td align="left"><strong>方案 C（最佳平衡點）</strong></td>
-<td align="center"><strong>791</strong></td>
-<td align="center"><strong>15.8 次</strong></td>
-<td align="center"><strong>395.5 公斤</strong></td>
-<td align="center"><strong>15,803</strong></td>
-<td align="center"><strong>15,820</strong></td>
-<td align="center"><strong>31,623（最低）</strong></td>
+<td><strong>方案 C（最佳平衡點）</strong></td>
+<td><strong>791</strong></td>
+<td><strong>15.8 次</strong></td>
+<td><strong>395.5 公斤</strong></td>
+<td><strong>15,803</strong></td>
+<td><strong>15,820</strong></td>
+<td><strong>31,623（最低）</strong></td>
 </tr>
 <tr>
-<td align="left">方案 D（實務整袋 16 袋）</td>
-<td align="center">800</td>
-<td align="center">15.6 次</td>
-<td align="center">400.0 公斤</td>
-<td align="center">15,625</td>
-<td align="center">16,000</td>
-<td align="center"><strong>31,625（幾無差異）</strong></td>
+<td>方案 D（實務整袋 16 袋）</td>
+<td>800</td>
+<td>15.6 次</td>
+<td>400.0 公斤</td>
+<td>15,625</td>
+<td>16,000</td>
+<td><strong>31,625（幾無差異）</strong></td>
 </tr>
 <tr>
-<td align="left">方案 E（每月叫貨）</td>
-<td align="center">1,250</td>
-<td align="center">10.0 次</td>
-<td align="center">625.0 公斤</td>
-<td align="center">10,000</td>
-<td align="center">25,000</td>
-<td align="center"><strong>35,000</strong></td>
+<td>方案 E（每月叫貨）</td>
+<td>1,250</td>
+<td>10.0 次</td>
+<td>625.0 公斤</td>
+<td>10,000</td>
+<td>25,000</td>
+<td><strong>35,000</strong></td>
 </tr>
 <tr>
-<td align="left">方案 F（每季大批量）</td>
-<td align="center">3,125</td>
-<td align="center">4.0 次</td>
-<td align="center">1,562.5 公斤</td>
-<td align="center">4,000</td>
-<td align="center">62,500</td>
-<td align="center"><strong>66,500</strong></td>
+<td>方案 F（每季大批量）</td>
+<td>3,125</td>
+<td>4.0 次</td>
+<td>1,562.5 公斤</td>
+<td>4,000</td>
+<td>62,500</td>
+<td><strong>66,500</strong></td>
 </tr>
 </tbody></table></div>
 <p>透過微積分對 <math><mrow><mi>T</mi><mi>C</mi><mo>(</mo><mi>Q</mi><mo>)</mo></mrow></math> 求一階導數並令其為零（即讓「年訂購成本線」與「年持有成本線」相交的那一點），我們就能推導出經典的<strong>經濟訂購量公式（Economic Order Quantity, EOQ）</strong>：</p>
@@ -3831,61 +3874,68 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
  60,000 ┤  ● (250, 55,000)                         / 
  50,000 ┤   \                                     /  ● 年持有成本線 (Q/2)×H
  40,000 ┤    \                                   /  /
- 31,623 ┤ - - - - - - - - - ★ 最低總成本點 - - - / -/
- 20,000 ┤          \       (Q*=791, TC=31,623) /  /
- 15,811 ┤ - - - - - - - - - - ✕ 兩線交叉點 - - -  /
- 10,000 ┤                      \___________/_____/___● 年訂購成本線 (D/Q)×S
-      0 ┼──────┬──────┬──────┬──────┬──────┬──────┬────► 訂購批量 Q (公斤)
-              250    500    791   1,250  2,000  3,125
-              |&lt;--- 總成本曲線平坦區 (容許包裝調整) ---&gt;|
+   31,623 ┤ - - - - - - - - - ★ 最低總成本點 - - - / -/
+   20,000 ┤          \       (Q*=791, TC=31,623) /  /
+   15,811 ┤ - - - - - - - - - - ✕ 兩線交叉點 - - -  /
+   10,000 ┤                      \___________/_____/___● 年訂購成本線 (D/Q)×S
+        0 ┼──────┬──────┬──────┬──────┬──────┬──────┬────► 訂購批量 Q (公斤)
+                250    500    791   1,250  2,000  3,125
+                |&lt;--- 總成本曲線平坦區 (容許包裝調整) ---&gt;|
 
 ★ 決策洞見：
   1. 在 Q* = 791 公斤處，「年訂購成本」與「年持有成本」恰好相等（皆約 15,811 元）。
   2. 總成本曲線在 Q* 附近呈現「平底鍋形狀」（500～1,250 公斤之間總成本僅差約 3,300 元），這代表實務上若生豆麻布袋包裝規格為「每袋 50 公斤」，調整為 800 公斤（16 袋）幾乎不影響最佳性！
 </code></pre>
-<h3 id="ie-ch06-full-10" data-nav-heading data-depth="2">6.2.3 破解採購迷思：供應商給「大單 95 折」，真的划算嗎？</h3>
+<h3 id="ie-ch06-full-11" data-nav-heading data-depth="2">6.2.3 破解採購迷思：供應商給「大單 95 折」與台灣中小企業的「呆料陷阱」</h3>
 <p>採購實務中最常發生的爭執是：生豆供應商提出「只要你一次訂購 <math><mrow><mn>2,500</mn></mrow></math> 公斤以上，每公斤單價就從 <math><mrow><mn>200</mn></mrow></math> 元降為 <math><mrow><mn>190</mn></mrow></math> 元（95 折）！」採購部門看到「一年省下 <math><mrow><mn>12,500</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>125,000</mn></mrow></math> 元貨款」立刻心動，但財務與倉儲卻大喊反對。究竟該不該接？</p>
-<p>在基礎 EOQ 模型中，因為單價 <math><mrow><mi>C</mi></mrow></math> 固定，所以採購貨款 <math><mrow><mi>D</mi><mo>×</mo><mi>C</mi></mrow></math> 是常數可省略；但一旦出現<strong>數量折扣（Quantity Discount）</strong>，單價會隨批量改變，我們就必須把**全年採購貨款（<math><mrow><mi>D</mi><mo>×</mo><mi>C</mi></mrow></math>）**納入總成本做完整比較（單價降為 <math><mrow><mn>190</mn></mrow></math> 元後，年持有成本 <math><mrow><mi>H</mi></mrow></math> 也隨之調整為 <math><mrow><mn>190</mn><mo>×</mo><mn>20</mn><mo>%</mo><mo>=</mo><mn>38</mn></mrow></math> 元／公斤）：</p>
+<p>在基礎 EOQ 模型中，因為單價 <math><mrow><mi>C</mi></mrow></math> 固定，所以採購貨款 <math><mrow><mi>D</mi><mo>×</mo><mi>C</mi></mrow></math> 是常數可省略；但一旦出現<strong>數量折扣（Quantity Discount）</strong>，單價會隨批量改變，我們就必須把全年採購貨款（<math><mrow><mi>D</mi><mo>×</mo><mi>C</mi></mrow></math>）納入總成本做完整比較（單價降為 <math><mrow><mn>190</mn></mrow></math> 元後，年持有成本 <math><mrow><mi>H</mi></mrow></math> 也隨之調整為 <math><mrow><mn>190</mn><mo>×</mo><mn>20</mn><mo>%</mo><mo>=</mo><mn>38</mn></mrow></math> 元／公斤）：</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th align="left">成本項目</th>
-<th align="center">方案一：維持 EOQ（<math><mrow><mi>Q</mi><mo>=</mo><mn>791</mn></mrow></math> 公斤，單價 <math><mrow><mn>200</mn></mrow></math> 元）</th>
-<th align="center">方案二：接受折扣（<math><mrow><mi>Q</mi><mo>=</mo><mn>2,500</mn></mrow></math> 公斤，單價 <math><mrow><mn>190</mn></mrow></math> 元）</th>
-<th align="left">差異分析（方案二減方案一）</th>
+<th>成本項目</th>
+<th>方案一：維持 EOQ（<math><mrow><mi>Q</mi><mo>=</mo><mn>791</mn></mrow></math> 公斤，單價 <math><mrow><mn>200</mn></mrow></math> 元）</th>
+<th>方案二：接受折扣（<math><mrow><mi>Q</mi><mo>=</mo><mn>2,500</mn></mrow></math> 公斤，單價 <math><mrow><mn>190</mn></mrow></math> 元）</th>
+<th>差異分析（方案二減方案一）</th>
 </tr>
 </thead>
 <tbody><tr>
-<td align="left"><strong>全年採購貨款（<math><mrow><mi>D</mi><mo>×</mo><mi>C</mi></mrow></math>）</strong></td>
-<td align="center"><math><mrow><mn>2,500,000</mn></mrow></math> 元</td>
-<td align="center"><math><mrow><mn>2,375,000</mn></mrow></math> 元</td>
-<td align="left"><strong>節省 <math><mrow><mn>125,000</mn></mrow></math> 元</strong></td>
+<td><strong>全年採購貨款（<strong><math><mrow><mi>D</mi><mo>×</mo><mi>C</mi></mrow></math></strong>）</strong></td>
+<td><math><mrow><mn>2,500,000</mn></mrow></math> 元</td>
+<td><math><mrow><mn>2,375,000</mn></mrow></math> 元</td>
+<td><strong>節省</strong> <math><mrow><mn>125,000</mn></mrow></math> <strong>元</strong></td>
 </tr>
 <tr>
-<td align="left"><strong>全年訂購成本（<math><mrow><mo>(</mo><mi>D</mi><mo>/</mo><mi>Q</mi><mo>)</mo><mo>×</mo><mi>S</mi></mrow></math>）</strong></td>
-<td align="center"><math><mrow><mn>15,803</mn></mrow></math> 元</td>
-<td align="center"><math><mrow><mn>5,000</mn></mrow></math> 元</td>
-<td align="left"><strong>節省 <math><mrow><mn>10,803</mn></mrow></math> 元</strong></td>
+<td><strong>全年訂購成本（<strong><math><mrow><mo>(</mo><mi>D</mi><mo>/</mo><mi>Q</mi><mo>)</mo><mo>×</mo><mi>S</mi></mrow></math></strong>）</strong></td>
+<td><math><mrow><mn>15,803</mn></mrow></math> 元</td>
+<td><math><mrow><mn>5,000</mn></mrow></math> 元</td>
+<td><strong>節省</strong> <math><mrow><mn>10,803</mn></mrow></math> <strong>元</strong></td>
 </tr>
 <tr>
-<td align="left"><strong>全年持有成本（<math><mrow><mo>(</mo><mi>Q</mi><mo>/</mo><mn>2</mn><mo>)</mo><mo>×</mo><mi>H</mi></mrow></math>）</strong></td>
-<td align="center"><math><mrow><mn>15,820</mn></mrow></math> 元</td>
-<td align="center"><math><mrow><mn>47,500</mn></mrow></math> 元</td>
-<td align="left"><strong>暴增 <math><mrow><mn>31,680</mn></mrow></math> 元</strong></td>
+<td><strong>全年持有成本（<strong><math><mrow><mo>(</mo><mi>Q</mi><mo>/</mo><mn>2</mn><mo>)</mo><mo>×</mo><mi>H</mi></mrow></math></strong>）</strong></td>
+<td><math><mrow><mn>15,820</mn></mrow></math> 元</td>
+<td><math><mrow><mn>47,500</mn></mrow></math> 元</td>
+<td><strong>暴增</strong> <math><mrow><mn>31,680</mn></mrow></math> <strong>元</strong></td>
 </tr>
 <tr>
-<td align="left"><strong>全年總支出</strong></td>
-<td align="center"><strong><math><mrow><mn>2,531,623</mn></mrow></math> 元</strong></td>
-<td align="center"><strong><math><mrow><mn>2,427,500</mn></mrow></math> 元</strong></td>
-<td align="left"><strong>表面淨省 <math><mrow><mn>104,123</mn></mrow></math> 元</strong></td>
+<td><strong>全年總支出</strong></td>
+<td><math><mrow><mn>2,531,623</mn></mrow></math> <strong>元</strong></td>
+<td><math><mrow><mn>2,427,500</mn></mrow></math> <strong>元</strong></td>
+<td><strong>表面淨省</strong> <math><mrow><mn>104,123</mn></mrow></math> <strong>元</strong></td>
 </tr>
 </tbody></table></div>
-<p>從帳面上看，接受折扣雖然讓倉儲持有成本暴增了 3 萬多元，但因為貨款折扣高達 12.5 萬元，整體而言似乎淨賺約 <math><mrow><mn>104,123</mn></mrow></math> 元。然而，工業工程師必須進一步檢查<strong>隱藏的物理與品質限制</strong>：</p>
+<p><strong>台灣製造與貿易業真實痛點｜「省了採購單價，卻多了一倉庫呆滯料（Dead Stock）」</strong></p>
+<p>在台灣眾多中小企業與電子零組件貿易商中，每年都有大量資金死在「為了拿數量折扣或分攤模具費而超額買進的呆滯庫存」。根據台灣企業 ERP 顧問實務統計（如 Oron 與 Ecount 產業報告），許多工廠倉庫裡躺著超過 180 天甚至 365 天完全沒有動過的料件——當初採購人員為了壓低 <math><mrow><mn>5</mn><mo>%</mo></mrow></math> 單價一次買進一年份，結果下游客戶產品改版或專案取消，這批貨直接變成無法變現的廢鐵與電子垃圾。</p>
+<p>因此，工業工程師評估數量折扣時，必須同時檢查兩道物理與商業紅線：</p>
 <ol>
-<li><strong>生鮮效期限制</strong>：每次進貨 <math><mrow><mn>2,500</mn></mrow></math> 公斤，以每週消耗 <math><mrow><mn>250</mn></mrow></math> 公斤計算，這批豆子要在倉庫放整整 <math><mrow><mn>10</mn></mrow></math> 週（兩個半月）才用得完。如果生豆存放超過 <math><mrow><mn>8</mn></mrow></math> 週會導致風味流失、甚至產生 <math><mrow><mn>5</mn><mo>%</mo></mrow></math> 報廢損耗（<math><mrow><mn>12,500</mn><mo>×</mo><mn>5</mn><mo>%</mo><mo>×</mo><mn>190</mn><mo>=</mo><mn>118,750</mn></mrow></math> 元），這筆折扣利潤就會瞬間歸零！</li>
-<li><strong>倉庫物理容量上限</strong>：如果原廠恆溫倉庫最大容量只有 <math><mrow><mn>1,500</mn></mrow></math> 公斤，多出來的 <math><mrow><mn>1,000</mn></mrow></math> 公斤必須外租第三方冷鏈倉庫，使持有成本率從 <math><mrow><mn>20</mn><mo>%</mo></mrow></math> 飆升至 <math><mrow><mn>50</mn><mo>%</mo></mrow></math>，這筆交易也會立刻變成虧損。</li>
+<li><p><strong>效期與規格淘汰風險</strong>：每次進貨 <math><mrow><mn>2,500</mn></mrow></math> 公斤（相當於 <math><mrow><mn>10</mn></mrow></math> 週用量），若生豆超過 <math><mrow><mn>8</mn></mrow></math> 週會走味報廢，或電子零件半年後面臨設計變更，一旦發生 <math><mrow><mn>5</mn><mo>%</mo></mrow></math> 報廢損耗（<math><mrow><mn>12,500</mn><mo>×</mo><mn>5</mn><mo>%</mo><mo>×</mo><mn>190</mn><mo>=</mo><mn>118,750</mn></mrow></math> 元），帳面省下的折扣利潤就會瞬間歸零！</p>
+</li>
+<li><p><strong>倉庫物理容量上限</strong>：若原廠恆溫倉庫最大容量只有 <math><mrow><mn>1,500</mn></mrow></math> 公斤，多出來的 <math><mrow><mn>1,000</mn></mrow></math> 公斤必須外租第三方冷鏈倉庫，使持有成本率從 <math><mrow><mn>20</mn><mo>%</mo></mrow></math> 飆升至 <math><mrow><mn>50</mn><mo>%</mo></mrow></math>，這筆交易也會立刻變成虧損。</p>
+</li>
 </ol>
-<h3 id="ie-ch06-full-11" data-nav-heading data-depth="2">6.2.4 延伸算例｜工廠自己生產時怎麼算？經濟生產批量（EPQ）</h3>
+<ul>
+<li>延伸閱讀與實務分析：Oron 企業營運指南 — <em>倉庫堆滿一年沒動的呆料、最後只能賠錢報廢？中小企業呆滯庫存管理實務</em> (<a href="https://oron.com.tw/blog/dead-stock-management-system-guide-for-smb" target="_blank" rel="noopener noreferrer">https://oron.com.tw/blog/dead-stock-management-system-guide-for-smb</a>)</li>
+</ul>
+<h3 id="ie-ch06-full-12" data-nav-heading data-depth="2">6.2.4 延伸算例｜工廠自己生產時怎麼算？經濟生產批量（EPQ）</h3>
 <p>EOQ 假設向外部供應商採購時，「整批貨物在到貨瞬間一次全部入庫」。但如果這批零件是<strong>工廠自己內部的射出成型機台生產</strong>，機器無法一秒鐘變出 1,000 個外殼，而是「一邊生產、一邊被下游組裝線消耗」。這時就要使用<strong>經濟生產批量（Economic Production Quantity, EPQ）</strong>。</p>
 <p>假設某鍵盤廠的塑膠射出機台每天可生產 <math><mrow><mi>p</mi><mo>=</mo><mn>400</mn></mrow></math> 個鍵盤底座，而下游組裝線每天消耗 <math><mrow><mi>d</mi><mo>=</mo><mn>100</mn></mrow></math> 個底座（一年營運 <math><mrow><mn>250</mn></mrow></math> 天，年需求 <math><mrow><mi>D</mi><mo>=</mo><mn>25,000</mn></mrow></math> 個）。每次切換模具的整備成本 <math><mrow><mi>S</mi><mo>=</mo><mn>2,000</mn></mrow></math> 元，每個底座年持有成本 <math><mrow><mi>H</mi><mo>=</mo><mn>10</mn></mrow></math> 元。</p>
 <p>在生產期間，每天淨累積進倉庫的庫存速度為 <math><mrow><mo>(</mo><mi>p</mi><mo>-</mo><mi>d</mi><mo>)</mo><mo>=</mo><mn>400</mn><mo>-</mo><mn>100</mn><mo>=</mo><mn>300</mn></mrow></math> 個／天，因此最高庫存水位不會達到 <math><mrow><mi>Q</mi></mrow></math>，而是 <math><mrow><mi>Q</mi><mo>×</mo><mo>(</mo><mn>1</mn><mo>-</mo><mfrac><mrow><mi>d</mi></mrow><mrow><mi>p</mi></mrow></mfrac><mo>)</mo></mrow></math>。EPQ 公式為：</p>
@@ -3895,95 +3945,96 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
 <p><strong>🎓 大二／大三專業課程導讀｜從 EOQ 走向《作業研究》與《生產與作業管理》</strong>
 本節的 EOQ 與 EPQ 模型假設「需求完全固定、單一品項獨立決策」。在大二《生產與作業管理》與《作業研究》課程中，你會進一步解除這些理想假設，學習允許計畫性欠交的缺貨模型、多品項共用同一輛貨車或同一台機器的<strong>聯合補貨問題（Joint Replenishment Problem）</strong>，以及有產能與倉儲空間上限的<strong>動態批量規劃（Dynamic Lot-Sizing, Wagner-Whitin 演算法）</strong>。</p>
 </blockquote>
-<hr>
-<h2 id="ie-ch06-full-12" data-nav-heading data-depth="1">6.3　不確定性與安全庫存：什麼時候該按下訂購鍵？</h2>
-<p>EOQ 回答了「每次訂多少（<math><mrow><mi>Q</mi></mrow></math>）」，接下來必須回答「什麼時候下單（When）」。如果供應商從接到訂單到把貨送到倉庫需要一段<strong>前置時間（Lead Time, <math><mrow><mi>L</mi></mrow></math>）</strong>，我們就不能等到倉庫見底（<math><mrow><mn>0</mn></mrow></math> 公斤）才下單，而必須在庫存降到某個警戒水位時提前下單——這個水位就稱為<strong>再訂購點（Reorder Point, ROP）</strong>。</p>
-<h3 id="ie-ch06-full-13" data-nav-heading data-depth="2">6.3.1 沒有波動的世界 vs. 真實的波動現場</h3>
+<h2 id="ie-ch06-full-13" data-nav-heading data-depth="1">6.3 不確定性與安全庫存：什麼時候該按下訂購鍵？</h2>
+<p>EOQ 回答了「每次訂多少（<math><mrow><mi>Q</mi></mrow></math>）」，接下來必須回答「什麼時候下單（When）」。如果供應商從接到訂單到把貨送到倉庫需要一段<strong>前置時間（Lead Time,</strong> <math><mrow><mi>L</mi></mrow></math>**）<strong>，我們就不能等到倉庫見底（<math><mrow><mn>0</mn></mrow></math> 公斤）才下單，而必須在庫存降到某個警戒水位時提前下單——這個水位就稱為</strong>再訂購點（Reorder Point, ROP）**。</p>
+<h3 id="ie-ch06-full-14" data-nav-heading data-depth="2">6.3.1 沒有波動的世界 vs. 真實的波動現場</h3>
 <p>沿用咖啡烘焙廠的例子，每週平均需求 <math><mrow><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mo>=</mo><mn>250</mn></mrow></math> 公斤，供應商交貨前置時間 <math><mrow><mi>L</mi><mo>=</mo><mn>2</mn></mrow></math> 週。</p>
 <ul>
-<li><strong>理想情況（需求完全固定）</strong>：只要倉庫剩餘庫存降到 <math><mrow><mn>250</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>500</mn></mrow></math> 公斤時下單，在接下來的 2 週內剛好把這 500 公斤用完，第 2 週結束的瞬間新貨抵達，庫存完美銜接。</li>
-<li><strong>真實現場（需求有波動）</strong>：實際上，這 2 週前置時間內的顧客需求不可能每次都剛好 500 公斤——有時遇到連鎖門市周年慶，2 週需求暴增到 620 公斤；有時遇到連日豪雨，2 週只消耗 410 公斤。如果我們還是只在剩 500 公斤時下單，一旦遇到 620 公斤的需求，在貨車抵達前就會直接<strong>斷貨 120 公斤</strong>！</li>
+<li><p><strong>理想情況（需求完全固定）</strong>：只要倉庫剩餘庫存降到 <math><mrow><mn>250</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>500</mn></mrow></math> 公斤時下單，在接下來的 2 週內剛好把這 500 公斤用完，第 2 週結束的瞬間新貨抵達，庫存完美銜接。</p>
+</li>
+<li><p><strong>真實現場（需求有波動）</strong>：實際上，這 2 週前置時間內的顧客需求不可能每次都剛好 500 公斤——有時遇到連鎖門市周年慶，2 週需求暴增到 620 公斤；有時遇到連日豪雨，2 週只消耗 410 公斤。如果我們還是只在剩 500 公斤時下單，一旦遇到 620 公斤的需求，在貨車抵達前就會直接<strong>斷貨 120 公斤</strong>！</p>
+</li>
 </ul>
-<p>為了對抗前置時間內的隨機波動，我們必須在再訂購點中加上一層「保險墊」，也就是<strong>安全庫存（Safety Stock, <math><mrow><mi>S</mi><mi>S</mi></mrow></math>）</strong>：</p>
+<p>為了對抗前置時間內的隨機波動，我們必須在再訂購點中加上一層「保險墊」，也就是<strong>安全庫存（Safety Stock,</strong> <math><mrow><mi>S</mi><mi>S</mi></mrow></math>**）**：</p>
 <div class="chapter-equation" style="overflow-x:auto"><math display="block"><mrow><mtext>ROP</mtext><mo>=</mo><mtext>前置時間內的平均需求</mtext><mo>+</mo><mtext>安全庫存</mtext><mo>=</mo><mo>(</mo><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mo>×</mo><mi>L</mi><mo>)</mo><mo>+</mo><mi>S</mi><mi>S</mi></mrow></math></div>
-<h3 id="ie-ch06-full-14" data-nav-heading data-depth="2">6.3.2 服務水準的代價：從 90% 到 99.9% 的安全庫存代價</h3>
-<p>安全庫存該設多少？這不是純數學題，而是<strong>管理者願意承擔多少「缺貨風險」的商業決策</strong>。在工業工程與統計學中，我們用**週期服務水準（Cycle Service Level, CSL）**來衡量——例如「<math><mrow><mn>95</mn><mo>%</mo></mrow></math> 的服務水準」代表：在 <math><mrow><mn>100</mn></mrow></math> 次補貨週期中，有 <math><mrow><mn>95</mn></mrow></math> 次能完全滿足顧客需求不斷貨，只有 <math><mrow><mn>5</mn></mrow></math> 次可能發生缺貨（即缺貨機率 <math><mrow><mi>α</mi><mo>=</mo><mn>5</mn><mo>%</mo></mrow></math>）。</p>
+<h3 id="ie-ch06-full-15" data-nav-heading data-depth="2">6.3.2 服務水準的代價：從 90% 到 99.9% 的安全庫存代價</h3>
+<p>安全庫存該設多少？這不是純數學題，而是<strong>管理者願意承擔多少「缺貨風險」的商業決策</strong>。在工業工程與統計學中，我們用週期服務水準（Cycle Service Level, CSL）來衡量——例如「<math><mrow><mn>95</mn><mo>%</mo></mrow></math> 的服務水準」代表：在 <math><mrow><mn>100</mn></mrow></math> 次補貨週期中，有 <math><mrow><mn>95</mn></mrow></math> 次能完全滿足顧客需求不斷貨，只有 <math><mrow><mn>5</mn></mrow></math> 次可能發生缺貨（即缺貨機率 <math><mrow><mi>α</mi><mo>=</mo><mn>5</mn><mo>%</mo></mrow></math>）。</p>
 <p>假設前置時間 <math><mrow><mi>L</mi><mo>=</mo><mn>2</mn></mrow></math> 週內的需求服從常態分布，平均值為 <math><mrow><mn>500</mn></mrow></math> 公斤，前置時間內的標準差 <math><mrow><msub><mi>σ</mi><mi>L</mi></msub><mo>=</mo><mn>80</mn></mrow></math> 公斤（若已知每週需求標準差 <math><mrow><msub><mi>σ</mi><mi>d</mi></msub><mo>=</mo><mn>56.57</mn></mrow></math> 公斤且各週獨立，則 <math><mrow><msub><mi>σ</mi><mi>L</mi></msub><mo>=</mo><msub><mi>σ</mi><mi>d</mi></msub><msqrt><mrow><mi>L</mi></mrow></msqrt><mo>=</mo><mn>56.57</mn><mo>×</mo><msqrt><mrow><mn>2</mn></mrow></msqrt><mo>=</mo><mn>80</mn></mrow></math> 公斤）。透過標準常態分布的臨界值（<math><mrow><mi>Z</mi></mrow></math> 值），安全庫存的計算公式為 <math><mrow><mi>S</mi><mi>S</mi><mo>=</mo><mi>Z</mi><mo>×</mo><msub><mi>σ</mi><mi>L</mi></msub></mrow></math>。</p>
 <p>讓我們在表格中觀察不同服務水準下的庫存與資金代價：</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th align="center">目標服務水準（CSL）</th>
-<th align="center">允許缺貨機率</th>
-<th align="center">常態分布 <math><mrow><mi>Z</mi></mrow></math> 值</th>
-<th align="center">所需安全庫存 <math><mrow><mi>S</mi><mi>S</mi></mrow></math>（公斤）</th>
-<th align="center">再訂購點 <math><mrow><mtext>ROP</mtext></mrow></math>（公斤）</th>
-<th align="center">全年額外安全庫存持有成本（元）</th>
-<th align="left">邊際代價觀察</th>
+<th>目標服務水準（CSL）</th>
+<th>允許缺貨機率</th>
+<th>常態分布 <math><mrow><mi>Z</mi></mrow></math> 值</th>
+<th>所需安全庫存 <math><mrow><mi>S</mi><mi>S</mi></mrow></math>（公斤）</th>
+<th>再訂購點 <math><mrow><mtext>ROP</mtext></mrow></math>（公斤）</th>
+<th>全年額外安全庫存持有成本（元）</th>
+<th>邊際代價觀察</th>
 </tr>
 </thead>
 <tbody><tr>
-<td align="center"><strong>50.0%</strong></td>
-<td align="center">50.0%</td>
-<td align="center">0.00</td>
-<td align="center">0</td>
-<td align="center">500</td>
-<td align="center">0</td>
-<td align="left">一半的週期會斷貨，商業上完全無法營運</td>
+<td><strong>50.0%</strong></td>
+<td>50.0%</td>
+<td>0.00</td>
+<td>0</td>
+<td>500</td>
+<td>0</td>
+<td>一半的週期會斷貨，商業上完全無法營運</td>
 </tr>
 <tr>
-<td align="center"><strong>84.1%</strong></td>
-<td align="center">15.9%</td>
-<td align="center">1.00</td>
-<td align="center">80</td>
-<td align="center">580</td>
-<td align="center">3,200</td>
-<td align="left">每增加 1 個標準差，服務水準大幅提升 34.1%</td>
+<td><strong>84.1%</strong></td>
+<td>15.9%</td>
+<td>1.00</td>
+<td>80</td>
+<td>580</td>
+<td>3,200</td>
+<td>每增加 1 個標準差，服務水準大幅提升 34.1%</td>
 </tr>
 <tr>
-<td align="center"><strong>90.0%</strong></td>
-<td align="center">10.0%</td>
-<td align="center">1.28</td>
-<td align="center">102</td>
-<td align="center">602</td>
-<td align="center">4,080</td>
-<td align="left">適合毛利較低、顧客願意等待或有替代品的商品</td>
+<td><strong>90.0%</strong></td>
+<td>10.0%</td>
+<td>1.28</td>
+<td>102</td>
+<td>602</td>
+<td>4,080</td>
+<td>適合毛利較低、顧客願意等待或有替代品的商品</td>
 </tr>
 <tr>
-<td align="center"><strong>95.0%</strong></td>
-<td align="center">5.0%</td>
-<td align="center">1.65</td>
-<td align="center">132</td>
-<td align="center">632</td>
-<td align="center">5,280</td>
-<td align="left"><strong>實務常見甜蜜點</strong>：多存 132 公斤即可擋掉 95% 波動</td>
+<td><strong>95.0%</strong></td>
+<td>5.0%</td>
+<td>1.65</td>
+<td>132</td>
+<td>632</td>
+<td>5,280</td>
+<td><strong>實務常見甜蜜點</strong>：多存 132 公斤即可擋掉 95% 波動</td>
 </tr>
 <tr>
-<td align="center"><strong>97.7%</strong></td>
-<td align="center">2.3%</td>
-<td align="center">2.00</td>
-<td align="center">160</td>
-<td align="center">660</td>
-<td align="center">6,400</td>
-<td align="left">服務水準僅微幅增加 2.7%，需再多存 28 公斤</td>
+<td><strong>97.7%</strong></td>
+<td>2.3%</td>
+<td>2.00</td>
+<td>160</td>
+<td>660</td>
+<td>6,400</td>
+<td>服務水準僅微幅增加 2.7%，需再多存 28 公斤</td>
 </tr>
 <tr>
-<td align="center"><strong>99.0%</strong></td>
-<td align="center">1.0%</td>
-<td align="center">2.33</td>
-<td align="center">186</td>
-<td align="center">686</td>
-<td align="center">7,440</td>
-<td align="left">進入常態分布右尾平坦區，成本開始急劇攀升</td>
+<td><strong>99.0%</strong></td>
+<td>1.0%</td>
+<td>2.33</td>
+<td>186</td>
+<td>686</td>
+<td>7,440</td>
+<td>進入常態分布右尾平坦區，成本開始急劇攀升</td>
 </tr>
 <tr>
-<td align="center"><strong>99.9%</strong></td>
-<td align="center">0.1%</td>
-<td align="center">3.09</td>
-<td align="center">247</td>
-<td align="center">747</td>
-<td align="center">9,880</td>
-<td align="left"><strong>極端邊際遞減</strong>：最後 0.9% 保障需額外付出 61 公斤庫存</td>
+<td><strong>99.9%</strong></td>
+<td>0.1%</td>
+<td>3.09</td>
+<td>247</td>
+<td>747</td>
+<td>9,880</td>
+<td><strong>極端邊際遞減</strong>：最後 0.9% 保障需額外付出 61 公斤庫存</td>
 </tr>
 </tbody></table></div>
 <pre class="chapter-source-diagram" style="overflow-x:auto"><code>【圖 6-2｜前置時間需求常態分布與服務水準邊際代價圖】
@@ -4004,30 +4055,61 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
 ★ 決策洞見：
   常態分布的尾巴越往右越扁平。要防範「百年一遇的極端暴量（99% → 99.9%）」，所增加的安全庫存幾乎是平時的兩倍！這就是為什麼優秀的 IE 不會盲目承諾「100% 永不斷貨」，而是針對高毛利關鍵品設定 99%，對一般商品設定 95%。
 </code></pre>
-<h3 id="ie-ch06-full-15" data-nav-heading data-depth="2">6.3.3 延伸算例｜當「需求」跟「供應商交期」同時不穩定時怎麼辦？</h3>
+<h3 id="ie-ch06-full-16" data-nav-heading data-depth="2">6.3.3 延伸算例｜當「需求」跟「供應商交期」同時不穩定時怎麼辦？</h3>
 <p>在跨國採購中，不僅顧客需求會波動，供應商的交貨前置時間 <math><mrow><mi>L</mi></mrow></math> 也會波動（例如平均 <math><mrow><mn>2</mn></mrow></math> 週，但海運塞港導致標準差 <math><mrow><msub><mi>σ</mi><mi>L</mi></msub><mo>=</mo><mn>0.5</mn></mrow></math> 週）。當需求與交期同時不確定時，前置時間內的總標準差必須同時納入兩者的變異數：</p>
 <div class="chapter-equation" style="overflow-x:auto"><math display="block"><mrow><msub><mi>σ</mi><mrow><mi>d</mi><mi>L</mi></mrow></msub><mo>=</mo><msqrt><mrow><mover accent="true"><mrow><mi>L</mi></mrow><mo>¯</mo></mover><mo>⋅</mo><msubsup><mi>σ</mi><mi>d</mi><mn>2</mn></msubsup><mo>+</mo><msup><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mn>2</mn></msup><mo>⋅</mo><msubsup><mi>σ</mi><mi>L</mi><mn>2</mn></msubsup></mrow></msqrt></mrow></math></div>
 <p>代入咖啡烘焙廠數據（<math><mrow><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mo>=</mo><mn>250</mn></mrow></math> 公斤/週、<math><mrow><msub><mi>σ</mi><mi>d</mi></msub><mo>=</mo><mn>56.57</mn></mrow></math> 公斤/週、<math><mrow><mover accent="true"><mrow><mi>L</mi></mrow><mo>¯</mo></mover><mo>=</mo><mn>2</mn></mrow></math> 週、<math><mrow><msub><mi>σ</mi><mi>L</mi></msub><mo>=</mo><mn>0.5</mn></mrow></math> 週）：</p>
 <div class="chapter-equation" style="overflow-x:auto"><math display="block"><mrow><msub><mi>σ</mi><mrow><mi>d</mi><mi>L</mi></mrow></msub><mo>=</mo><msqrt><mrow><mn>2</mn><mo>×</mo><mo>(</mo><mn>56.57</mn><msup><mo>)</mo><mn>2</mn></msup><mo>+</mo><mo>(</mo><mn>250</mn><msup><mo>)</mo><mn>2</mn></msup><mo>×</mo><mo>(</mo><mn>0.5</mn><msup><mo>)</mo><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>6,400</mn><mo>+</mo><mn>15,625</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>22,025</mn></mrow></msqrt><mo>≈</mo><mn>148.4</mn><mtext> 公斤</mtext></mrow></math></div>
-<p>在 <math><mrow><mn>95</mn><mo>%</mo></mrow></math> 服務水準（<math><mrow><mi>Z</mi><mo>=</mo><mn>1.65</mn></mrow></math>）下，安全庫存必須從原本的 <math><mrow><mn>132</mn></mrow></math> 公斤大幅調升至 <math><mrow><mn>1.65</mn><mo>×</mo><mn>148.4</mn><mo>≈</mo><mn>245</mn></mrow></math> 公斤（幾乎翻倍）！這從數學上證明了一個重要的供應鏈管理法則：<strong>縮短並穩定供應商交期（降低 <math><mrow><msub><mi>σ</mi><mi>L</mi></msub></mrow></math>），是削減倉庫安全庫存最有效的治本之道。</strong></p>
-<hr>
-<h2 id="ie-ch06-full-16" data-nav-heading data-depth="1">6.4　庫存監控系統：連續盤點制（Q 制）vs. 定期盤點制（P 制）</h2>
+<p>在 <math><mrow><mn>95</mn><mo>%</mo></mrow></math> 服務水準（<math><mrow><mi>Z</mi><mo>=</mo><mn>1.65</mn></mrow></math>）下，安全庫存必須從原本的 <math><mrow><mn>132</mn></mrow></math> 公斤大幅調升至 <math><mrow><mn>1.65</mn><mo>×</mo><mn>148.4</mn><mo>≈</mo><mn>245</mn></mrow></math> 公斤（幾乎翻倍）！</p>
+<h3 id="ie-ch06-full-17" data-nav-heading data-depth="2">6.3.4 真實世界標竿｜Zara 與台灣 7-ELEVEN 如何從源頭壓低「前置時間與不確定性」？</h3>
+<p>公式 <math><mrow><mtext>ROP</mtext><mo>=</mo><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mi>L</mi><mo>+</mo><mi>Z</mi><msub><mi>σ</mi><mrow><mi>d</mi><mi>L</mi></mrow></msub></mrow></math> 告訴我們一個驚人的管理秘密：<strong>與其花大錢在倉庫裡堆高安全庫存（拉大</strong> <math><mrow><mi>Z</mi></mrow></math>**），不如直接把前置時間** <math><mrow><mi>L</mi></mrow></math> <strong>縮短、並降低變異</strong> <math><mrow><mi>σ</mi></mrow></math>**！** 國內外兩大零售標竿正是這個公式的最高段實踐者：</p>
+<ol>
+<li><p><strong>國際標竿｜快時尚巨頭 Zara 的「近岸短鏈與小批量快速補貨」</strong></p>
+<ul>
+<li><p><strong>傳統服飾業痛點</strong>：Gap、H&amp;M 等傳統服飾業者為了壓低代工單價，把工廠設在亞洲低工資國家，從設計、海運到上架的前置時間（Lead Time）長達 <strong>6 到 9 個月</strong>。因為 <math><mrow><mi>L</mi></mrow></math> 極長，業者被迫在半年前就下大單囤貨；一旦流行風向猜錯，全產業平均有高達 <strong><math><mrow><mn>30</mn><mo>%</mo><mo>∼</mo><mn>50</mn><mo>%</mo></mrow></math></strong> 的衣服必須打對折清倉大拍賣。</p>
+</li>
+<li><p><strong>Zara 的 IE 破局之道</strong>：Zara 母公司 Inditex 反其道而行，將超過一半的布料染色與核心成衣工廠保留在西班牙總部周邊（葡萄牙、摩洛哥等近岸地區），即使生產單價較高，卻將新品從設計到全球門市上架的前置時間壓縮到驚人的 <strong>2 到 3 週</strong>！同時門市每週補貨兩次、每次只送小批量。</p>
+</li>
+<li><p><strong>量化成效</strong>：縮短補貨時間讓門市能依銷售訊號更快調整訂量，減少提前大量押注單一款式的需要。請用同一期間的週轉率、缺貨率與折扣比率評估成效。</p>
+</li>
+<li><p>參考來源：Markhub24 Supply Chain Analysis — <em>Zara&#39;s Inventory Turnover Model in Fast Fashion: How Supply Chain Became the Brand</em> (<a href="https://www.markhub24.com/post/zara-s-inventory-turnover-model-in-fast-fashion-how-supply-chain-became-the-brand" target="_blank" rel="noopener noreferrer">https://www.markhub24.com/post/zara-s-inventory-turnover-model-in-fast-fashion-how-supply-chain-became-the-brand</a>)</p>
+</li>
+</ul>
+</li>
+<li><p><strong>台灣本土標竿｜統一超商（7-ELEVEN）鮮食的「氣象大數據預測 ＋ i珍食動態庫存出清」</strong></p>
+<ul>
+<li><p><strong>鮮食庫存兩難</strong>：超商的御飯糰、便當等鮮食保存期限只有 18～24 小時（屬於極端的「單期報廢商品」）。門市店長如果為了怕缺貨而多訂（拉高服務水準），隔天凌晨就會產生大量過期報廢損失；如果訂太少，尖峰時段貨架空蕩蕩又會流失顧客。</p>
+</li>
+<li><p><strong>7-ELEVEN 的雙重解法</strong>：第一，在<strong>前置訂貨端</strong>，7-ELEVEN 導入結合 POS 銷售歷史、商圈屬性與門市掌握的需求資訊的智能訂貨系統，協助門市改善訂貨預測。第二，在<strong>尾端庫存去化</strong>，推出「i珍食」系統，透過智能條碼標貼在食品到期前 8 小時自動觸發 65 折折扣並推播至 OpenPoint App 地圖，把原本註定歸零的報廢品轉化為現金流，大幅降低食材浪費與門市報廢成本。</p>
+</li>
+<li><p>參考來源：社企流（Social Enterprise Insights）— <em>攜手消費者一同惜食！7-11 升級「智能標貼」有效控管保存期限</em> (<a href="https://www.seinsights.asia/article/7123" target="_blank" rel="noopener noreferrer">https://www.seinsights.asia/article/7123</a>) 與 統一超商永續報告書 (<a href="https://www.7-11.com.tw/Company/esg/images/report/2024_CH4_CH.pdf#page=16" target="_blank" rel="noopener noreferrer">https://www.7-11.com.tw/Company/esg/images/report/2024_CH4_CH.pdf#page=16</a>)</p>
+</li>
+</ul>
+</li>
+</ol>
+<details class="teacher-notes"><summary>展開統一超商永續報告</summary><p><a href="https://www.7-11.com.tw/Company/esg/images/report/2024_CH4_CH.pdf#page=16" target="_blank" rel="noopener noreferrer">另開統一超商官方 PDF（剩食管理績效）</a></p><iframe title="統一超商 2024 年永續報告書：剩食管理績效" src="https://www.7-11.com.tw/Company/esg/images/report/2024_CH4_CH.pdf#page=16" loading="lazy" referrerpolicy="no-referrer" style="width:100%;height:clamp(24rem,65vh,46rem);border:0"></iframe></details>
+<h2 id="ie-ch06-full-18" data-nav-heading data-depth="1">6.4 庫存監控系統：連續盤點制（Q 制）vs. 定期盤點制（P 制）</h2>
 <p>確定了訂購量與安全庫存後，現場資訊系統該如何執行補貨？實務上最常見兩種作業制度，兩者在圖表上的庫存水位軌跡截然不同。</p>
-<h3 id="ie-ch06-full-17" data-nav-heading data-depth="2">6.4.1 兩種制度的運作邏輯與 12 週水位軌跡對照</h3>
+<h3 id="ie-ch06-full-19" data-nav-heading data-depth="2">6.4.1 兩種制度的運作邏輯與 12 週水位軌跡對照</h3>
 <ol>
 <li><p><strong>連續盤點制（Continuous Review System，又稱 Q 制 / 定量訂購制）</strong>：</p>
 <ul>
-<li><strong>運作方式</strong>：依賴 POS 收銀機或倉儲條碼系統（WMS）即時扣帳。系統隨時監控**「庫存部位（Inventory Position ＝ 現有庫存 ＋ 在途已訂未到庫存 － 已承諾欠交量）」**，<strong>一旦庫存部位觸及或跌破再訂購點（ROP），立刻發出固定批量 <math><mrow><mi>Q</mi></mrow></math> 的訂單</strong>。</li>
-<li><strong>注意「庫存部位」的關鍵細節</strong>：假設 <math><mrow><mtext>ROP</mtext><mo>=</mo><mn>632</mn></mrow></math> 公斤，昨天庫存降到 <math><mrow><mn>620</mn></mrow></math> 公斤時已經下單訂購了 <math><mrow><mn>800</mn></mrow></math> 公斤（在途庫存 <math><mrow><mn>800</mn></mrow></math> 公斤），今天庫存繼續消耗降到 <math><mrow><mn>550</mn></mrow></math> 公斤。此時系統絕不能重複下單，因為「庫存部位 <math><mrow><mo>=</mo><mn>550</mn><mo>+</mo><mn>800</mn><mo>=</mo><mn>1,350</mn><mo>&gt;</mo><mn>632</mn></mrow></math>」！這是在實務 ERP 設定中最常發生的重複叫貨錯誤。</li>
-<li><strong>特點</strong>：每次訂購數量 <math><mrow><mi>Q</mi></mrow></math> 固定，但<strong>下單的時間間隔不固定</strong>（需求快就早點觸發，需求慢就晚點觸發）。</li>
+<li><p><strong>運作方式</strong>：依賴 POS 收銀機或倉儲條碼系統（WMS）即時扣帳。系統隨時監控「庫存部位（Inventory Position ＝ 現有庫存 ＋ 在途已訂未到庫存 － 已承諾欠交量）」，<strong>一旦庫存部位觸及或跌破再訂購點（ROP），立刻發出固定批量</strong> <math><mrow><mi>Q</mi></mrow></math> <strong>的訂單</strong>。</p>
+</li>
+<li><p><strong>注意「庫存部位」的關鍵細節</strong>：假設 <math><mrow><mtext>ROP</mtext><mo>=</mo><mn>632</mn></mrow></math> 公斤，昨天庫存降到 <math><mrow><mn>620</mn></mrow></math> 公斤時已經下單訂購了 <math><mrow><mn>800</mn></mrow></math> 公斤（在途庫存 <math><mrow><mn>800</mn></mrow></math> 公斤），今天庫存繼續消耗降到 <math><mrow><mn>550</mn></mrow></math> 公斤。此時系統絕不能重複下單，因為「庫存部位 <math><mrow><mo>=</mo><mn>550</mn><mo>+</mo><mn>800</mn><mo>=</mo><mn>1,350</mn><mo>&gt;</mo><mn>632</mn></mrow></math>」！這是在實務 ERP 設定中最常發生的重複叫貨錯誤。</p>
+</li>
+<li><p><strong>特點</strong>：每次訂購數量 <math><mrow><mi>Q</mi></mrow></math> 固定，但<strong>下單的時間間隔不固定</strong>（需求快就早點觸發，需求慢就晚點觸發）。</p>
+</li>
 </ul>
 </li>
 <li><p><strong>定期盤點制（Periodic Review System，又稱 P 制 / 定期訂購制）</strong>：</p>
 <ul>
-<li><strong>運作方式</strong>：不即時追蹤每次領料，而是<strong>每隔固定時間 <math><mrow><mi>P</mi></mrow></math>（例如每 <math><mrow><mn>4</mn></mrow></math> 週的週一早上）盤點一次倉庫</strong>，計算目前庫存部位距離「目標最高庫存水位（Target Level, <math><mrow><mi>T</mi></mrow></math>）」還差多少，一次訂足差額：
-<math display="block"><mrow><msub><mi>Q</mi><mi>t</mi></msub><mo>=</mo><mi>T</mi><mo>-</mo><mtext>盤點當下的庫存部位</mtext></mrow></math>
-其中目標最高水位 <math><mrow><mi>T</mi><mo>=</mo><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mo>(</mo><mi>P</mi><mo>+</mo><mi>L</mi><mo>)</mo><mo>+</mo><mi>Z</mi><msub><mi>σ</mi><mrow><mi>P</mi><mo>+</mo><mi>L</mi></mrow></msub></mrow></math>。</li>
-<li><strong>特點</strong>：<strong>下單時間固定</strong>（方便多個品項合併向同一家供應商叫貨，節省卡車運費），但<strong>每次訂購數量不固定</strong>。因為在兩次盤點之間如果突然暴量，系統不會提前發現，因此安全庫存必須覆蓋「盤點週期 <math><mrow><mi>P</mi></mrow></math> ＋ 前置時間 <math><mrow><mi>L</mi></mrow></math>」的雙重波動，安全庫存水位通常比 Q 制高出 <math><mrow><mn>30</mn><mo>%</mo><mo>∼</mo><mn>50</mn><mo>%</mo></mrow></math>。</li>
+<li><p><strong>運作方式</strong>：不即時追蹤每次領料，而是<strong>每隔固定時間</strong> <math><mrow><mi>P</mi></mrow></math>**（例如每** <math><mrow><mn>4</mn></mrow></math> <strong>週的週一早上）盤點一次倉庫</strong>，計算目前庫存部位距離「目標最高庫存水位（Target Level, <math><mrow><mi>T</mi></mrow></math>）」還差多少，一次訂足差額：</p>
+<div class="chapter-equation" style="overflow-x:auto"><math display="block"><mrow><msub><mi>Q</mi><mi>t</mi></msub><mo>=</mo><mi>T</mi><mo>-</mo><mtext>盤點當下的庫存部位</mtext></mrow></math></div>
+<p>其中目標最高水位 <math><mrow><mi>T</mi><mo>=</mo><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mo>(</mo><mi>P</mi><mo>+</mo><mi>L</mi><mo>)</mo><mo>+</mo><mi>Z</mi><msub><mi>σ</mi><mrow><mi>P</mi><mo>+</mo><mi>L</mi></mrow></msub></mrow></math>。</p>
+</li>
+<li><p><strong>特點</strong>：<strong>下單時間固定</strong>（方便多個品項合併向同一家供應商叫貨，節省卡車運費），但<strong>每次訂購數量不固定</strong>。因為在兩次盤點之間如果突然暴量，系統不會提前發現，因此安全庫存必須覆蓋「盤點週期 <math><mrow><mi>P</mi></mrow></math> ＋ 前置時間 <math><mrow><mi>L</mi></mrow></math>」的雙重波動，安全庫存水位通常比 Q 制高出 <math><mrow><mn>30</mn><mo>%</mo><mo>∼</mo><mn>50</mn><mo>%</mo></mrow></math>。</p>
+</li>
 </ul>
 </li>
 </ol>
@@ -4056,71 +4138,70 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
         (固定盤點)       (固定盤點)         (固定盤點)
         ★ 特徵：固定每 4 週（W1, W5, W9）下單，但每次補貨高度（Q1, Q2, Q3）隨消耗量變動！
 </code></pre>
-<h3 id="ie-ch06-full-18" data-nav-heading data-depth="2">6.4.2 管理者如何選擇 Q 制或 P 制？</h3>
+<h3 id="ie-ch06-full-20" data-nav-heading data-depth="2">6.4.2 管理者如何選擇 Q 制或 P 制？</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th align="left">比較維度</th>
-<th align="left">連續盤點制（Q 制）</th>
-<th align="left">定期盤點制（P 制）</th>
+<th>比較維度</th>
+<th>連續盤點制（Q 制）</th>
+<th>定期盤點制（P 制）</th>
 </tr>
 </thead>
 <tbody><tr>
-<td align="left"><strong>適用商品類型</strong></td>
-<td align="left">高單價、關鍵零組件、易缺貨熱銷品（如精品生豆、醫療耗材、高階晶片）</td>
-<td align="left">低單價、體積小、同供應商多品項（如超商飲料零食、辦公文具、五金扣件）</td>
+<td><strong>適用商品類型</strong></td>
+<td>高單價、關鍵零組件、易缺貨熱銷品（如精品生豆、醫療耗材、高階晶片）</td>
+<td>低單價、體積小、同供應商多品項（如超商飲料零食、辦公文具、五金扣件）</td>
 </tr>
 <tr>
-<td align="left"><strong>資訊系統需求</strong></td>
-<td align="left">需即時條碼掃描（POS/WMS）或 ERP 自動扣帳系統</td>
-<td align="left">只需定期人工或系統盤點，資訊化與管理成本低</td>
+<td><strong>資訊系統需求</strong></td>
+<td>需即時條碼掃描（POS/WMS）或 ERP 自動扣帳系統</td>
+<td>只需定期人工或系統盤點，資訊化與管理成本低</td>
 </tr>
 <tr>
-<td align="left"><strong>安全庫存負擔</strong></td>
-<td align="left"><strong>較低</strong>（只需覆蓋前置時間 <math><mrow><mi>L</mi></mrow></math> 期間波動）</td>
-<td align="left"><strong>較高</strong>（需覆蓋 <math><mrow><mi>P</mi><mo>+</mo><mi>L</mi></mrow></math> 期間波動，資金積壓較多）</td>
+<td><strong>安全庫存負擔</strong></td>
+<td><strong>較低</strong>（只需覆蓋前置時間 <math><mrow><mi>L</mi></mrow></math> 期間波動）</td>
+<td><strong>較高</strong>（需覆蓋 <math><mrow><mi>P</mi><mo>+</mo><mi>L</mi></mrow></math> 期間波動，資金積壓較多）</td>
 </tr>
 <tr>
-<td align="left"><strong>物流併車效益</strong></td>
-<td align="left">較差（各品項在不同時間點獨立觸發下單）</td>
-<td align="left"><strong>極佳</strong>（每週固定同一天向同一廠商併單出貨，大幅節省運費）</td>
+<td><strong>物流併車效益</strong></td>
+<td>較差（各品項在不同時間點獨立觸發下單）</td>
+<td><strong>極佳</strong>（每週固定同一天向同一廠商併單出貨，大幅節省運費）</td>
 </tr>
 </tbody></table></div>
-<hr>
-<h2 id="ie-ch06-full-19" data-nav-heading data-depth="1">6.5　ABC 存貨分類法與週期盤點：把力氣花在刀口上</h2>
+<h2 id="ie-ch06-full-21" data-nav-heading data-depth="1">6.5 ABC 存貨分類法與週期盤點：把力氣花在刀口上</h2>
 <p>一間大型連鎖醫療通路或電子組裝廠動輒擁有上萬種料號（SKU）。如果對每顆 <math><mrow><mn>0.5</mn></mrow></math> 元的塑膠墊片和每台 <math><mrow><mn>15,000</mn></mrow></math> 元的精密血壓計都採用同樣嚴格的每日盤點與 <math><mrow><mn>99</mn><mo>%</mo></mrow></math> 服務水準，生管與倉儲人員會立刻過勞崩潰。</p>
-<h3 id="ie-ch06-full-20" data-nav-heading data-depth="2">6.5.1 運用柏拉圖法則（80/20 法則）執行 ABC 分類</h3>
-<p>工業工程師運用經濟學的<strong>柏拉圖法則（Pareto Principle）</strong>，依據各品項的**「年耗用金額（年需求量 <math><mrow><msub><mi>D</mi><mi>i</mi></msub><mo>×</mo></mrow></math> 單位成本 <math><mrow><msub><mi>C</mi><mi>i</mi></msub></mrow></math>）」**由高到低排序，計算累積金額百分比，將存貨切分為三個管理等級（注意：分類標準是「年耗用總金額」，而非單純的「單價高低」——一顆 5 元但一年用掉 200 萬顆的關鍵零件，年耗用金額高達 1,000 萬元，依然屬於 A 類存貨！）：</p>
+<h3 id="ie-ch06-full-22" data-nav-heading data-depth="2">6.5.1 運用柏拉圖法則（80/20 法則）執行 ABC 分類</h3>
+<p>工業工程師運用經濟學的<strong>柏拉圖法則（Pareto Principle）</strong>，依據各品項的「年耗用金額（年需求量 <math><mrow><msub><mi>D</mi><mi>i</mi></msub><mo>×</mo></mrow></math> 單位成本 <math><mrow><msub><mi>C</mi><mi>i</mi></msub></mrow></math>）」由高到低排序，計算累積金額百分比，將存貨切分為三個管理等級（注意：分類標準是「年耗用總金額」，而非單純的「單價高低」——一顆 5 元但一年用掉 200 萬顆的關鍵零件，年耗用金額高達 1,000 萬元，依然屬於 A 類存貨！）：</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th align="center">分類等級</th>
-<th align="center">佔總品項數比例</th>
-<th align="center">佔年耗用總金額比例</th>
-<th align="left">代表品項範例（以連鎖醫材通路為例）</th>
-<th align="left">建議管理、補貨與盤點策略</th>
+<th>分類等級</th>
+<th>佔總品項數比例</th>
+<th>佔年耗用總金額比例</th>
+<th>代表品項範例（以連鎖醫材通路為例）</th>
+<th>建議管理、補貨與盤點策略</th>
 </tr>
 </thead>
 <tbody><tr>
-<td align="center"><strong>A 類存貨</strong></td>
-<td align="center">約 <math><mrow><mn>10</mn><mo>%</mo><mo>∼</mo><mn>20</mn><mo>%</mo></mrow></math></td>
-<td align="center"><strong>約 <math><mrow><mn>70</mn><mo>%</mo><mo>∼</mo><mn>80</mn><mo>%</mo></mrow></math></strong></td>
-<td align="left">進口高階電子血壓計、微創血糖儀主機、制氧機</td>
-<td align="left"><strong>嚴密控制</strong>：採用 <strong>Q 制</strong>即時監控、精算 EOQ 與安全庫存、<strong>每月進行週期盤點</strong>、與供應商簽訂備援與短交期合約。</td>
+<td><strong>A 類存貨</strong></td>
+<td>約 <math><mrow><mn>10</mn><mo>%</mo><mo>∼</mo><mn>20</mn><mo>%</mo></mrow></math></td>
+<td><strong>約</strong> <math><mrow><mn>70</mn><mo>%</mo><mo>∼</mo><mn>80</mn><mo>%</mo></mrow></math></td>
+<td>進口高階電子血壓計、微創血糖儀主機、制氧機</td>
+<td><strong>嚴密控制</strong>：採用 <strong>Q 制</strong>即時監控、精算 EOQ 與安全庫存、<strong>每月進行週期盤點</strong>、與供應商簽訂備援與短交期合約。</td>
 </tr>
 <tr>
-<td align="center"><strong>B 類存貨</strong></td>
-<td align="center">約 <math><mrow><mn>30</mn><mo>%</mo></mrow></math></td>
-<td align="center"><strong>約 <math><mrow><mn>15</mn><mo>%</mo><mo>∼</mo><mn>25</mn><mo>%</mo></mrow></math></strong></td>
-<td align="left">拋棄式血糖試紙盒、無菌外科敷料、醫療級彈性護具</td>
-<td align="left"><strong>常規控制</strong>：採用 Q 制或 P 制管理、設定標準安全庫存、<strong>每季進行盤點</strong>。</td>
+<td><strong>B 類存貨</strong></td>
+<td>約 <math><mrow><mn>30</mn><mo>%</mo></mrow></math></td>
+<td><strong>約</strong> <math><mrow><mn>15</mn><mo>%</mo><mo>∼</mo><mn>25</mn><mo>%</mo></mrow></math></td>
+<td>拋棄式血糖試紙盒、無菌外科敷料、醫療級彈性護具</td>
+<td><strong>常規控制</strong>：採用 Q 制或 P 制管理、設定標準安全庫存、<strong>每季進行盤點</strong>。</td>
 </tr>
 <tr>
-<td align="center"><strong>C 類存貨</strong></td>
-<td align="center">約 <math><mrow><mn>50</mn><mo>%</mo><mo>∼</mo><mn>60</mn><mo>%</mo></mrow></math></td>
-<td align="center"><strong>約 <math><mrow><mn>5</mn><mo>%</mo></mrow></math></strong></td>
-<td align="left">酒精棉片、塑膠包裝袋、說明書、固定貼紙</td>
-<td align="left"><strong>簡化控制（雙箱制 Two-Bin）</strong>：採用 <strong>P 制</strong>大量低頻率採購、保留充裕安全庫存（持有成本極低，斷料卻會影響出貨）、<strong>每半年或年度盤點</strong>。</td>
+<td><strong>C 類存貨</strong></td>
+<td>約 <math><mrow><mn>50</mn><mo>%</mo><mo>∼</mo><mn>60</mn><mo>%</mo></mrow></math></td>
+<td><strong>約</strong> <math><mrow><mn>5</mn><mo>%</mo></mrow></math></td>
+<td>酒精棉片、塑膠包裝袋、說明書、固定貼紙</td>
+<td><strong>簡化控制（雙箱制 Two-Bin）</strong>：採用 <strong>P 制</strong>大量低頻率採購、保留充裕安全庫存（持有成本極低，斷料卻會影響出貨）、<strong>每半年或年度盤點</strong>。</td>
 </tr>
 </tbody></table></div>
 <pre class="chapter-source-diagram" style="overflow-x:auto"><code>【圖 6-4｜ABC 存貨分類柏拉圖曲線（80/20 法則管理資源配置）】
@@ -4136,81 +4217,118 @@ AI 提出假說，現場提供證據，人負責判斷。五個階段的目的�
             15%    30%        45%             100%
             |&lt;-A-&gt;|&lt;----B----&gt;|&lt;------ C ------&gt;|
 </code></pre>
-<h3 id="ie-ch06-full-21" data-nav-heading data-depth="2">6.5.2 週期盤點（Cycle Counting）與現場雙箱制防呆</h3>
-<p>傳統工廠年底常舉辦「全廠停工年度大盤點」，動員全公司員工數螺絲，不僅停工損失巨大，疲勞之下盤出來的數字往往也不準確。現代 IE 推崇<strong>週期盤點（Cycle Counting）</strong>：不需停工，每天固定抽出 15 分鐘盤點少數指定料號——<strong>A 類品項每個月盤點一次，B 類每季一次，C 類每半年一次</strong>。一旦發現帳面庫存與實體數量不符，立刻追查作業員忘記刷條碼或損耗未登記的原因，從源頭修復流程漏洞。</p>
+<h3 id="ie-ch06-full-23" data-nav-heading data-depth="2">6.5.2 週期盤點（Cycle Counting）與現場雙箱制防呆</h3>
+<p>傳統工廠年底常舉辦「全廠停工年度大盤點」，動員全公司員工數螺絲，不僅停工損失巨大，疲勞之下盤出來的數字往往也不準確（正如前面 Target 加拿大案例中帳面與實體嚴重不符的災難）。現代 IE 推崇<strong>週期盤點（Cycle Counting）</strong>：不需停工，每天固定抽出 15 分鐘盤點少數指定料號——<strong>A 類品項每個月盤點一次，B 類每季一次，C 類每半年一次</strong>。一旦發現帳面庫存與實體數量不符，立刻追查作業員忘記刷條碼或損耗未登記的原因，從源頭修復流程漏洞。</p>
 <blockquote>
-<p><strong>▌ 現場實務提醒｜C 類料件的「雙箱制（Two-Bin System）」</strong>
-對於螺絲、酒精棉片、標籤貼紙等 C 類低價物料，現場甚至不需要電腦系統每次扣帳。工程師會在工作站擺放兩個一模一樣的料箱：作業員先拿第一箱，<strong>當第一箱見底、開始拿第二箱的瞬間</strong>，就把第一箱底部的「補貨卡片」丟進採購籃。第二箱的容量就等於「前置時間需求＋安全庫存」。這種零電腦成本的目視化防呆，正是 IE 智慧的經典展現。</p>
+<p><strong>▌ 現場實務案例｜台灣製造業與豐田生產系統的「雙箱制（Two-Bin System）與電子看板」</strong>
+對於螺絲、華司墊片、防靜電袋等 C 類低價物料，台灣眾多精密機械廠與電子組裝廠（如汽機車零組件廠、手工具大廠）在產線旁全面導入豐田生產系統（TPS）的<strong>雙箱制（Two-Bin System）</strong>。作業員在工作站擺放兩個一模一樣的料箱：作業員先拿第一箱的零件組裝，<strong>當第一箱見底、伸手拿第二箱的瞬間</strong>，就把貼在第一箱底部的「看板卡片（Kanban Card）」投入補貨收集盒（或用感應器觸發 e-Kanban 訊號）。第二箱的容量就精準設定為「前置時間需求＋安全庫存」。這種無需複雜電腦系統逐顆扣帳的目視化拉動式補貨，不僅大幅減少倉管員盤點工時，更徹底杜絕「小螺絲缺料導致整條高價產線停擺」的窘境。</p>
+<ul>
+<li>延伸閱讀：ONES 專案與製造管理專欄 — <em>10 個 Kanban 看板實例：透過視覺化看見工作流程效率</em> (<a href="https://ones.com/blog/inspiring-kanban-examples-workflow-efficiency/" target="_blank" rel="noopener noreferrer">https://ones.com/blog/inspiring-kanban-examples-workflow-efficiency/</a>)</li>
+</ul>
 </blockquote>
-<hr>
-<h2 id="ie-ch06-full-22" data-nav-heading data-depth="1">6.6　課堂實作與大二、大三課程導讀</h2>
-<h3 id="ie-ch06-full-23" data-nav-heading data-depth="2">6.6.1 AI 共學與現場查證：抓出補貨演算法的盲點</h3>
-<p>在現代零售與製造業中，ERP 與 AI 補貨系統每天自動產生數千張採購建議單。然而，演算法只看得見歷史數據，看不見現場突發狀況與物理限制。</p>
+<h2 id="ie-ch06-full-24" data-nav-heading data-depth="1">6.6 課堂實作與大二、大三課程導讀</h2>
+<h3 id="ie-ch06-full-25" data-nav-heading data-depth="2">6.6.1 AI 共學與現場查證：抓出補貨演算法的盲點</h3>
+<p>從章首 Nike 1 億美元的系統災難與 Target 加拿大的教訓中，我們學到：<strong>演算法只看得見歷史數據，看不見現場突發狀況與物理限制</strong>。</p>
 <blockquote>
 <p><strong>▸ AI 共學與查證｜給 AI 戴上「真實庫存限制」進行壓力測試</strong>
 <strong>任務步驟</strong>：</p>
 <ol>
-<li><strong>輸入基準情境</strong>：將 6.2 節咖啡烘焙廠的數據（<math><mrow><mi>D</mi><mo>=</mo><mn>12,500</mn></mrow></math> 公斤/年、<math><mrow><mi>S</mi><mo>=</mo><mn>1,000</mn></mrow></math> 元、<math><mrow><mi>H</mi><mo>=</mo><mn>40</mn></mrow></math> 元、<math><mrow><mi>L</mi><mo>=</mo><mn>2</mn></mrow></math> 週、<math><mrow><msub><mi>σ</mi><mi>L</mi></msub><mo>=</mo><mn>80</mn></mrow></math> 公斤）提供給 AI，請它計算 EOQ 與 <math><mrow><mn>95</mn><mo>%</mo></mrow></math> 服務水準下的再訂購點（ROP）。</li>
-<li><strong>加入現場突發條件（挑戰 AI）</strong>：告訴 AI：「剛剛收到海關與船公司通知，下個月起進口生豆的檢驗前置時間 <math><mrow><mi>L</mi></mrow></math> 將從 <math><mrow><mn>2</mn></mrow></math> 週延長為 <strong><math><mrow><mn>4</mn></mrow></math> 週</strong>，且因為港口塞港，前置時間本身的標準差 <math><mrow><msub><mi>σ</mi><mi>L</mi></msub></mrow></math> 也變成 <strong><math><mrow><mn>1</mn></mrow></math> 週</strong>；同時原廠恆溫倉庫物理空間上限只有 <strong><math><mrow><mn>1,000</mn></mrow></math> 公斤</strong>。」</li>
-<li><strong>IE 查證與決策</strong>：要求 AI 重新計算新的安全庫存與 ROP，並檢查它算出的「到貨時的實體庫存峰值（到貨前現有庫存加上本批到貨量）」是否超過 <math><mrow><mn>1,000</mn></mrow></math> 公斤的倉庫上限！如果爆倉了，你身為生管主管會如何調整訂購批量 <math><mrow><mi>Q</mi></mrow></math>、改採分批交貨，或尋找外部租倉？</li>
+<li><p><strong>輸入基準情境</strong>：將 6.2 節咖啡烘焙廠的數據（<math><mrow><mi>D</mi><mo>=</mo><mn>12,500</mn></mrow></math> 公斤/年、<math><mrow><mi>S</mi><mo>=</mo><mn>1,000</mn></mrow></math> 元、<math><mrow><mi>H</mi><mo>=</mo><mn>40</mn></mrow></math> 元、<math><mrow><mi>L</mi><mo>=</mo><mn>2</mn></mrow></math> 週、<math><mrow><msub><mi>σ</mi><mi>L</mi></msub><mo>=</mo><mn>80</mn></mrow></math> 公斤）提供給 AI，請它計算 EOQ 與 <math><mrow><mn>95</mn><mo>%</mo></mrow></math> 服務水準下的再訂購點（ROP）。</p>
+</li>
+<li><p><strong>加入現場突發條件（挑戰 AI）</strong>：告訴 AI：「剛剛收到海關與船公司通知，下個月起進口生豆的檢驗前置時間 <math><mrow><mi>L</mi></mrow></math> 將從 <math><mrow><mn>2</mn></mrow></math> 週延長為 <math><mrow><mn>4</mn></mrow></math> <strong>週</strong>，且因為港口塞港，前置時間本身的標準差 <math><mrow><msub><mi>σ</mi><mrow><mtext>交期</mtext></mrow></msub></mrow></math> 也變成 <math><mrow><mn>1</mn></mrow></math> <strong>週</strong>；同時原廠恆溫倉庫物理空間上限只有 <math><mrow><mn>1,000</mn></mrow></math> <strong>公斤</strong>。」</p>
+</li>
+<li><p><strong>IE 查證與決策</strong>：要求 AI 重新計算新的安全庫存與 ROP，並檢查它算出的到貨時的實體庫存峰值（到貨前現有庫存加上本批到貨量）是否超過 <math><mrow><mn>1,000</mn></mrow></math> 公斤的倉庫上限！如果爆倉了，你身為生管主管會如何調整訂購批量 <math><mrow><mi>Q</mi></mrow></math>、改採分批交貨，或尋找外部租倉？</p>
+</li>
 </ol>
 </blockquote>
-<h3 id="ie-ch06-full-24" data-nav-heading data-depth="2">6.6.2 大二、大三專業課程進階地圖</h3>
+<h3 id="ie-ch06-full-26" data-nav-heading data-depth="2">6.6.2 大二、大三專業課程進階地圖</h3>
 <p>本章建立的 EOQ、ROP、Q/P 監控與 ABC 分類是庫存管理的入門骨架。進入大二與大三後，這些問題會在四門核心課程中展開更強大的量化與模擬工具：</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th align="left">後續核心課程</th>
-<th align="left">從本章帶走的關鍵問題</th>
-<th align="left">大二、大三會學到的進階方法</th>
+<th>後續核心課程</th>
+<th>從本章帶走的關鍵問題</th>
+<th>大二、大三會學到的進階方法</th>
 </tr>
 </thead>
 <tbody><tr>
-<td align="left"><strong>生產與作業管理</strong></td>
-<td align="left">成品、半成品與零件的補貨邏輯有何不同？</td>
-<td align="left"><strong>MRP 與 EOQ / POQ 批量法則整合</strong>、多階供應鏈長鞭效應（Bullwhip Effect）成因與防制</td>
+<td><strong>生產與作業管理</strong></td>
+<td>成品、半成品與零件的補貨邏輯有何不同？</td>
+<td><strong>MRP 與 EOQ / POQ 批量法則整合</strong>、多階供應鏈長鞭效應（Bullwhip Effect）成因與防制</td>
 </tr>
 <tr>
-<td align="left"><strong>作業研究（OR）</strong></td>
-<td align="left">當需求與交期都是隨機變數，且只能賣一季（生鮮/時尚/報紙）時如何求最佳訂購量？</td>
-<td align="left"><strong>報童模型（Newsvendor Model，平衡超額成本 <math><mrow><msub><mi>C</mi><mi>o</mi></msub></mrow></math> 與缺貨成本 <math><mrow><msub><mi>C</mi><mi>u</mi></msub></mrow></math>）</strong>、隨機動態規劃（Stochastic DP）</td>
+<td><strong>作業研究（OR）</strong></td>
+<td>當需求與交期都是隨機變數，且只能賣一季（如 7-ELEVEN 鮮食或 Zara 季節服飾）時如何求最佳訂購量？</td>
+<td><strong>報童模型（Newsvendor Model，平衡超額報廢成本</strong> <math><mrow><msub><mi>C</mi><mi>o</mi></msub></mrow></math> <strong>與缺貨損失成本</strong> <math><mrow><msub><mi>C</mi><mi>u</mi></msub></mrow></math>**）**、隨機動態規劃（Stochastic DP）</td>
 </tr>
 <tr>
-<td align="left"><strong>供應鏈管理</strong></td>
-<td align="left">跨國海運延誤、多家門市同時波動時如何配置區域庫存？</td>
-<td align="left"><strong>多階層庫存最佳化（MEIO）</strong>、供應商管理庫存（VMI）、<strong>風險共擔（Risk Pooling，集中倉儲降低變異）</strong></td>
+<td><strong>供應鏈管理</strong></td>
+<td>跨國海運延誤、多家門市同時波動時如何配置區域庫存？</td>
+<td><strong>多階層庫存最佳化（MEIO）</strong>、供應商管理庫存（VMI）、<strong>風險共擔（Risk Pooling，集中倉儲降低變異）</strong></td>
 </tr>
 <tr>
-<td align="left"><strong>系統模擬</strong></td>
-<td align="left">現實中既有季節波動、又有批量折扣與倉庫容量上限，解析公式算不出來怎麼辦？</td>
-<td align="left"><strong>蒙地卡羅模擬（Monte Carlo Simulation）與離散事件模擬（DES）</strong>，用電腦跑一萬次情境測試缺貨率與總成本</td>
+<td><strong>系統模擬</strong></td>
+<td>現實中既有季節波動、又有批量折扣與倉庫容量上限，解析公式算不出來怎麼辦？</td>
+<td><strong>蒙地卡羅模擬（Monte Carlo Simulation）與離散事件模擬（DES）</strong>，用電腦跑一萬次情境測試缺貨率與總成本</td>
 </tr>
 </tbody></table></div>
-<hr>
-<h2 id="ie-ch06-full-25" data-nav-heading data-depth="1">本章整理</h2>
+<h2 id="ie-ch06-full-27" data-nav-heading data-depth="1">本章整理</h2>
 <ol>
-<li><strong>庫存是系統的緩衝器</strong>：週期庫存用來分攤訂購／整備固定成本，安全庫存用來吸收需求與交期的不確定性；評估庫存健康度需同時看成本與存貨週轉天數（DOS）。</li>
-<li><strong>總成本最低平衡點（EOQ 與 EPQ）</strong>：最佳訂購批量 <math><mrow><msup><mi>Q</mi><mo>*</mo></msup><mo>=</mo><msqrt><mrow><mn>2</mn><mi>D</mi><mi>S</mi><mo>/</mo><mi>H</mi></mrow></msqrt></mrow></math> 發生在「年訂購成本」與「年持有成本」相等之處；評估數量折扣時，必須把「貨款節省」與「暴增的持有成本、效期損耗及倉儲空間限制」放在同一張表比較。</li>
-<li><strong>服務水準的邊際代價</strong>：再訂購點 <math><mrow><mtext>ROP</mtext><mo>=</mo><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mi>L</mi><mo>+</mo><mi>Z</mi><msub><mi>σ</mi><mi>L</mi></msub></mrow></math>。越接近 <math><mrow><mn>100</mn><mo>%</mo></mrow></math> 的服務水準，所需的安全庫存的邊際增幅會變大；縮短並穩定供應商交期，是降低安全庫存最有效的治本方法。</li>
-<li><strong>監控制度與分類管理</strong>：高價值、易缺貨的 A 類存貨適用「連續盤點制（Q 制）」與每月週期盤點；低價值、多品項的 C 類存貨則適用「定期盤點制（P 制）」或目視化「雙箱制」以降低管理成本。</li>
+<li><p><strong>庫存是系統的緩衝器</strong>：週期庫存用來分攤訂購／整備固定成本，安全庫存用來吸收需求與交期的不確定性；評估庫存健康度需同時看總成本與存貨週轉天數（DOS，如 Dell 的負現金循環標竿）。</p>
+</li>
+<li><p><strong>總成本最低平衡點（EOQ 與 EPQ）</strong>：最佳訂購批量 <math><mrow><msup><mi>Q</mi><mo>*</mo></msup><mo>=</mo><msqrt><mrow><mn>2</mn><mi>D</mi><mi>S</mi><mo>/</mo><mi>H</mi></mrow></msqrt></mrow></math> 發生在「年訂購成本」與「年持有成本」相等之處；評估數量折扣時，必須把「貨款節省」與「暴增的持有成本、呆滯報廢風險及倉儲空間限制」放在同一張表比較。</p>
+</li>
+<li><p><strong>服務水準的邊際代價</strong>：再訂購點 <math><mrow><mtext>ROP</mtext><mo>=</mo><mover accent="true"><mrow><mi>d</mi></mrow><mo>¯</mo></mover><mi>L</mi><mo>+</mo><mi>Z</mi><msub><mi>σ</mi><mi>L</mi></msub></mrow></math>。越接近 <math><mrow><mn>100</mn><mo>%</mo></mrow></math> 的服務水準，每提高一個百分點所需的額外安全庫存通常更多。Zara 案例可用來討論縮短補貨時間，統一超商案例可用來討論改善訂貨與管理到期風險。</p>
+</li>
+<li><p><strong>監控制度與分類管理</strong>：高價值、易缺貨的 A 類存貨適用「連續盤點制（Q 制）」與每月週期盤點（避免 Target 加拿大帳實不符的災難）；低價值、多品項的 C 類存貨則適用「定期盤點制（P 制）」或目視化「雙箱制」以降低管理成本。</p>
+</li>
 </ol>
-<hr>
-<h2 id="ie-ch06-full-26" data-nav-heading data-depth="1">章末習題與實作</h2>
+<h2 id="ie-ch06-full-28" data-nav-heading data-depth="1">章末習題與實作</h2>
 <ol>
-<li><strong>觀念辨析（獨立需求 vs. 相依需求）</strong>：為什麼第 5 章的電競鍵盤零件（如精密彈片）不適合直接套用本章的 EOQ 與安全庫存模型，而應該用 MRP 計算？若某顆螺絲同時被 15 種不同型號的鍵盤共用，實務上生管人員有時會改用「ROP 補貨法」管理這顆共用螺絲，請推測背後的管理原因。</li>
-<li><strong>EOQ 與批量調整計算</strong>：某電子廠全年穩定消耗某款工業感測器 <math><mrow><mi>D</mi><mo>=</mo><mn>18,000</mn></mrow></math> 顆，每次採購行政與物流費用 <math><mrow><mi>S</mi><mo>=</mo><mn>1,200</mn></mrow></math> 元，每顆感測器單價 <math><mrow><mn>150</mn></mrow></math> 元，年持有成本率為 <math><mrow><mn>20</mn><mo>%</mo></mrow></math>。<ul>
-<li>(a) 請計算該感測器的經濟訂購量 <math><mrow><msup><mi>Q</mi><mo>*</mo></msup></mrow></math> 與全年最低總攸關成本。</li>
-<li>(b) 若供應商規定該感測器必須以「每箱 <math><mrow><mn>500</mn></mrow></math> 顆」為整數倍下單，你會建議採購人員每次訂購 <math><mrow><mn>500</mn></mrow></math> 顆還是 <math><mrow><mn>1,000</mn></mrow></math> 顆？兩者的全年總攸關成本相差多少元？</li>
+<li><p><strong>真實個案啟示分析</strong>：請比較「Nike 1 億美元系統災難」與「Target 加拿大供應鏈潰敗」兩個真實案例，說明當資訊系統的參數設定或基礎資料（如箱入數、需求預測）失真時，為什麼會同時出現「倉庫爆滿」與「門市大缺貨」的矛盾現象？</p>
+</li>
+<li><p><strong>觀念辨析（獨立需求 vs. 相依需求）</strong>：為什麼第 5 章的電競鍵盤零件（如精密彈片）不適合直接套用本章的 EOQ 與安全庫存模型，而應該用 MRP 計算？若某顆螺絲同時被 15 種不同型號的鍵盤共用，實務上生管人員有時會改用「ROP 補貨法」或「雙箱制」管理這顆共用螺絲，請推測背後的管理原因。</p>
+</li>
+<li><p><strong>EOQ 與批量調整計算</strong>：某電子廠全年穩定消耗某款工業感測器 <math><mrow><mi>D</mi><mo>=</mo><mn>18,000</mn></mrow></math> 顆，每次採購行政與物流費用 <math><mrow><mi>S</mi><mo>=</mo><mn>1,200</mn></mrow></math> 元，每顆感測器單價 <math><mrow><mn>150</mn></mrow></math> 元，年持有成本率為 <math><mrow><mn>20</mn><mo>%</mo></mrow></math>。</p>
+<ul>
+<li><p>(a) 請計算該感測器的經濟訂購量 <math><mrow><msup><mi>Q</mi><mo>*</mo></msup></mrow></math> 與全年最低總攸關成本。</p>
+</li>
+<li><p>(b) 若供應商規定該感測器必須以「每箱 <math><mrow><mn>500</mn></mrow></math> 顆」為整數倍下單，你會建議採購人員每次訂購 <math><mrow><mn>500</mn></mrow></math> 顆還是 <math><mrow><mn>1,000</mn></mrow></math> 顆？兩者的全年總攸關成本相差多少元？</p>
+</li>
 </ul>
 </li>
-<li><strong>數量折扣決策評估</strong>：承第 2 題，若供應商提出「只要單次訂購量達 <math><mrow><mn>3,000</mn></mrow></math> 顆以上，每顆單價可折讓 <math><mrow><mn>3</mn></mrow></math> 元（降為 <math><mrow><mn>147</mn></mrow></math> 元）」，假設年持有成本率維持 <math><mrow><mn>20</mn><mo>%</mo></mrow></math> 且倉庫空間充足，請計算接受折扣後的全年總支出，並判斷是否應該接受此折扣方案？</li>
-<li><strong>安全庫存與交期波動取捨</strong>：某連鎖藥局暢銷維他命的每週平均需求為 <math><mrow><mn>120</mn></mrow></math> 瓶，前置時間 <math><mrow><mi>L</mi><mo>=</mo><mn>1</mn></mrow></math> 週，前置時間內的需求標準差為 <math><mrow><mn>25</mn></mrow></math> 瓶。<ul>
-<li>(a) 若營運長要求達到 <math><mrow><mn>95</mn><mo>%</mo></mrow></math> 的週期服務水準（<math><mrow><mi>Z</mi><mo>=</mo><mn>1.65</mn></mrow></math>），安全庫存與再訂購點各應設為多少瓶？</li>
-<li>(b) 若因海運延誤，前置時間延長為 <math><mrow><mi>L</mi><mo>=</mo><mn>4</mn></mrow></math> 週（假設各週需求獨立，4 週總標準差為 <math><mrow><msqrt><mrow><mn>4</mn></mrow></msqrt><mo>×</mo><mn>25</mn><mo>=</mo><mn>50</mn></mrow></math> 瓶），在維持 <math><mrow><mn>95</mn><mo>%</mo></mrow></math> 服務水準下，再訂購點需調高為多少瓶？</li>
+<li><p><strong>數量折扣決策評估</strong>：承第 3 題，若供應商提出「只要單次訂購量達 <math><mrow><mn>3,000</mn></mrow></math> 顆以上，每顆單價可折讓 <math><mrow><mn>3</mn></mrow></math> 元（降為 <math><mrow><mn>147</mn></mrow></math> 元）」，假設年持有成本率維持 <math><mrow><mn>20</mn><mo>%</mo></mrow></math> 且倉庫空間充足，請計算接受折扣後的全年總支出，並判斷是否應該接受此折扣方案？</p>
+</li>
+<li><p><strong>安全庫存與交期波動取捨</strong>：某連鎖藥局暢銷維他命的每週平均需求為 <math><mrow><mn>120</mn></mrow></math> 瓶，前置時間 <math><mrow><mi>L</mi><mo>=</mo><mn>1</mn></mrow></math> 週，前置時間內的需求標準差為 <math><mrow><mn>25</mn></mrow></math> 瓶。</p>
+<ul>
+<li><p>(a) 若營運長要求達到 <math><mrow><mn>95</mn><mo>%</mo></mrow></math> 的週期服務水準（<math><mrow><mi>Z</mi><mo>=</mo><mn>1.65</mn></mrow></math>），安全庫存與再訂購點各應設為多少瓶？</p>
+</li>
+<li><p>(b) 若因海運延誤，前置時間延長為 <math><mrow><mi>L</mi><mo>=</mo><mn>4</mn></mrow></math> 週（假設各週需求獨立，4 週總標準差為 <math><mrow><msqrt><mrow><mn>4</mn></mrow></msqrt><mo>×</mo><mn>25</mn><mo>=</mo><mn>50</mn></mrow></math> 瓶），在維持 <math><mrow><mn>95</mn><mo>%</mo></mrow></math> 服務水準下，再訂購點需調高為多少瓶？</p>
+</li>
 </ul>
 </li>
-<li><strong>ABC 分類實戰</strong>：請解釋為什麼在 ABC 存貨分類中，C 類物料（如低價螺絲）的「安全庫存週數」往往設定得比 A 類高價物料還要高？這是否違反精實生產降低庫存的原則？</li>
+<li><p><strong>ABC 分類實戰</strong>：請解釋為什麼在 ABC 存貨分類中，C 類物料（如低價螺絲）的「安全庫存週數」往往設定得比 A 類高價物料還要高？這是否違反精實生產降低庫存的原則？</p>
+</li>
 </ol>
+<h2 id="ie-ch06-full-29" data-nav-heading data-depth="1">參考資料與公開個案來源</h2>
+<ul>
+<li><p><a href="https://www.7-11.com.tw/Company/esg/images/report/2024_CH4_CH.pdf#page=16" target="_blank" rel="noopener noreferrer">統一超商 2024 年永續報告書：剩食管理績效</a></p>
+</li>
+<li><p><a href="https://ones.com/blog/inspiring-kanban-examples-workflow-efficiency/" target="_blank" rel="noopener noreferrer">ONES：看板應用案例（英文）</a></p>
+</li>
+<li><p>Henrico Dolfing Case Study — <em>Nike&#39;s $100 Million Supply Chain &quot;Speed bump&quot;</em> (2000 i2 Technologies implementation failure): <a href="https://www.henricodolfing.ch/en/case-study-16-nikes-100-million-dollar-supply-chain-speed-bump/" target="_blank" rel="noopener noreferrer">https://www.henricodolfing.ch/en/case-study-16-nikes-100-million-dollar-supply-chain-speed-bump/</a></p>
+</li>
+<li><p>Resolve Pay Case Study — <em>Dell&#39;s Negative Cash Conversion Cycle: How Dell Gets Paid Before</em>: <a href="https://resolvepay.com/blog/dells-negative-cash-conversion-cycle" target="_blank" rel="noopener noreferrer">https://resolvepay.com/blog/dells-negative-cash-conversion-cycle</a></p>
+</li>
+<li><p>Panorama Consulting Group — <em>6 Lessons Learned From The Target Canada Supply Chain Failure</em>: <a href="https://www.panorama-consulting.com/target-canada-supply-chain-failure/" target="_blank" rel="noopener noreferrer">https://www.panorama-consulting.com/target-canada-supply-chain-failure/</a></p>
+</li>
+<li><p>Oron 企業營運指南 — <em>倉庫堆滿一年沒動的呆料、最後只能賠錢報廢？中小企業呆滯庫存管理實務</em>: <a href="https://oron.com.tw/blog/dead-stock-management-system-guide-for-smb" target="_blank" rel="noopener noreferrer">https://oron.com.tw/blog/dead-stock-management-system-guide-for-smb</a></p>
+</li>
+<li><p>Markhub24 Supply Chain Analysis — <em>Zara&#39;s Inventory Turnover Model in Fast Fashion: How Supply Chain Became the Brand</em>: <a href="https://www.markhub24.com/post/zara-s-inventory-turnover-model-in-fast-fashion-how-supply-chain-became-the-brand" target="_blank" rel="noopener noreferrer">https://www.markhub24.com/post/zara-s-inventory-turnover-model-in-fast-fashion-how-supply-chain-became-the-brand</a></p>
+</li>
+<li><p>社企流（Social Enterprise Insights）— <em>攜手消費者一同惜食！7-11 升級「智能標貼」有效控管保存期限</em>: <a href="https://www.seinsights.asia/article/7123" target="_blank" rel="noopener noreferrer">https://www.seinsights.asia/article/7123</a></p>
+</li>
+</ul>
 </article>
     <nav class="bottom-nav" aria-label="章節移動"><button class="nav-button" id="prev-section" type="button">← 上一節</button><span class="shortcut">鍵盤 ← → 換節｜＋ − 調字｜F 全螢幕</span><button class="nav-button" id="next-section" type="button">下一節 →</button></nav>
   </div></main>
